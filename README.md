@@ -1,169 +1,86 @@
 <p align="center">
-  <img src="english_hugging_icon.png" width="128" height="128" alt="English Hugging Me Logo" />
+  <img src="english_hugging_icon.png" width="128" height="128" alt="Vocab Hugging Me Logo" />
 </p>
 
-# English Hugging Me
+# Vocab Hugging Me（Plus）
 
-**悬浮背词** — 一款跨平台桌面/移动端英语词汇悬浮窗应用，让你在使用电脑或手机的同时，随时随地沉浸式背单词。
+**摸鱼也能背单词的桌面悬浮窗增强版。**
 
-词汇来源：[english-vocabulary](https://github.com/KyleBing/english-vocabulary)
+本项目基于 [Yulinanami/english-hugging-me v1.4.3](https://github.com/Yulinanami/english-hugging-me/tree/v1.4.3) Fork 并改造（桌面端 Windows 增强，Android 端保持原样）。在完整保留原版点击穿透、定时轮播、挖空复习、自定义配色字号等功能的基础上，重点重做了**视觉质感、悬停快捷操作、收藏/已学管理与词库浏览体验**。
 
-## 功能特性
+---
 
-- **悬浮窗显示**：半透明圆角悬浮窗常驻屏幕最上层，不影响正常操作
-- **定时轮播**：按照设定间隔自动切换显示下一个单词（默认 8 秒）
-- **多种播放顺序**：支持顺序播放、完全随机和随机不重复
-- **多种显示模式**：
-  - 只显示单词
-  - 单词 + 释义
-  - 单词 + 释义 + 常用短语
-- **两种悬浮行为**：
-  - 可拖动 — 自由拖放悬浮窗位置
-  - 点击穿透 — 鼠标/触摸完全穿透悬浮窗（Windows 通过 JNA 实现）
-- **挖空复习**：随机隐藏单词字母并逐步恢复，可控制短语和释义显示
-- **学习记录**：分别保存各词库在不同播放模式下的学习进度
-- **自定义词库**：可在桌面端和 Android 端添加、编辑与删除自己的词汇
-- **可定制**：透明度、颜色（单词 / 词性 / 释义 / 短语各自独立）、字号等可调节
-- **跨平台**：同时支持 Windows 桌面端和 Android 移动端
+## 与原版相比，多了什么？
 
-## 项目结构
+| 维度 | 原版 v1.4.3 | 本版（Plus） |
+|---|---|---|
+| 悬浮窗外观 | 固定半透明黑色圆角遮罩 | **清透冰霜液态玻璃**（默认）+ **可随时切回经典黑色遮罩** |
+| 边框与氛围 | 纯色圆角矩形 | 冷白高光圆角边框、四角冰霜结晶、**顶部积雪与动态飘雪（可开关）** |
+| 穿透清晰度 & 截图 | 半透明黑底 | 默认走原生透明合成，**无折射、无畸变、可直接看清下方内容并正常截图** |
+| 鼠标悬停控制 | 仅支持单纯展示/穿透 | **移入暂停、移开恢复计时**；底部弹出精简玻璃工具栏 |
+| 快捷操作 | 无 | **上一词、下一词、收藏、标记已学、3 秒内撤销** |
+| 学习管理 | 仅保存轮播进度 | **收藏夹分组 + 已学标记 + 跳过已学 + 专项复习队列**（H2 MVStore 持久化） |
+| 词库管理 | 单一词库切换 | **独立词库目录、多词库混合播放、条件筛选与模糊检索** |
+| 外观设置页 | 颜色与字号 | 新增**风格预览卡（实时联动着色器）**、玻璃深浅滑块、轻度柔化、动态飘雪、纯白文字开关 |
+| 数据存储 | `~/.english-hugging-me.properties` | 独立目录 `~/English Hugging Me Plus/`，首次启动自动迁移旧配置与进度，与原版互不覆盖 |
 
-```
-english-hugging-me/
-├── core/                              # 核心模块（Java Library）
-│   └── me.englishhugging.core
-│       ├── model/                     # 数据模型
-│       │   ├── WordEntry              #   单词条目（单词 + 释义 + 短语）
-│       │   ├── Translation            #   释义模型（词性 + 中文释义）
-│       │   ├── Phrase                 #   短语模型（短语 + 中文释义）
-│       │   └── WordDisplaySegment     #   格式化显示片段
-│       ├── vocabulary/                # 词库管理
-│       │   ├── VocabularyCatalog      #   内置词库目录
-│       │   └── VocabularyJsonLoader   #   JSON 词库加载器（Gson）
-│       ├── settings/                  # 应用配置
-│       │   ├── AppSettings            #   全局设置（词库、显示模式、颜色等）
-│       │   ├── SettingsKeys           #   配置键名常量
-│       │   ├── SettingsMapper         #   配置项读写映射
-│       │   ├── SettingsStorage        #   存储引擎接口
-│       │   ├── DisplayMode            #   显示模式枚举
-│       │   ├── PlaybackMode           #   播放模式枚举
-│       │   └── OverlayMode            #   悬浮行为枚举
-│       ├── display/                   # 显示处理
-│       │   ├── FillBlankGenerator     #   填空考核算法
-│       │   └── WordDisplayFormatter   #   单词 → 显示片段的格式化器
-│       ├── WordSchedulerConfig        # 定时轮播配置参数
-│       └── WordScheduler              # 定时轮播调度多线程引擎
-│
-├── desktop/                           # 桌面端模块（JavaFX + AtlantaFX）
-│   └── me.englishhugging.desktop
-│       ├── overlay/                   # 悬浮窗
-│       │   ├── DesktopOverlayController  # 悬浮窗生命周期、拖动、缩放、渲染
-│       │   ├── ScreenStateMonitor        # 锁屏时暂停、解锁后恢复播放
-│       │   └── WindowsClickThrough       # Windows 点击穿透（JNA + Win32 API）
-│       ├── settings/                  # FXML 设置页面控制器
-│       │   ├── DesktopSettingsPanel   #   设置窗口主框架（Tab 组装）
-│       │   ├── GeneralSettingsTab     #   常规设置 Tab
-│       │   ├── VocabularySettingsTab  #   词库设置 Tab
-│       │   ├── CustomVocabularyTab    #   自定义词汇 Tab
-│       │   ├── AppearanceSettingsTab  #   外观设置 Tab（颜色、字号）
-│       │   ├── PlaybackRecordsTab     #   播放记录 Tab
-│       │   └── DesktopSettingsStore   #   桌面端设置持久化（Properties 文件）
-│       ├── ui/                        # 通用 UI
-│       │   ├── DesktopUi              #   FXML 与 CSS 资源加载
-│       │   └── DesktopTrayController  #   系统托盘图标与菜单
-│       ├── resources/                 # 桌面端声明式界面资源
-│       │   ├── fxml/                  #   设置窗口及五个设置页面
-│       │   └── styles/desktop.css     #   AtlantaFX 布局补充样式
-│       ├── FloatingWordsDesktopApp    # 应用入口与协调器
-│       ├── DesktopLauncher            # main 方法启动器
-│       └── DesktopVocabularyLoader    # 词库文件加载
-│
-├── android/                           # Android 端模块
-│   └── me.englishhugging.android
-│       ├── overlay/                   # 悬浮窗服务
-│       │   └── OverlayService         #   悬浮窗前台服务 + 单词渲染
-│       ├── settings/                  # 设置持久化
-│       │   └── AndroidSettingsStore   #   Android 设置（SharedPreferences）
-│       ├── ui/                        # UI 行为与页面控制器
-│       │   ├── tabs/                  #   XML + View Binding 页面控制器
-│       │   │   ├── HomeTab            #     首页仪表盘
-│       │   │   ├── SettingsTab        #     全局设置页
-│       │   │   ├── RecordsTab         #     历史进度记录
-│       │   │   └── CustomVocabularyTab #    自定义词库编辑面板
-│       │   └── AndroidUi              #   下拉框、图标和尺寸等公共行为
-│       ├── res/                       # Android 声明式界面资源
-│       │   ├── layout/                #   Activity、页面和列表项 XML
-│       │   ├── values/                #   浅色主题、尺寸与字符串
-│       │   └── values-night/          #   跟随系统的深色主题资源
-│       └── MainActivity               # 主界面（生命周期宿主）
-│
-└── vocabulary/                        # 内置 JSON 词库（初中 ~ SAT）
+---
+
+## 核心新增功能详解
+
+### 1. 清透冰霜玻璃 & 动态飘雪
+- **原生透明、看得清、能截图**：默认使用 Windows / JavaFX 原生 8-bit 透明通道（`WDA_NONE`），去掉了边缘折射和厚重模糊，让你能直接看清浮窗下面的网页、代码或按钮并顺畅点击穿透；同时 **`Win+Shift+S`、微信、QQ、OBS 等截图工具均可正常捕获浮窗**。
+- **冰霜边框与细节**：柔和冷白高光圆角描边，四角与左右两侧叠加细腻的冰霜雾气、微结晶划痕与雪尘颗粒，中心文字区与穿透区保持干净。
+- **顶部积雪与动态飘雪**：卡片上沿贴合一条微微起伏的积雪脊线，雪花从积雪**上方**轻盈飘落并自然融入雪堆；动画独立绘制在顶层图层，不重算背景玻璃。
+- **可随时定制**：在「设置 → 外观」中可一键切回**经典黑色遮罩**，也可分别调节：
+  - **玻璃深浅**（0%–70%，实时更新预览）
+  - **轻度柔化**（开启后对背景做轻度柔化；关闭时为最清透、可截图模式）
+  - **动态飘雪**（可随时开关，关闭后立即停止动画并收回顶部留白）
+  - **纯白文字**（关闭后恢复原版四色独立配色）
+
+### 2. 悬停工具栏 & 快捷操作
+- 鼠标移入悬浮窗时自动**暂停自动切词**，移开后恢复计时（若刚标记「已学」，移开后立即切换到下一词）。
+- 底部弹出玻璃风格工具栏，平时精简为 **`‹  ›  ☆  ✓`**（上一词 / 下一词 / 收藏 / 标记已学），没有多余占位图标：
+  - 左键星星加入/移出「默认收藏」，**右键可选择或新建收藏夹**。
+  - 点击收藏或已学后，工具栏内会临时弹出 **3 秒**的操作反馈（如「已收藏」「已学」）及 **`撤销`** 按钮，文字与图标居中平齐。
+- 工具栏以外的文字区域完整保留原版的鼠标点击穿透行为。
+
+### 3. 收藏分组、已学记录与复习队列
+- 采用 **H2 MVStore** 数据库持久化学习状态（`learning.db`），已学与收藏彼此独立、可以同时存在。
+- 支持自定义多个**收藏夹分组**（创建、重命名、删除时可选择保留词条到默认收藏）。
+- 普通播放默认**跳过已学词**；若当前词库全部学完，会自动切回全量复习。
+- 收藏页支持按来源、日期和状态筛选，选中词条后可恢复循环；可针对指定收藏夹或已学列表发起专项复习。
+
+### 4. 多词库混合播放 & 检索
+- 在「词库」页可管理独立词库副本（导入、更新、移出暂存至 `removed/`、重新加载）。
+- 支持勾选多个词库进行**混合播放**。
+- 内置检索支持忽略空格与音调、可选包含例句；无精确或部分匹配时，对至少 3 个字符的输入会尝试一次增删、替换或相邻换位的容错匹配。
+
+---
+
+## 说明与已知差异
+
+- **「轻度柔化」模式下的截图限制**：当你在外观设置中手动勾选「轻度柔化」时，程序会使用 Windows 的 `WDA_EXCLUDEFROMCAPTURE` + 局部抓屏实现轻度柔化，此时系统截图工具会穿透拍不到浮窗；**取消勾选「轻度柔化」**即可恢复完全可截图状态。
+- **保留原版功能**：原有定时轮播、顺序/随机/不重复模式、挖空复习、字号/颜色设置、右上角移动把手、右下角缩放把手、系统托盘菜单等均完整保留。
+- **数据位置**：默认位于 `%USERPROFILE%\English Hugging Me Plus\`（含 `learning.db`、`settings.properties`、`vocabulary/`）。与原版数据完全独立。
+
+---
+
+## 本地构建与运行
+
+环境要求：Windows x64、JDK 17、JavaFX 21.0.5、Lombok 1.18.46、H2 2.3.232 及原版 v1.4.3 运行依赖。
+
+详细说明见 [PLUS.md](PLUS.md) 与根目录的 `build-plus.ps1`。
+
+```powershell
+# 示例：使用 build-plus.ps1 编译并打包
+.\build-plus.ps1 -Jdk <JDK17目录> -Original <原版EHM目录> -H2 <h2.jar路径> -Lombok <lombok.jar路径>
 ```
 
-## 技术栈
+---
 
-| 层面         | 技术                                             |
-| ------------ | ------------------------------------------------ |
-| 语言         | Java 17                                          |
-| 构建工具     | Gradle 8.13                                      |
-| 核心依赖     | Gson 2.14.0                                      |
-| 桌面端 UI    | JavaFX 21.0.5 + FXML + AtlantaFX 2.0.1           |
-| Windows 集成 | JNA 5.15.0（点击穿透 / 隐藏任务栏）              |
-| Android      | compileSdk 36，minSdk 26，XML + View Binding      |
-| Android UI   | Material Components 1.12.0，DayNight 系统主题适配 |
-| 单元测试     | JUnit 6.0.3                                      |
+## 致谢与协议
 
-## 快速开始
-
-### 环境要求
-
-- **JDK 17** 或更高版本
-- **Gradle**（项目自带 Gradle Wrapper）
-
-### 运行桌面端
-
-```bash
-# Windows
-gradlew.bat :desktop:run
-
-# macOS / Linux
-./gradlew :desktop:run
-```
-
-启动后，悬浮窗会显示在屏幕左上角，程序图标在系统托盘中。右键托盘图标可打开设置窗口。
-
-### 构建 Android 端
-
-```bash
-# 生成 APK
-gradlew.bat :android:assembleDebug
-```
-
-安装后打开应用，选择词库与设置，点击「启动悬浮背词」即可。需要授予**悬浮窗权限**。
-
-### 运行单元测试
-
-```bash
-gradlew.bat test
-```
-
-## 桌面端设置说明
-
-设置保存在 `~/.english-hugging-me/desktop.properties`，可手动编辑或通过设置窗口调整：
-
-| 设置项   | 说明                      | 默认值     |
-| -------- | ------------------------- | ---------- |
-| 词库路径 | JSON 词库文件路径         | 初中词库   |
-| 显示内容 | 单词 / +释义 / +短语      | 单词+释义+短语 |
-| 播放顺序 | 顺序 / 随机 / 随机不重复  | 完全随机   |
-| 悬浮行为 | 可拖动 / 点击穿透         | 点击穿透   |
-| 切换间隔 | 单词切换间隔（秒）        | 8 秒       |
-| 透明度   | 悬浮窗透明度 (0.2 ~ 1.0)  | 0.85       |
-| 循环播放 | 播完词库后是否从头继续    | 开启       |
-| 挖空模式 | 隐藏字母并逐步恢复        | 关闭       |
-| 颜色设置 | 单词 / 词性 / 释义 / 短语 | 各有默认色 |
-| 字号设置 | 单词字号 / 释义字号       | 30 / 24    |
-
-## License
-
-本项目为个人学习项目，词库数据来源于开源社区。
+- 上游项目：[Yulinanami/english-hugging-me](https://github.com/Yulinanami/english-hugging-me)（v1.4.3）
+- 开源协议：沿用上游 **GPL-3.0** 协议，详见 [LICENSE](LICENSE)。
+- 第三方词库与参考素材的授权独立计算，公开再分发时请留意对应数据来源的许可要求（详见 [PLUS.md](PLUS.md)）。
