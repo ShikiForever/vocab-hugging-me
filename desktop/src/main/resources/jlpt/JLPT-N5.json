@@ -1,0 +1,9692 @@
+[
+  {
+    "word": "私（わたし）⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "我"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私は台湾人です。",
+        "translation": "我是台湾人。"
+      }
+    ]
+  },
+  {
+    "word": "私達（わたしˇたち）③",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "我们"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私達は友達です。",
+        "translation": "我们是朋友。"
+      }
+    ]
+  },
+  {
+    "word": "貴方（あなˇた）②",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "你"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "貴方の名前は何ですか。",
+        "translation": "你的名字是什么？"
+      }
+    ]
+  },
+  {
+    "word": "彼（かˇれ）①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "他；男朋友"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼は先生です。",
+        "translation": "他是老师。"
+      }
+    ]
+  },
+  {
+    "word": "彼女（かˇのじょ）①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "她；女朋友"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼女はとても親切です。",
+        "translation": "她非常亲切。"
+      }
+    ]
+  },
+  {
+    "word": "これ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "这个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これは私のかばんです。",
+        "translation": "这是我的包包。"
+      }
+    ]
+  },
+  {
+    "word": "それ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那个（近对方）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "それは何ですか。",
+        "translation": "那是什么？"
+      }
+    ]
+  },
+  {
+    "word": "あれ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那个（远处）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あれは学校です。",
+        "translation": "那是学校。"
+      }
+    ]
+  },
+  {
+    "word": "どˇれ①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "哪个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どれがあなたの傘ですか。",
+        "translation": "哪一把是你的伞？"
+      }
+    ]
+  },
+  {
+    "word": "ここ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "这里"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここは駅です。",
+        "translation": "这里是车站。"
+      }
+    ]
+  },
+  {
+    "word": "そこ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那里"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "そこに座ってください。",
+        "translation": "请坐在那里。"
+      }
+    ]
+  },
+  {
+    "word": "あそこ⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那里（远）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あそこに銀行があります。",
+        "translation": "那边有银行。"
+      }
+    ]
+  },
+  {
+    "word": "誰（だˇれ）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "谁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの人は誰ですか。",
+        "translation": "那个人是谁？"
+      }
+    ]
+  },
+  {
+    "word": "何（なˇに）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "什么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "何を食べますか。",
+        "translation": "要吃什么？"
+      }
+    ]
+  },
+  {
+    "word": "何時（いˇつ）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "什么时候"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "試験はいつですか。",
+        "translation": "考试是什么时候？"
+      }
+    ]
+  },
+  {
+    "word": "何処（どˇこ）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "哪里"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "トイレはどこですか。",
+        "translation": "厕所在哪里？"
+      }
+    ]
+  },
+  {
+    "word": "どˇう①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "如何、怎么样"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "味はどうですか。",
+        "translation": "味道如何？"
+      }
+    ]
+  },
+  {
+    "word": "幾ら（いˇくら）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "多少钱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これはいくらですか。",
+        "translation": "这个多少钱？"
+      }
+    ]
+  },
+  {
+    "word": "幾つ（いˇくつ）①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "几个；几岁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "りんごはいくつありますか。",
+        "translation": "有几颗苹果？"
+      }
+    ]
+  },
+  {
+    "word": "家族（かˇぞく）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "家人、家庭"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家族は四人です。",
+        "translation": "家里有四个人。"
+      }
+    ]
+  },
+  {
+    "word": "父（ちちˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）父亲"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "父は会社員です。",
+        "translation": "我父亲是上班族。"
+      }
+    ]
+  },
+  {
+    "word": "母（はˇは）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）母亲"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母は料理が上手です。",
+        "translation": "我母亲很会做菜。"
+      }
+    ]
+  },
+  {
+    "word": "お父さん（おとˇうさん）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "父亲（尊称）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お父さんはお元気ですか。",
+        "translation": "令尊还好吗？"
+      }
+    ]
+  },
+  {
+    "word": "お母さん（おかˇあさん）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "母亲（尊称）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お母さんは家にいます。",
+        "translation": "妈妈在家。"
+      }
+    ]
+  },
+  {
+    "word": "兄（あˇに）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）哥哥"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄は大学生です。",
+        "translation": "我哥哥是大学生。"
+      }
+    ]
+  },
+  {
+    "word": "姉（あね）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）姐姐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "姉は東京に住んでいます。",
+        "translation": "我姐姐住在东京。"
+      }
+    ]
+  },
+  {
+    "word": "弟（おとうとˇ）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）弟弟"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "弟は高校生です。",
+        "translation": "我弟弟是高中生。"
+      }
+    ]
+  },
+  {
+    "word": "妹（いもうとˇ）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（我的）妹妹"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "妹はまだ子供です。",
+        "translation": "我妹妹还是小孩。"
+      }
+    ]
+  },
+  {
+    "word": "子供（こども）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "小孩"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供が三人います。",
+        "translation": "有三个小孩。"
+      }
+    ]
+  },
+  {
+    "word": "友達（ともだち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "朋友"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "友達と映画を見ます。",
+        "translation": "和朋友看电影。"
+      }
+    ]
+  },
+  {
+    "word": "先生（せんせˇい）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "老师"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "田中先生は日本語の先生です。",
+        "translation": "田中老师是日语老师。"
+      }
+    ]
+  },
+  {
+    "word": "学生（がくせい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "学生"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私は学生です。",
+        "translation": "我是学生。"
+      }
+    ]
+  },
+  {
+    "word": "医者（いしゃ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "医生"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄は医者になりたいです。",
+        "translation": "我哥哥想当医生。"
+      }
+    ]
+  },
+  {
+    "word": "会社員（かいしゃˇいん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "公司职员"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "父は会社員です。",
+        "translation": "我父亲是公司职员。"
+      }
+    ]
+  },
+  {
+    "word": "警察（けいさつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "警察"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "警察を呼んでください。",
+        "translation": "请叫警察。"
+      }
+    ]
+  },
+  {
+    "word": "今（いˇま）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "现在"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今何時ですか。",
+        "translation": "现在几点？"
+      }
+    ]
+  },
+  {
+    "word": "今日（きょˇう）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "今天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は暑いです。",
+        "translation": "今天很热。"
+      }
+    ]
+  },
+  {
+    "word": "昨日（きのˇう）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "昨天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昨日雨が降りました。",
+        "translation": "昨天下雨了。"
+      }
+    ]
+  },
+  {
+    "word": "明日（あしたˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "明天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日は休みです。",
+        "translation": "明天放假。"
+      }
+    ]
+  },
+  {
+    "word": "朝（あˇさ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "早上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝六時に起きます。",
+        "translation": "每天早上六点起床。"
+      }
+    ]
+  },
+  {
+    "word": "昼（ひるˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "中午、白天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼ご飯を食べましょう。",
+        "translation": "一起吃午餐吧。"
+      }
+    ]
+  },
+  {
+    "word": "夜（よˇる）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "晚上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夜は星がきれいです。",
+        "translation": "晚上星星很漂亮。"
+      }
+    ]
+  },
+  {
+    "word": "晩（ばん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "晚上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今晩暇ですか。",
+        "translation": "今晚有空吗？"
+      }
+    ]
+  },
+  {
+    "word": "午前（ごˇぜん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "上午"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "午前九時に会いましょう。",
+        "translation": "上午九点见面吧。"
+      }
+    ]
+  },
+  {
+    "word": "午後（ごˇご）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "下午"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "午後から授業があります。",
+        "translation": "下午开始有课。"
+      }
+    ]
+  },
+  {
+    "word": "毎日（まˇいにち）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎日日本語を勉強します。",
+        "translation": "每天学日语。"
+      }
+    ]
+  },
+  {
+    "word": "毎朝（まˇいあさ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每天早上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝コーヒーを飲みます。",
+        "translation": "每天早上喝咖啡。"
+      }
+    ]
+  },
+  {
+    "word": "毎晩（まˇいばん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每天晚上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎晩本を読みます。",
+        "translation": "每晚读书。"
+      }
+    ]
+  },
+  {
+    "word": "今年（ことし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "今年"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今年二十歳になります。",
+        "translation": "今年满二十岁。"
+      }
+    ]
+  },
+  {
+    "word": "去年（きょˇねん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "去年"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "去年日本へ行きました。",
+        "translation": "去年去了日本。"
+      }
+    ]
+  },
+  {
+    "word": "来年（らいねん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "明年"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来年結婚します。",
+        "translation": "明年结婚。"
+      }
+    ]
+  },
+  {
+    "word": "今週（こんしゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "这周"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今週は忙しいです。",
+        "translation": "这周很忙。"
+      }
+    ]
+  },
+  {
+    "word": "来週（らいしゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "下周"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来週試験があります。",
+        "translation": "下周有考试。"
+      }
+    ]
+  },
+  {
+    "word": "時間（じかん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "时间；小时"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "時間がありません。",
+        "translation": "没有时间。"
+      }
+    ]
+  },
+  {
+    "word": "週間（しゅうかん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "（数）周"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一週間休みました。",
+        "translation": "休息了一周。"
+      }
+    ]
+  },
+  {
+    "word": "分（ふˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "分（钟）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "十分待ってください。",
+        "translation": "请等十分钟。"
+      }
+    ]
+  },
+  {
+    "word": "半（はˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "半"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今は三時半です。",
+        "translation": "现在三点半。"
+      }
+    ]
+  },
+  {
+    "word": "月曜日（げつよˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期一"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "月曜日から仕事です。",
+        "translation": "星期一开始上班。"
+      }
+    ]
+  },
+  {
+    "word": "火曜日（かよˇうび）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期二"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "火曜日は暇です。",
+        "translation": "星期二有空。"
+      }
+    ]
+  },
+  {
+    "word": "水曜日（すいよˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期三"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水曜日にテストがあります。",
+        "translation": "星期三有考试。"
+      }
+    ]
+  },
+  {
+    "word": "木曜日（もくよˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期四"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "木曜日まで待ちます。",
+        "translation": "等到星期四。"
+      }
+    ]
+  },
+  {
+    "word": "金曜日（きんよˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期五"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "金曜日の夜、飲みに行きます。",
+        "translation": "星期五晚上去喝一杯。"
+      }
+    ]
+  },
+  {
+    "word": "土曜日（どよˇうび）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期六"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "土曜日に買い物をします。",
+        "translation": "星期六去购物。"
+      }
+    ]
+  },
+  {
+    "word": "日曜日（にちよˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "星期日"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日曜日は教会へ行きます。",
+        "translation": "星期日去教会。"
+      }
+    ]
+  },
+  {
+    "word": "家（いえˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "家、房子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家に帰ります。",
+        "translation": "回家。"
+      }
+    ]
+  },
+  {
+    "word": "学校（がっこう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "学校"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学校まで歩いて行きます。",
+        "translation": "走路去学校。"
+      }
+    ]
+  },
+  {
+    "word": "会社（かいしゃ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "公司"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "会社は駅の近くです。",
+        "translation": "公司在车站附近。"
+      }
+    ]
+  },
+  {
+    "word": "病院（びょういん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "医院"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "病院で薬をもらいました。",
+        "translation": "在医院拿了药。"
+      }
+    ]
+  },
+  {
+    "word": "銀行（ぎんこう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "银行"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "銀行でお金を下ろします。",
+        "translation": "在银行领钱。"
+      }
+    ]
+  },
+  {
+    "word": "郵便局（ゆうびˇんきょく）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "邮局"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "郵便局で切手を買います。",
+        "translation": "在邮局买邮票。"
+      }
+    ]
+  },
+  {
+    "word": "図書館（としょˇかん）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "图书馆"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "図書館で勉強します。",
+        "translation": "在图书馆念书。"
+      }
+    ]
+  },
+  {
+    "word": "駅（えˇき）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "车站"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅で友達を待ちます。",
+        "translation": "在车站等朋友。"
+      }
+    ]
+  },
+  {
+    "word": "店（みせˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "店"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの店は安いです。",
+        "translation": "那家店很便宜。"
+      }
+    ]
+  },
+  {
+    "word": "喫茶店（きっさˇてん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "咖啡厅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "喫茶店で話しましょう。",
+        "translation": "在咖啡厅聊吧。"
+      }
+    ]
+  },
+  {
+    "word": "食堂（しょくどう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "餐厅、食堂"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食堂で昼ご飯を食べます。",
+        "translation": "在食堂吃午餐。"
+      }
+    ]
+  },
+  {
+    "word": "公園（こうえん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "公园"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "公園を散歩します。",
+        "translation": "在公园散步。"
+      }
+    ]
+  },
+  {
+    "word": "教室（きょうしつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "教室"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "教室は三階です。",
+        "translation": "教室在三楼。"
+      }
+    ]
+  },
+  {
+    "word": "部屋（へやˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "房间"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋を掃除します。",
+        "translation": "打扫房间。"
+      }
+    ]
+  },
+  {
+    "word": "台所（だいどころ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "厨房"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母は台所にいます。",
+        "translation": "妈妈在厨房。"
+      }
+    ]
+  },
+  {
+    "word": "トˇイレ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "厕所"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "トイレはあそこです。",
+        "translation": "厕所在那边。"
+      }
+    ]
+  },
+  {
+    "word": "玄関（げˇんかん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "玄关"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "玄関で靴を脱ぎます。",
+        "translation": "在玄关脱鞋。"
+      }
+    ]
+  },
+  {
+    "word": "庭（にわ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "庭院"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "庭に花が咲いています。",
+        "translation": "庭院里花开了。"
+      }
+    ]
+  },
+  {
+    "word": "道（みち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "路、道路"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この道をまっすぐ行ってください。",
+        "translation": "请沿这条路直走。"
+      }
+    ]
+  },
+  {
+    "word": "町（まちˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "城镇、街"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この町は静かです。",
+        "translation": "这个城镇很安静。"
+      }
+    ]
+  },
+  {
+    "word": "国（くに）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "国家"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お国はどちらですか。",
+        "translation": "您是哪国人？"
+      }
+    ]
+  },
+  {
+    "word": "電車（でんしゃ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "電車で会社へ行きます。",
+        "translation": "搭电车去公司。"
+      }
+    ]
+  },
+  {
+    "word": "地下鉄（ちかてつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "地铁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "地下鉄は速いです。",
+        "translation": "地铁很快。"
+      }
+    ]
+  },
+  {
+    "word": "バˇス①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "公交车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "バスに乗ります。",
+        "translation": "搭公交车。"
+      }
+    ]
+  },
+  {
+    "word": "車（くるま）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "車で旅行します。",
+        "translation": "开车旅行。"
+      }
+    ]
+  },
+  {
+    "word": "自転車（じてˇんしゃ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "自行车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "自転車で学校へ行きます。",
+        "translation": "骑自行车上学。"
+      }
+    ]
+  },
+  {
+    "word": "飛行機（ひこˇうき）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "飞机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "飛行機で日本へ行きます。",
+        "translation": "搭飞机去日本。"
+      }
+    ]
+  },
+  {
+    "word": "タˇクシー①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "出租车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "タクシーを呼びましょう。",
+        "translation": "叫出租车吧。"
+      }
+    ]
+  },
+  {
+    "word": "切符（きっぷ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "车票"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "切符を買いました。",
+        "translation": "买了车票。"
+      }
+    ]
+  },
+  {
+    "word": "ご飯（ごˇはん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "饭、餐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ご飯を食べましたか。",
+        "translation": "吃饭了吗？"
+      }
+    ]
+  },
+  {
+    "word": "朝ご飯（あさごˇはん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "早餐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝ご飯はパンです。",
+        "translation": "早餐是面包。"
+      }
+    ]
+  },
+  {
+    "word": "昼ご飯（ひるごˇはん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "午餐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼ご飯を一緒に食べましょう。",
+        "translation": "一起吃午餐吧。"
+      }
+    ]
+  },
+  {
+    "word": "晩ご飯（ばんごˇはん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "晚餐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "晩ご飯は七時です。",
+        "translation": "晚餐是七点。"
+      }
+    ]
+  },
+  {
+    "word": "水（みず）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "水"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水を一杯ください。",
+        "translation": "请给我一杯水。"
+      }
+    ]
+  },
+  {
+    "word": "お茶（おちゃ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "茶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お茶を入れます。",
+        "translation": "泡茶。"
+      }
+    ]
+  },
+  {
+    "word": "牛乳（ぎゅうにゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "牛奶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝牛乳を飲みます。",
+        "translation": "每天早上喝牛奶。"
+      }
+    ]
+  },
+  {
+    "word": "コーヒˇー③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "咖啡"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コーヒーはいかがですか。",
+        "translation": "要来杯咖啡吗？"
+      }
+    ]
+  },
+  {
+    "word": "パˇン①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "面包"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パンを二つ買いました。",
+        "translation": "买了两个面包。"
+      }
+    ]
+  },
+  {
+    "word": "肉（にくˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "肉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "肉より魚が好きです。",
+        "translation": "比起肉更喜欢鱼。"
+      }
+    ]
+  },
+  {
+    "word": "魚（さかな）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "鱼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "魚を焼きます。",
+        "translation": "烤鱼。"
+      }
+    ]
+  },
+  {
+    "word": "野菜（やさい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "蔬菜"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "野菜をたくさん食べます。",
+        "translation": "吃很多蔬菜。"
+      }
+    ]
+  },
+  {
+    "word": "果物（くだˇもの）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "水果"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "果物が大好きです。",
+        "translation": "最喜欢水果。"
+      }
+    ]
+  },
+  {
+    "word": "卵（たまˇご）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "蛋"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "卵を三つ使います。",
+        "translation": "用三颗蛋。"
+      }
+    ]
+  },
+  {
+    "word": "塩（しおˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "盐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "塩を少し入れます。",
+        "translation": "加一点盐。"
+      }
+    ]
+  },
+  {
+    "word": "砂糖（さとˇう）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "糖"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コーヒーに砂糖を入れますか。",
+        "translation": "咖啡要加糖吗？"
+      }
+    ]
+  },
+  {
+    "word": "本（ほˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "书"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "図書館で本を借ります。",
+        "translation": "在图书馆借书。"
+      }
+    ]
+  },
+  {
+    "word": "辞書（じˇしょ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "字典"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "辞書で言葉を調べます。",
+        "translation": "用字典查单字。"
+      }
+    ]
+  },
+  {
+    "word": "新聞（しんぶん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "报纸"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝新聞を読みます。",
+        "translation": "每天早上读报。"
+      }
+    ]
+  },
+  {
+    "word": "雑誌（ざっし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "杂志"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雑誌を買いました。",
+        "translation": "买了杂志。"
+      }
+    ]
+  },
+  {
+    "word": "紙（かみˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "纸"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "紙に名前を書いてください。",
+        "translation": "请在纸上写名字。"
+      }
+    ]
+  },
+  {
+    "word": "鉛筆（えんぴつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "铅笔"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鉛筆で書きます。",
+        "translation": "用铅笔写。"
+      }
+    ]
+  },
+  {
+    "word": "ペˇン①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "笔、原子笔"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "赤いペンはありますか。",
+        "translation": "有红笔吗？"
+      }
+    ]
+  },
+  {
+    "word": "時計（とけい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "时钟、手表"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この時計は高いです。",
+        "translation": "这只表很贵。"
+      }
+    ]
+  },
+  {
+    "word": "傘（かˇさ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "伞"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "傘を忘れました。",
+        "translation": "忘了带伞。"
+      }
+    ]
+  },
+  {
+    "word": "鞄（かばん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "包包"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鞄の中に財布があります。",
+        "translation": "包包里有钱包。"
+      }
+    ]
+  },
+  {
+    "word": "財布（さいふ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "钱包"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "財布をなくしました。",
+        "translation": "钱包不见了。"
+      }
+    ]
+  },
+  {
+    "word": "鍵（かぎˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "钥匙"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ドアの鍵をかけました。",
+        "translation": "锁了门。"
+      }
+    ]
+  },
+  {
+    "word": "電話（でんわ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电话"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "後で電話します。",
+        "translation": "等一下打电话。"
+      }
+    ]
+  },
+  {
+    "word": "写真（しゃしん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "照片"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "写真を撮ってもいいですか。",
+        "translation": "可以拍照吗？"
+      }
+    ]
+  },
+  {
+    "word": "テˇレビ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电视"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夜はテレビを見ます。",
+        "translation": "晚上看电视。"
+      }
+    ]
+  },
+  {
+    "word": "ラˇジオ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "收音机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ラジオでニュースを聞きます。",
+        "translation": "用收音机听新闻。"
+      }
+    ]
+  },
+  {
+    "word": "カˇメラ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "相机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しいカメラを買いました。",
+        "translation": "买了新相机。"
+      }
+    ]
+  },
+  {
+    "word": "机（つくえ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "桌子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "机の上に本があります。",
+        "translation": "桌上有书。"
+      }
+    ]
+  },
+  {
+    "word": "椅子（いす）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "椅子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "椅子に座ってください。",
+        "translation": "请坐在椅子上。"
+      }
+    ]
+  },
+  {
+    "word": "窓（まˇど）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "窗户"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓を開けてください。",
+        "translation": "请开窗。"
+      }
+    ]
+  },
+  {
+    "word": "ドˇア①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "门"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ドアを閉めます。",
+        "translation": "关门。"
+      }
+    ]
+  },
+  {
+    "word": "服（ふくˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "衣服"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しい服がほしいです。",
+        "translation": "想要新衣服。"
+      }
+    ]
+  },
+  {
+    "word": "靴（くつˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "鞋子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "靴を履きます。",
+        "translation": "穿鞋。"
+      }
+    ]
+  },
+  {
+    "word": "帽子（ぼうし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "帽子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "帽子をかぶります。",
+        "translation": "戴帽子。"
+      }
+    ]
+  },
+  {
+    "word": "体（からだ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "身体"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "体に気をつけてください。",
+        "translation": "请注意身体。"
+      }
+    ]
+  },
+  {
+    "word": "頭（あたまˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "头"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "頭が痛いです。",
+        "translation": "头痛。"
+      }
+    ]
+  },
+  {
+    "word": "目（めˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "眼睛"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "目が悪いです。",
+        "translation": "视力不好。"
+      }
+    ]
+  },
+  {
+    "word": "耳（みみˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "耳朵"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "耳が聞こえません。",
+        "translation": "听不见。"
+      }
+    ]
+  },
+  {
+    "word": "口（くち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "嘴巴"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "口を大きく開けてください。",
+        "translation": "请把嘴张大。"
+      }
+    ]
+  },
+  {
+    "word": "手（てˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "手"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手を洗いましょう。",
+        "translation": "洗手吧。"
+      }
+    ]
+  },
+  {
+    "word": "足（あしˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "脚、腿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "足が疲れました。",
+        "translation": "脚累了。"
+      }
+    ]
+  },
+  {
+    "word": "天気（てˇんき）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "天气"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日はいい天気ですね。",
+        "translation": "今天天气真好。"
+      }
+    ]
+  },
+  {
+    "word": "雨（あˇめ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "雨"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨が降っています。",
+        "translation": "正在下雨。"
+      }
+    ]
+  },
+  {
+    "word": "雪（ゆきˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "雪"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "北海道では雪が多いです。",
+        "translation": "北海道雪很多。"
+      }
+    ]
+  },
+  {
+    "word": "風（かぜ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "风"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "風が強いです。",
+        "translation": "风很大。"
+      }
+    ]
+  },
+  {
+    "word": "空（そˇら）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "天空"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "空が青いです。",
+        "translation": "天空很蓝。"
+      }
+    ]
+  },
+  {
+    "word": "海（うˇみ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "海"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏に海へ行きます。",
+        "translation": "夏天去海边。"
+      }
+    ]
+  },
+  {
+    "word": "山（やまˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "山"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "山に登ります。",
+        "translation": "爬山。"
+      }
+    ]
+  },
+  {
+    "word": "川（かわˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "河、川"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "川で泳ぎました。",
+        "translation": "在河里游了泳。"
+      }
+    ]
+  },
+  {
+    "word": "木（きˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "树、木头"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "大きな木があります。",
+        "translation": "有一棵大树。"
+      }
+    ]
+  },
+  {
+    "word": "花（はなˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "花"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "花を買って帰ります。",
+        "translation": "买花回家。"
+      }
+    ]
+  },
+  {
+    "word": "犬（いぬˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "狗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "犬を飼っています。",
+        "translation": "有养狗。"
+      }
+    ]
+  },
+  {
+    "word": "猫（ねˇこ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "猫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫が好きです。",
+        "translation": "喜欢猫。"
+      }
+    ]
+  },
+  {
+    "word": "大きい（おおきˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "大的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "大きい荷物ですね。",
+        "translation": "好大的行李。"
+      }
+    ]
+  },
+  {
+    "word": "小さい（ちいさˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "小的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "小さい部屋です。",
+        "translation": "是个小房间。"
+      }
+    ]
+  },
+  {
+    "word": "新しい（あたらしˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "新的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しいパソコンがほしいです。",
+        "translation": "想要新电脑。"
+      }
+    ]
+  },
+  {
+    "word": "古い（ふるˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "旧的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この建物は古いです。",
+        "translation": "这栋建筑很旧。"
+      }
+    ]
+  },
+  {
+    "word": "良い（いˇい）①",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "好的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は気分がいいです。",
+        "translation": "今天心情很好。"
+      }
+    ]
+  },
+  {
+    "word": "悪い（わるˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "坏的、不好的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "頭が悪いわけではありません。",
+        "translation": "并不是头脑不好。"
+      }
+    ]
+  },
+  {
+    "word": "暑い（あつˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "（天气）热"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏はとても暑いです。",
+        "translation": "夏天非常热。"
+      }
+    ]
+  },
+  {
+    "word": "寒い（さむˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "冷"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冬は寒いです。",
+        "translation": "冬天很冷。"
+      }
+    ]
+  },
+  {
+    "word": "熱い（あつˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "（物体）烫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "このお茶は熱いです。",
+        "translation": "这杯茶很烫。"
+      }
+    ]
+  },
+  {
+    "word": "冷たい（つめたい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "冰的、冷淡的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冷たい水が飲みたいです。",
+        "translation": "想喝冰水。"
+      }
+    ]
+  },
+  {
+    "word": "高い（たかˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "高的、贵的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この店は高いです。",
+        "translation": "这家店很贵。"
+      }
+    ]
+  },
+  {
+    "word": "安い（やすˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "便宜的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここは安くておいしいです。",
+        "translation": "这里又便宜又好吃。"
+      }
+    ]
+  },
+  {
+    "word": "低い（ひくˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "低的、矮的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "声が低いです。",
+        "translation": "声音很低。"
+      }
+    ]
+  },
+  {
+    "word": "長い（ながˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "长的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "長い映画でした。",
+        "translation": "是部很长的电影。"
+      }
+    ]
+  },
+  {
+    "word": "短い（みじかˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "短的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "時間が短いです。",
+        "translation": "时间很短。"
+      }
+    ]
+  },
+  {
+    "word": "広い（ひろˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "宽广的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "広い部屋に住みたいです。",
+        "translation": "想住宽敞的房间。"
+      }
+    ]
+  },
+  {
+    "word": "狭い（せまˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "狭窄的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この道は狭いです。",
+        "translation": "这条路很窄。"
+      }
+    ]
+  },
+  {
+    "word": "多い（おˇおい）①",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "多的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "人が多いです。",
+        "translation": "人很多。"
+      }
+    ]
+  },
+  {
+    "word": "少ない（すくなˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "少的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お金が少ないです。",
+        "translation": "钱很少。"
+      }
+    ]
+  },
+  {
+    "word": "面白い（おもしろˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "有趣的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この本は面白いです。",
+        "translation": "这本书很有趣。"
+      }
+    ]
+  },
+  {
+    "word": "楽しい（たのしˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "快乐的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "旅行は楽しかったです。",
+        "translation": "旅行很开心。"
+      }
+    ]
+  },
+  {
+    "word": "難しい（むずかしˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "困难的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語は難しいですか。",
+        "translation": "日语难吗？"
+      }
+    ]
+  },
+  {
+    "word": "易しい（やさしい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "简单的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この問題は易しいです。",
+        "translation": "这题很简单。"
+      }
+    ]
+  },
+  {
+    "word": "忙しい（いそがしˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "忙碌的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今週はとても忙しいです。",
+        "translation": "这周非常忙。"
+      }
+    ]
+  },
+  {
+    "word": "早い（はやˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "早的、快的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝が早いです。",
+        "translation": "早上起得很早。"
+      }
+    ]
+  },
+  {
+    "word": "遅い（おそい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "慢的、晚的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "バスが遅いです。",
+        "translation": "公交车很慢。"
+      }
+    ]
+  },
+  {
+    "word": "美味しい（おいしい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "好吃的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "このケーキは美味しいです。",
+        "translation": "这个蛋糕很好吃。"
+      }
+    ]
+  },
+  {
+    "word": "不味い（まずˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "难吃的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この料理はまずいです。",
+        "translation": "这道菜很难吃。"
+      }
+    ]
+  },
+  {
+    "word": "可愛い（かわいˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "可爱的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "可愛い犬ですね。",
+        "translation": "好可爱的狗。"
+      }
+    ]
+  },
+  {
+    "word": "白い（しろˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "白色的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "白いシャツを着ます。",
+        "translation": "穿白衬衫。"
+      }
+    ]
+  },
+  {
+    "word": "黒い（くろˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "黑色的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "黒い猫がいます。",
+        "translation": "有一只黑猫。"
+      }
+    ]
+  },
+  {
+    "word": "赤い（あかい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "红色的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "赤いりんごを買いました。",
+        "translation": "买了红苹果。"
+      }
+    ]
+  },
+  {
+    "word": "青い（あおˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "蓝色的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "青い空が好きです。",
+        "translation": "喜欢蓝天。"
+      }
+    ]
+  },
+  {
+    "word": "好き（すきˇ）②",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "喜欢"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "音楽が好きです。",
+        "translation": "喜欢音乐。"
+      }
+    ]
+  },
+  {
+    "word": "嫌い（きらい）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "讨厌"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "納豆が嫌いです。",
+        "translation": "讨厌纳豆。"
+      }
+    ]
+  },
+  {
+    "word": "上手（じょうずˇ）③",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "擅长"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼は歌が上手です。",
+        "translation": "他很会唱歌。"
+      }
+    ]
+  },
+  {
+    "word": "下手（へたˇ）②",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "不擅长"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "料理が下手です。",
+        "translation": "不太会做菜。"
+      }
+    ]
+  },
+  {
+    "word": "元気（げˇんき）①",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "有精神、健康"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "祖母はとても元気です。",
+        "translation": "奶奶很有精神。"
+      }
+    ]
+  },
+  {
+    "word": "有名（ゆうめい）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "有名"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この店は有名です。",
+        "translation": "这家店很有名。"
+      }
+    ]
+  },
+  {
+    "word": "親切（しˇんせつ）①",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "亲切"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "店員がとても親切でした。",
+        "translation": "店员非常亲切。"
+      }
+    ]
+  },
+  {
+    "word": "静か（しˇずか）①",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "安静"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "図書館は静かです。",
+        "translation": "图书馆很安静。"
+      }
+    ]
+  },
+  {
+    "word": "賑やか（にぎˇやか）②",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "热闹"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この町は賑やかです。",
+        "translation": "这个城镇很热闹。"
+      }
+    ]
+  },
+  {
+    "word": "綺麗（きˇれい）①",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "漂亮、干净"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋が綺麗になりました。",
+        "translation": "房间变干净了。"
+      }
+    ]
+  },
+  {
+    "word": "暇（ひま）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "空闲"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日曜日は暇です。",
+        "translation": "星期日有空。"
+      }
+    ]
+  },
+  {
+    "word": "便利（べˇんり）①",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "方便"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この駅は便利です。",
+        "translation": "这个车站很方便。"
+      }
+    ]
+  },
+  {
+    "word": "簡単（かんたん）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "简单"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "使い方は簡単です。",
+        "translation": "使用方法很简单。"
+      }
+    ]
+  },
+  {
+    "word": "大丈夫（だいじょˇうぶ）③",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "没问题、不要紧"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一人で大丈夫ですか。",
+        "translation": "一个人没问题吗？"
+      }
+    ]
+  },
+  {
+    "word": "大切（たいせつ）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "重要、珍惜"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家族は大切です。",
+        "translation": "家人很重要。"
+      }
+    ]
+  },
+  {
+    "word": "大変（たいへん）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "辛苦、不得了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "仕事が大変です。",
+        "translation": "工作很辛苦。"
+      }
+    ]
+  },
+  {
+    "word": "色々（いろいろ）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "各式各样"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "色々な国へ行きました。",
+        "translation": "去过各种国家。"
+      }
+    ]
+  },
+  {
+    "word": "行く（いく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "去"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日学校へ行きます。",
+        "translation": "明天去学校。"
+      }
+    ]
+  },
+  {
+    "word": "来る（くˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "来"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "友達が家に来ます。",
+        "translation": "朋友要来家里。"
+      }
+    ]
+  },
+  {
+    "word": "帰る（かˇえる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "回去、回家"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "六時に帰ります。",
+        "translation": "六点回家。"
+      }
+    ]
+  },
+  {
+    "word": "食べる（たべˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "吃"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝ご飯を食べます。",
+        "translation": "吃早餐。"
+      }
+    ]
+  },
+  {
+    "word": "飲む（のˇむ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "喝"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水を飲みます。",
+        "translation": "喝水。"
+      }
+    ]
+  },
+  {
+    "word": "見る（みˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "看"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "映画を見ます。",
+        "translation": "看电影。"
+      }
+    ]
+  },
+  {
+    "word": "聞く（きく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "听、问"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "音楽を聞きます。",
+        "translation": "听音乐。"
+      }
+    ]
+  },
+  {
+    "word": "話す（はなˇす）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "说、谈"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語で話します。",
+        "translation": "用日语说。"
+      }
+    ]
+  },
+  {
+    "word": "読む（よˇむ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "读"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新聞を読みます。",
+        "translation": "读报。"
+      }
+    ]
+  },
+  {
+    "word": "書く（かˇく）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "写、画"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手紙を書きます。",
+        "translation": "写信。"
+      }
+    ]
+  },
+  {
+    "word": "買う（かう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "买"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パンを買います。",
+        "translation": "买面包。"
+      }
+    ]
+  },
+  {
+    "word": "売る（うる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "卖"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この店は野菜を売っています。",
+        "translation": "这家店卖蔬菜。"
+      }
+    ]
+  },
+  {
+    "word": "起きる（おきˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "起床、起来"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎日七時に起きます。",
+        "translation": "每天七点起床。"
+      }
+    ]
+  },
+  {
+    "word": "寝る（ねる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "睡觉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "十一時に寝ます。",
+        "translation": "十一点睡。"
+      }
+    ]
+  },
+  {
+    "word": "働く（はたらく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "工作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "銀行で働いています。",
+        "translation": "在银行工作。"
+      }
+    ]
+  },
+  {
+    "word": "休む（やすˇむ）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "休息、请假"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は会社を休みます。",
+        "translation": "今天向公司请假。"
+      }
+    ]
+  },
+  {
+    "word": "勉強する（べんきょうする）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "学习、念书"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "図書館で勉強します。",
+        "translation": "在图书馆念书。"
+      }
+    ]
+  },
+  {
+    "word": "教える（おしえる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "教、告诉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語を教えています。",
+        "translation": "在教日语。"
+      }
+    ]
+  },
+  {
+    "word": "習う（ならˇう）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "学（技艺）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ピアノを習っています。",
+        "translation": "在学钢琴。"
+      }
+    ]
+  },
+  {
+    "word": "分かる（わかˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "懂、明白"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "意味が分かりました。",
+        "translation": "明白意思了。"
+      }
+    ]
+  },
+  {
+    "word": "知る（しる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "知道、认识"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼の名前を知っていますか。",
+        "translation": "你知道他的名字吗？"
+      }
+    ]
+  },
+  {
+    "word": "会う（あˇう）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "见面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅で友達に会いました。",
+        "translation": "在车站遇到朋友。"
+      }
+    ]
+  },
+  {
+    "word": "待つ（まˇつ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "等"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここで待ってください。",
+        "translation": "请在这里等。"
+      }
+    ]
+  },
+  {
+    "word": "使う（つかう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "使用"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "箸を使います。",
+        "translation": "用筷子。"
+      }
+    ]
+  },
+  {
+    "word": "作る（つくˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "制作、做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母は昼ご飯を作ります。",
+        "translation": "妈妈做午餐。"
+      }
+    ]
+  },
+  {
+    "word": "持つ（もˇつ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "拿、持有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "荷物を持ちましょうか。",
+        "translation": "我帮你拿行李吧？"
+      }
+    ]
+  },
+  {
+    "word": "立つ（たˇつ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "站立"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "席を立ちます。",
+        "translation": "站起来离座。"
+      }
+    ]
+  },
+  {
+    "word": "座る（すわる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "坐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どうぞ座ってください。",
+        "translation": "请坐。"
+      }
+    ]
+  },
+  {
+    "word": "歩く（あるˇく）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "走路"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅まで歩きます。",
+        "translation": "走到车站。"
+      }
+    ]
+  },
+  {
+    "word": "走る（はしˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "跑"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝公園を走ります。",
+        "translation": "每天早上在公园跑步。"
+      }
+    ]
+  },
+  {
+    "word": "泳ぐ（およˇぐ）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "游泳"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "海で泳ぎます。",
+        "translation": "在海里游泳。"
+      }
+    ]
+  },
+  {
+    "word": "飛ぶ（とぶ）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "飞"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鳥が空を飛んでいます。",
+        "translation": "鸟在天上飞。"
+      }
+    ]
+  },
+  {
+    "word": "入る（はˇいる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "进入"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋に入ります。",
+        "translation": "进房间。"
+      }
+    ]
+  },
+  {
+    "word": "出る（でˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "出去、出现"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家を出ます。",
+        "translation": "出门。"
+      }
+    ]
+  },
+  {
+    "word": "乗る（のる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "搭乘"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "バスに乗ります。",
+        "translation": "搭公交车。"
+      }
+    ]
+  },
+  {
+    "word": "降りる（おりˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "下车、下来"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "次の駅で降ります。",
+        "translation": "在下一站下车。"
+      }
+    ]
+  },
+  {
+    "word": "開ける（あける）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "打开"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓を開けます。",
+        "translation": "开窗。"
+      }
+    ]
+  },
+  {
+    "word": "閉める（しめˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "关闭"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ドアを閉めてください。",
+        "translation": "请关门。"
+      }
+    ]
+  },
+  {
+    "word": "着る（きる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "穿（上衣）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コートを着ます。",
+        "translation": "穿大衣。"
+      }
+    ]
+  },
+  {
+    "word": "脱ぐ（ぬˇぐ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "脱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "靴を脱いでください。",
+        "translation": "请脱鞋。"
+      }
+    ]
+  },
+  {
+    "word": "洗う（あらう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "洗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手を洗います。",
+        "translation": "洗手。"
+      }
+    ]
+  },
+  {
+    "word": "掃除する（そうじする）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "打扫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋を掃除します。",
+        "translation": "打扫房间。"
+      }
+    ]
+  },
+  {
+    "word": "洗濯する（せんたくする）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "洗衣服"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "週末に洗濯します。",
+        "translation": "周末洗衣服。"
+      }
+    ]
+  },
+  {
+    "word": "料理する（りょˇうりする）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "做菜"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今晩は私が料理します。",
+        "translation": "今晚我来做菜。"
+      }
+    ]
+  },
+  {
+    "word": "撮る（とˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "拍照"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "写真を撮ります。",
+        "translation": "拍照。"
+      }
+    ]
+  },
+  {
+    "word": "遊ぶ（あそぶ）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "玩"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供が公園で遊んでいます。",
+        "translation": "小孩在公园玩。"
+      }
+    ]
+  },
+  {
+    "word": "歌う（うたう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "唱歌"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "カラオケで歌います。",
+        "translation": "在卡拉OK唱歌。"
+      }
+    ]
+  },
+  {
+    "word": "死ぬ（しぬ）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "死、死亡"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "祖父は去年死にました。",
+        "translation": "我祖父去年过世了。"
+      }
+    ]
+  },
+  {
+    "word": "とても⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "非常"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "とても面白かったです。",
+        "translation": "非常有趣。"
+      }
+    ]
+  },
+  {
+    "word": "少し（すこˇし）②",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "一点点"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "少し疲れました。",
+        "translation": "有点累。"
+      }
+    ]
+  },
+  {
+    "word": "たくさˇん③",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "很多"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本をたくさん読みます。",
+        "translation": "读很多书。"
+      }
+    ]
+  },
+  {
+    "word": "よˇく①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "经常、好好地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "よく映画を見ます。",
+        "translation": "常看电影。"
+      }
+    ]
+  },
+  {
+    "word": "時々（ときどき）⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "有时候"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "時々日本語で話します。",
+        "translation": "有时用日语聊天。"
+      }
+    ]
+  },
+  {
+    "word": "いˇつも①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "总是"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いつも七時に起きます。",
+        "translation": "总是七点起床。"
+      }
+    ]
+  },
+  {
+    "word": "もˇう①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "已经"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もう食べました。",
+        "translation": "已经吃过了。"
+      }
+    ]
+  },
+  {
+    "word": "まˇだ①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "还（没）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まだ終わっていません。",
+        "translation": "还没结束。"
+      }
+    ]
+  },
+  {
+    "word": "すˇぐに①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "马上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "すぐに行きます。",
+        "translation": "马上去。"
+      }
+    ]
+  },
+  {
+    "word": "ゆっくˇり③",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "慢慢地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ゆっくり話してください。",
+        "translation": "请慢慢说。"
+      }
+    ]
+  },
+  {
+    "word": "一緒に（いっしょに）⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "一起"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一緒に帰りましょう。",
+        "translation": "一起回家吧。"
+      }
+    ]
+  },
+  {
+    "word": "まっすˇぐ③",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "直直地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まっすぐ行ってください。",
+        "translation": "请直走。"
+      }
+    ]
+  },
+  {
+    "word": "本当に（ほんとうにˇ）⑤",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "真的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本当にありがとうございます。",
+        "translation": "真的很谢谢你。"
+      }
+    ]
+  },
+  {
+    "word": "一番（いちˇばん）②",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "最"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏が一番好きです。",
+        "translation": "最喜欢夏天。"
+      }
+    ]
+  },
+  {
+    "word": "だんだん⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "渐渐地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "だんだん寒くなりました。",
+        "translation": "渐渐变冷了。"
+      }
+    ]
+  },
+  {
+    "word": "また⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "又、再"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "また明日会いましょう。",
+        "translation": "明天再见。"
+      }
+    ]
+  },
+  {
+    "word": "それから⓪",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "然后"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "買い物をして、それから帰りました。",
+        "translation": "买了东西然后回家。"
+      }
+    ]
+  },
+  {
+    "word": "でˇも①",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "但是"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高いです。でも、おいしいです。",
+        "translation": "很贵，但是很好吃。"
+      }
+    ]
+  },
+  {
+    "word": "だˇから①",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "所以"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨です。だから、行きません。",
+        "translation": "下雨，所以不去。"
+      }
+    ]
+  },
+  {
+    "word": "一つ（ひとˇつ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "りんごを一つください。",
+        "translation": "请给我一个苹果。"
+      }
+    ]
+  },
+  {
+    "word": "二つ（ふたつˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "两个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "卵が二つあります。",
+        "translation": "有两个鸡蛋。"
+      }
+    ]
+  },
+  {
+    "word": "三つ（みっつˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "三个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "みかんを三つ買いました。",
+        "translation": "买了三个橘子。"
+      }
+    ]
+  },
+  {
+    "word": "四つ（よっつˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "四个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "箱が四つあります。",
+        "translation": "有四个箱子。"
+      }
+    ]
+  },
+  {
+    "word": "五つ（いつˇつ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "五个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "飴を五つもらいました。",
+        "translation": "拿到五颗糖。"
+      }
+    ]
+  },
+  {
+    "word": "六つ（むっつˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "六个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パンを六つ焼きます。",
+        "translation": "烤六个面包。"
+      }
+    ]
+  },
+  {
+    "word": "七つ（ななˇつ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "七个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "質問が七つあります。",
+        "translation": "有七个问题。"
+      }
+    ]
+  },
+  {
+    "word": "八つ（やっつˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "八个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ケーキを八つに切ります。",
+        "translation": "把蛋糕切成八块。"
+      }
+    ]
+  },
+  {
+    "word": "九つ（ここˇのつ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "九个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "席が九つ空いています。",
+        "translation": "有九个空位。"
+      }
+    ]
+  },
+  {
+    "word": "十（とˇお）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "十个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "卵は十で足ります。",
+        "translation": "十颗蛋就够了。"
+      }
+    ]
+  },
+  {
+    "word": "百（ひゃくˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一百"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "百人ぐらい来ました。",
+        "translation": "大概来了一百人。"
+      }
+    ]
+  },
+  {
+    "word": "千（せˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一千"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "千円札を出しました。",
+        "translation": "拿出一千日圆纸钞。"
+      }
+    ]
+  },
+  {
+    "word": "万（まˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一万"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一万円貸してください。",
+        "translation": "请借我一万日圆。"
+      }
+    ]
+  },
+  {
+    "word": "円（えˇん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "日圆"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これは五百円です。",
+        "translation": "这个五百日圆。"
+      }
+    ]
+  },
+  {
+    "word": "番号（ばんごˇう）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "号码"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "電話番号を教えてください。",
+        "translation": "请告诉我电话号码。"
+      }
+    ]
+  },
+  {
+    "word": "枚（まい） 一枚（いちˇまい）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～张（薄物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "切手を三枚ください。",
+        "translation": "请给我三张邮票。"
+      }
+    ]
+  },
+  {
+    "word": "台（だい） 一台（いちˇだい）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～台（机器车辆）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "車が二台あります。",
+        "translation": "有两台车。"
+      }
+    ]
+  },
+  {
+    "word": "冊（さつ） 一冊（いっさつˇ）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～本（书册）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本を五冊借りました。",
+        "translation": "借了五本书。"
+      }
+    ]
+  },
+  {
+    "word": "匹（ひき） 一匹（いっぴきˇ）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～只（小动物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫が三匹います。",
+        "translation": "有三只猫。"
+      }
+    ]
+  },
+  {
+    "word": "回（かい） 一回（いっかˇい）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～次"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一日に三回歯を磨きます。",
+        "translation": "一天刷三次牙。"
+      }
+    ]
+  },
+  {
+    "word": "階（かい） 一階（いっかい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～楼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋は五階にあります。",
+        "translation": "房间在五楼。"
+      }
+    ]
+  },
+  {
+    "word": "度（ど） 一度（いちどˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "～度；～次"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は三十度あります。",
+        "translation": "今天有三十度。"
+      }
+    ]
+  },
+  {
+    "word": "一昨日（おととˇい）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "前天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一昨日、京都へ行きました。",
+        "translation": "前天去了京都。"
+      }
+    ]
+  },
+  {
+    "word": "明後日（あさˇって）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "后天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明後日、試験があります。",
+        "translation": "后天有考试。"
+      }
+    ]
+  },
+  {
+    "word": "先週（せんしゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "上周"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "先週は忙しかったです。",
+        "translation": "上周很忙。"
+      }
+    ]
+  },
+  {
+    "word": "今月（こんげつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "这个月"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今月は雨が多いです。",
+        "translation": "这个月雨很多。"
+      }
+    ]
+  },
+  {
+    "word": "先月（せˇんげつ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "上个月"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "先月、引っ越しました。",
+        "translation": "上个月搬家了。"
+      }
+    ]
+  },
+  {
+    "word": "来月（らˇいげつ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "下个月"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来月、国へ帰ります。",
+        "translation": "下个月回国。"
+      }
+    ]
+  },
+  {
+    "word": "毎週（まいしゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每周"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎週日曜日に休みます。",
+        "translation": "每周日休息。"
+      }
+    ]
+  },
+  {
+    "word": "毎月（まいつき）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每个月"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎月本を買います。",
+        "translation": "每个月买书。"
+      }
+    ]
+  },
+  {
+    "word": "毎年（まいとし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "每年"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎年夏に海へ行きます。",
+        "translation": "每年夏天去海边。"
+      }
+    ]
+  },
+  {
+    "word": "時（ときˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "时候"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供の時、よく遊びました。",
+        "translation": "小时候常玩耍。"
+      }
+    ]
+  },
+  {
+    "word": "春（はˇる）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "春天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "春は花がきれいです。",
+        "translation": "春天花很漂亮。"
+      }
+    ]
+  },
+  {
+    "word": "夏（なつˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "夏天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏は海で泳ぎます。",
+        "translation": "夏天在海里游泳。"
+      }
+    ]
+  },
+  {
+    "word": "秋（あˇき）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "秋天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "秋は涼しくなります。",
+        "translation": "秋天会变凉。"
+      }
+    ]
+  },
+  {
+    "word": "冬（ふゆˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "冬天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冬は雪が降ります。",
+        "translation": "冬天会下雪。"
+      }
+    ]
+  },
+  {
+    "word": "誕生日（たんじょˇうび）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "生日"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誕生日はいつですか。",
+        "translation": "你的生日是什么时候？"
+      }
+    ]
+  },
+  {
+    "word": "週末（しゅうまつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "周末"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "週末に映画を見ます。",
+        "translation": "周末看电影。"
+      }
+    ]
+  },
+  {
+    "word": "休み（やすみˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "休息；假日"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日は休みです。",
+        "translation": "明天放假。"
+      }
+    ]
+  },
+  {
+    "word": "隣（となり）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "隔壁；旁边"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "隣の人は台湾人です。",
+        "translation": "隔壁的人是台湾人。"
+      }
+    ]
+  },
+  {
+    "word": "横（よこ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "旁边；横向"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "銀行は駅の横にあります。",
+        "translation": "银行在车站旁边。"
+      }
+    ]
+  },
+  {
+    "word": "前（まˇえ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "前面；之前"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家の前に木があります。",
+        "translation": "家门前有一棵树。"
+      }
+    ]
+  },
+  {
+    "word": "後ろ（うしろ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "后面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学校の後ろに公園があります。",
+        "translation": "学校后面有公园。"
+      }
+    ]
+  },
+  {
+    "word": "上（うえ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "上面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "机の上に本があります。",
+        "translation": "桌上有书。"
+      }
+    ]
+  },
+  {
+    "word": "下（した）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "下面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "椅子の下に鞄があります。",
+        "translation": "椅子下面有包包。"
+      }
+    ]
+  },
+  {
+    "word": "中（なˇか）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "里面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "箱の中に何がありますか。",
+        "translation": "箱子里有什么？"
+      }
+    ]
+  },
+  {
+    "word": "外（そˇと）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "外面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "外は寒いです。",
+        "translation": "外面很冷。"
+      }
+    ]
+  },
+  {
+    "word": "右（みぎ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "右边"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "次の角を右に曲がります。",
+        "translation": "下个转角右转。"
+      }
+    ]
+  },
+  {
+    "word": "左（ひだり）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "左边"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "郵便局は左にあります。",
+        "translation": "邮局在左边。"
+      }
+    ]
+  },
+  {
+    "word": "近く（ちかˇく）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "附近"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "近くにコンビニがあります。",
+        "translation": "附近有便利商店。"
+      }
+    ]
+  },
+  {
+    "word": "隅（すˇみ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "角落"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋の隅に猫がいます。",
+        "translation": "房间角落有只猫。"
+      }
+    ]
+  },
+  {
+    "word": "東（ひがし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "东"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "太陽は東から出ます。",
+        "translation": "太阳从东边升起。"
+      }
+    ]
+  },
+  {
+    "word": "西（にし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "西"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "西の空が赤いです。",
+        "translation": "西边的天空红红的。"
+      }
+    ]
+  },
+  {
+    "word": "南（みなみ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "南"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "南の国は暖かいです。",
+        "translation": "南方的国家很温暖。"
+      }
+    ]
+  },
+  {
+    "word": "北（きた）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "北"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "北から風が吹いています。",
+        "translation": "风从北边吹来。"
+      }
+    ]
+  },
+  {
+    "word": "交差点（こうさてん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "十字路口"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "交差点で信号を待ちます。",
+        "translation": "在十字路口等红绿灯。"
+      }
+    ]
+  },
+  {
+    "word": "橋（はしˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "桥"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "橋を渡ると駅です。",
+        "translation": "过桥就是车站。"
+      }
+    ]
+  },
+  {
+    "word": "空港（くうこう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "机场"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "空港までタクシーで行きます。",
+        "translation": "搭出租车去机场。"
+      }
+    ]
+  },
+  {
+    "word": "建物（たてˇもの）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "建筑物"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの白い建物は病院です。",
+        "translation": "那栋白色建筑是医院。"
+      }
+    ]
+  },
+  {
+    "word": "市（しˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "市"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この市には大学が二つあります。",
+        "translation": "这个市有两所大学。"
+      }
+    ]
+  },
+  {
+    "word": "村（むらˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "村庄"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "小さい村に住んでいます。",
+        "translation": "住在小村庄里。"
+      }
+    ]
+  },
+  {
+    "word": "世界（せˇかい）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "世界"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "世界には多くの国があります。",
+        "translation": "世界上有很多国家。"
+      }
+    ]
+  },
+  {
+    "word": "地図（ちˇず）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "地图"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "地図を見て道を探します。",
+        "translation": "看地图找路。"
+      }
+    ]
+  },
+  {
+    "word": "デパˇート②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "百货公司"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "デパートで服を買いました。",
+        "translation": "在百货公司买了衣服。"
+      }
+    ]
+  },
+  {
+    "word": "スˇーパー①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "超市"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "スーパーで野菜を買います。",
+        "translation": "在超市买蔬菜。"
+      }
+    ]
+  },
+  {
+    "word": "コンビニ⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "便利商店"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コンビニでお茶を買いました。",
+        "translation": "在便利商店买了茶。"
+      }
+    ]
+  },
+  {
+    "word": "ホˇテル①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "酒店"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅の前のホテルに泊まります。",
+        "translation": "住车站前的酒店。"
+      }
+    ]
+  },
+  {
+    "word": "レˇストラン①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "餐厅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "レストランで晩ご飯を食べました。",
+        "translation": "在餐厅吃了晚餐。"
+      }
+    ]
+  },
+  {
+    "word": "ビˇル①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "大楼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "会社は高いビルの中にあります。",
+        "translation": "公司在一栋高楼里。"
+      }
+    ]
+  },
+  {
+    "word": "アパˇート②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "公寓"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅の近くのアパートに住んでいます。",
+        "translation": "住在车站附近的公寓。"
+      }
+    ]
+  },
+  {
+    "word": "プˇール①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "游泳池"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏休みにプールで泳ぎます。",
+        "translation": "暑假在游泳池游泳。"
+      }
+    ]
+  },
+  {
+    "word": "映画館（えいがˇかん）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电影院"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "映画館で新しい映画を見ました。",
+        "translation": "在电影院看了新电影。"
+      }
+    ]
+  },
+  {
+    "word": "大学（だいがく）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "大学"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄は大学の学生です。",
+        "translation": "哥哥是大学生。"
+      }
+    ]
+  },
+  {
+    "word": "冷蔵庫（れいぞˇうこ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "冰箱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "牛乳を冷蔵庫に入れます。",
+        "translation": "把牛奶放进冰箱。"
+      }
+    ]
+  },
+  {
+    "word": "電子レンジ（でんしレˇンジ）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "微波炉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ご飯を電子レンジで温めます。",
+        "translation": "用微波炉加热饭。"
+      }
+    ]
+  },
+  {
+    "word": "洗濯機（せんたくˇき）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "洗衣机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "洗濯機でシャツを洗います。",
+        "translation": "用洗衣机洗衬衫。"
+      }
+    ]
+  },
+  {
+    "word": "エアコン⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "冷气"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暑いのでエアコンをつけます。",
+        "translation": "很热所以开冷气。"
+      }
+    ]
+  },
+  {
+    "word": "ベˇッド①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "床"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夜十一時にベッドに入ります。",
+        "translation": "晚上十一点上床。"
+      }
+    ]
+  },
+  {
+    "word": "布団（ふとん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "棉被"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寒いので布団をもう一枚出します。",
+        "translation": "很冷所以再拿一条棉被。"
+      }
+    ]
+  },
+  {
+    "word": "棚（たな）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "架子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "棚に皿を並べます。",
+        "translation": "把盘子排在架子上。"
+      }
+    ]
+  },
+  {
+    "word": "本棚（ほˇんだな）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "书架"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本棚に辞書を戻します。",
+        "translation": "把字典放回书架。"
+      }
+    ]
+  },
+  {
+    "word": "箱（はこ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "箱子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この箱は重いです。",
+        "translation": "这个箱子很重。"
+      }
+    ]
+  },
+  {
+    "word": "皿（さら）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "盘子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "皿を三枚洗いました。",
+        "translation": "洗了三个盘子。"
+      }
+    ]
+  },
+  {
+    "word": "茶碗（ちゃわん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "碗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "茶碗にご飯をよそいます。",
+        "translation": "把饭盛进碗里。"
+      }
+    ]
+  },
+  {
+    "word": "コップ⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "杯子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コップに水を入れます。",
+        "translation": "把水倒进杯子。"
+      }
+    ]
+  },
+  {
+    "word": "スプˇーン②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "汤匙"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "スプーンでスープを飲みます。",
+        "translation": "用汤匙喝汤。"
+      }
+    ]
+  },
+  {
+    "word": "フォˇーク①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "叉子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "フォークで肉を食べます。",
+        "translation": "用叉子吃肉。"
+      }
+    ]
+  },
+  {
+    "word": "ナˇイフ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "刀子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ナイフでパンを切ります。",
+        "translation": "用刀切面包。"
+      }
+    ]
+  },
+  {
+    "word": "箸（はˇし）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "筷子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "箸でご飯を食べます。",
+        "translation": "用筷子吃饭。"
+      }
+    ]
+  },
+  {
+    "word": "石鹸（せっけん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "肥皂"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "石鹸で手を洗います。",
+        "translation": "用肥皂洗手。"
+      }
+    ]
+  },
+  {
+    "word": "タˇオル①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "毛巾"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "タオルで顔を拭きます。",
+        "translation": "用毛巾擦脸。"
+      }
+    ]
+  },
+  {
+    "word": "歯ブラシ（はブˇラシ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "牙刷"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しい歯ブラシを買いました。",
+        "translation": "买了新牙刷。"
+      }
+    ]
+  },
+  {
+    "word": "鏡（かがみˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "镜子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鏡を見て髪を直します。",
+        "translation": "照镜子整理头发。"
+      }
+    ]
+  },
+  {
+    "word": "電気（でˇんき）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电；电灯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋の電気を消してください。",
+        "translation": "请关掉房间的灯。"
+      }
+    ]
+  },
+  {
+    "word": "カレˇンダー②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "月历"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "壁にカレンダーをかけます。",
+        "translation": "把月历挂在墙上。"
+      }
+    ]
+  },
+  {
+    "word": "壁（かべ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "墙壁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "壁に写真をはります。",
+        "translation": "把照片贴在墙上。"
+      }
+    ]
+  },
+  {
+    "word": "眼鏡（めˇがね）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "眼镜"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "眼鏡をかけて本を読みます。",
+        "translation": "戴眼镜看书。"
+      }
+    ]
+  },
+  {
+    "word": "ハンカチ⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "手帕"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ハンカチをポケットに入れます。",
+        "translation": "把手帕放进口袋。"
+      }
+    ]
+  },
+  {
+    "word": "ポˇケット①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "口袋"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ポケットに鍵を入れました。",
+        "translation": "把钥匙放进口袋。"
+      }
+    ]
+  },
+  {
+    "word": "ボタン⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "钮扣；按钮"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "このボタンを押してください。",
+        "translation": "请按这个按钮。"
+      }
+    ]
+  },
+  {
+    "word": "食べ物（たべもˇの）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "食物"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "好きな食べ物は何ですか。",
+        "translation": "你喜欢的食物是什么？"
+      }
+    ]
+  },
+  {
+    "word": "飲み物（のみもˇの）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "饮料"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冷たい飲み物が欲しいです。",
+        "translation": "想要冰的饮料。"
+      }
+    ]
+  },
+  {
+    "word": "弁当（べんとˇう）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "便当"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼は弁当を食べます。",
+        "translation": "中午吃便当。"
+      }
+    ]
+  },
+  {
+    "word": "お菓子（おかˇし）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "点心；零食"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供にお菓子をあげました。",
+        "translation": "给了小孩零食。"
+      }
+    ]
+  },
+  {
+    "word": "米（こめˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "米"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本では米をよく食べます。",
+        "translation": "在日本常吃米。"
+      }
+    ]
+  },
+  {
+    "word": "スˇープ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "汤"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝はパンとスープを食べます。",
+        "translation": "早上吃面包和汤。"
+      }
+    ]
+  },
+  {
+    "word": "サˇラダ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "沙拉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "野菜のサラダを作ります。",
+        "translation": "做蔬菜沙拉。"
+      }
+    ]
+  },
+  {
+    "word": "ケˇーキ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "蛋糕"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誕生日にケーキを食べました。",
+        "translation": "生日吃了蛋糕。"
+      }
+    ]
+  },
+  {
+    "word": "ジュˇース①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "果汁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "オレンジジュースを飲みます。",
+        "translation": "喝柳橙汁。"
+      }
+    ]
+  },
+  {
+    "word": "ビˇール①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "啤酒"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "父は毎晩ビールを飲みます。",
+        "translation": "爸爸每晚喝啤酒。"
+      }
+    ]
+  },
+  {
+    "word": "お酒（おさけ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "酒"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お酒は飲みません。",
+        "translation": "我不喝酒。"
+      }
+    ]
+  },
+  {
+    "word": "飴（あめ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "糖果"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "かばんに飴が入っています。",
+        "translation": "包包里有糖果。"
+      }
+    ]
+  },
+  {
+    "word": "バˇター①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "奶油"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パンにバターを塗ります。",
+        "translation": "在面包上涂奶油。"
+      }
+    ]
+  },
+  {
+    "word": "首（くび）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "脖子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "首が痛いです。",
+        "translation": "脖子痛。"
+      }
+    ]
+  },
+  {
+    "word": "背（せ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "身高；背"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "弟は背が高いです。",
+        "translation": "弟弟个子高。"
+      }
+    ]
+  },
+  {
+    "word": "病気（びょうき）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "生病"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "病気で学校を休みました。",
+        "translation": "因为生病没去学校。"
+      }
+    ]
+  },
+  {
+    "word": "風邪（かぜ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "感冒"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "風邪をひいて熱があります。",
+        "translation": "感冒发烧了。"
+      }
+    ]
+  },
+  {
+    "word": "声（こˇえ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "声音（人・动物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "先生の声は大きいです。",
+        "translation": "老师的声音很大。"
+      }
+    ]
+  },
+  {
+    "word": "音（おとˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "声音（物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "外で大きい音がしました。",
+        "translation": "外面发出很大的声音。"
+      }
+    ]
+  },
+  {
+    "word": "力（ちからˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "力气"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "荷物が重くて力が要ります。",
+        "translation": "行李很重需要力气。"
+      }
+    ]
+  },
+  {
+    "word": "授業（じゅˇぎょう）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "课；上课"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "授業は九時に始まります。",
+        "translation": "课九点开始。"
+      }
+    ]
+  },
+  {
+    "word": "質問（しつもん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "问题；提问"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "質問があります。",
+        "translation": "我有问题。"
+      }
+    ]
+  },
+  {
+    "word": "問題（もんだい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "问题"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この問題は難しいです。",
+        "translation": "这个问题很难。"
+      }
+    ]
+  },
+  {
+    "word": "答え（こたˇえ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "答案"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "答えは三番です。",
+        "translation": "答案是三号。"
+      }
+    ]
+  },
+  {
+    "word": "言葉（ことばˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "词语；语言"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しい言葉を覚えます。",
+        "translation": "记新的词。"
+      }
+    ]
+  },
+  {
+    "word": "字（じˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "字"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "字が小さくて読めません。",
+        "translation": "字太小看不清楚。"
+      }
+    ]
+  },
+  {
+    "word": "漢字（かんじ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "汉字"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この漢字の読み方を教えてください。",
+        "translation": "请告诉我这个汉字怎么念。"
+      }
+    ]
+  },
+  {
+    "word": "名前（なまえ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "名字"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここに名前を書いてください。",
+        "translation": "请在这里写名字。"
+      }
+    ]
+  },
+  {
+    "word": "住所（じゅˇうしょ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "地址"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "住所と電話番号を書きます。",
+        "translation": "写下地址和电话号码。"
+      }
+    ]
+  },
+  {
+    "word": "留学生（りゅうがˇくせい）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "留学生"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "クラスに留学生が三人います。",
+        "translation": "班上有三个留学生。"
+      }
+    ]
+  },
+  {
+    "word": "クˇラス①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "班级"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "同じクラスの友達です。",
+        "translation": "是同班的朋友。"
+      }
+    ]
+  },
+  {
+    "word": "テˇスト①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "考试"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日、日本語のテストがあります。",
+        "translation": "明天有日文考试。"
+      }
+    ]
+  },
+  {
+    "word": "ニュˇース①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "新闻"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎晩ニュースを見ます。",
+        "translation": "每晚看新闻。"
+      }
+    ]
+  },
+  {
+    "word": "手紙（てがみ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "信"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母に手紙を書きます。",
+        "translation": "写信给妈妈。"
+      }
+    ]
+  },
+  {
+    "word": "葉書（はがき）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "明信片"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "旅行先から葉書を出しました。",
+        "translation": "从旅行地寄了明信片。"
+      }
+    ]
+  },
+  {
+    "word": "切手（きって）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "邮票"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "封筒に切手をはります。",
+        "translation": "在信封上贴邮票。"
+      }
+    ]
+  },
+  {
+    "word": "封筒（ふうとう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "信封"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "封筒に手紙を入れます。",
+        "translation": "把信放进信封。"
+      }
+    ]
+  },
+  {
+    "word": "音楽（おˇんがく）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "音乐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "音楽を聞きながら勉強します。",
+        "translation": "边听音乐边念书。"
+      }
+    ]
+  },
+  {
+    "word": "映画（えˇいが）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电影"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "週末に映画を見に行きます。",
+        "translation": "周末去看电影。"
+      }
+    ]
+  },
+  {
+    "word": "スポˇーツ②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "运动"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どんなスポーツが好きですか。",
+        "translation": "你喜欢什么运动？"
+      }
+    ]
+  },
+  {
+    "word": "旅行（りょこう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "旅行"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏休みに旅行します。",
+        "translation": "暑假去旅行。"
+      }
+    ]
+  },
+  {
+    "word": "買い物（かいもの）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "购物"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "午後、買い物に行きます。",
+        "translation": "下午去买东西。"
+      }
+    ]
+  },
+  {
+    "word": "散歩（さんぽ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "散步"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝、公園を散歩します。",
+        "translation": "早上在公园散步。"
+      }
+    ]
+  },
+  {
+    "word": "歌（うたˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "歌"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本の歌を歌います。",
+        "translation": "唱日本歌。"
+      }
+    ]
+  },
+  {
+    "word": "絵（えˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "画"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供が絵をかいています。",
+        "translation": "小孩在画画。"
+      }
+    ]
+  },
+  {
+    "word": "パˇーティー①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "派对"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "金曜日にパーティーがあります。",
+        "translation": "星期五有派对。"
+      }
+    ]
+  },
+  {
+    "word": "プレˇゼント②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "礼物"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "友達にプレゼントをあげます。",
+        "translation": "送礼物给朋友。"
+      }
+    ]
+  },
+  {
+    "word": "動物（どうぶつ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "动物"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "動物園でパンダを見ました。",
+        "translation": "在动物园看了熊猫。"
+      }
+    ]
+  },
+  {
+    "word": "牛（うし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "牛"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "牧場に牛がたくさんいます。",
+        "translation": "牧场有很多牛。"
+      }
+    ]
+  },
+  {
+    "word": "馬（うまˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "马"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "馬に乗ったことがあります。",
+        "translation": "我骑过马。"
+      }
+    ]
+  },
+  {
+    "word": "重い（おもい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "重的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この鞄は重いです。",
+        "translation": "这个包包很重。"
+      }
+    ]
+  },
+  {
+    "word": "軽い（かるい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "轻的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この荷物は軽いです。",
+        "translation": "这件行李很轻。"
+      }
+    ]
+  },
+  {
+    "word": "強い（つよˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "强的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は風が強いです。",
+        "translation": "今天风很大。"
+      }
+    ]
+  },
+  {
+    "word": "弱い（よわˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "弱的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私はお酒に弱いです。",
+        "translation": "我酒量不好。"
+      }
+    ]
+  },
+  {
+    "word": "若い（わかˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "年轻的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの先生はまだ若いです。",
+        "translation": "那位老师还很年轻。"
+      }
+    ]
+  },
+  {
+    "word": "丸い（まるい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "圆的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "月が丸いです。",
+        "translation": "月亮是圆的。"
+      }
+    ]
+  },
+  {
+    "word": "汚い（きたなˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "脏的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手が汚いので洗います。",
+        "translation": "手脏了要洗。"
+      }
+    ]
+  },
+  {
+    "word": "危ない（あぶない）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "危险的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここは車が多くて危ないです。",
+        "translation": "这里车多很危险。"
+      }
+    ]
+  },
+  {
+    "word": "痛い（いたˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "痛的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "頭が痛いです。",
+        "translation": "头痛。"
+      }
+    ]
+  },
+  {
+    "word": "涼しい（すずしˇい）③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "凉爽的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "秋は涼しくて気持ちいいです。",
+        "translation": "秋天凉爽很舒服。"
+      }
+    ]
+  },
+  {
+    "word": "暖かい（あたたかˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "温暖的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は暖かいです。",
+        "translation": "今天很暖和。"
+      }
+    ]
+  },
+  {
+    "word": "遠い（とおい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "远的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅は家から遠いです。",
+        "translation": "车站离家很远。"
+      }
+    ]
+  },
+  {
+    "word": "近い（ちかˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "近的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学校は駅に近いです。",
+        "translation": "学校离车站很近。"
+      }
+    ]
+  },
+  {
+    "word": "速い（はやˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "快的（速度）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この電車は速いです。",
+        "translation": "这班电车很快。"
+      }
+    ]
+  },
+  {
+    "word": "欲しい（ほしˇい）②",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "想要的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新しいかばんが欲しいです。",
+        "translation": "想要新包包。"
+      }
+    ]
+  },
+  {
+    "word": "同じ（おなじ）⓪",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "相同的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私も同じ物を買いました。",
+        "translation": "我也买了一样的东西。"
+      }
+    ]
+  },
+  {
+    "word": "あˇる①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "有（无生命）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "机の上に本があります。",
+        "translation": "桌上有书。"
+      }
+    ]
+  },
+  {
+    "word": "いる⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "有（生物）；在"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋に猫がいます。",
+        "translation": "房间里有猫。"
+      }
+    ]
+  },
+  {
+    "word": "要る（いる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "需要"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この仕事にはお金が要ります。",
+        "translation": "这份工作需要钱。"
+      }
+    ]
+  },
+  {
+    "word": "入れる（いれる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "放入"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "かばんに本を入れます。",
+        "translation": "把书放进包包。"
+      }
+    ]
+  },
+  {
+    "word": "置く（おく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "放置"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鍵をテーブルに置きました。",
+        "translation": "把钥匙放在桌上。"
+      }
+    ]
+  },
+  {
+    "word": "生まれる（うまれる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "出生"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私は台北で生まれました。",
+        "translation": "我在台北出生。"
+      }
+    ]
+  },
+  {
+    "word": "住む（すˇむ）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "居住"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "東京に住んでいます。",
+        "translation": "我住在东京。"
+      }
+    ]
+  },
+  {
+    "word": "出す（だˇす）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "拿出；寄出"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手紙をポストに出します。",
+        "translation": "把信投进邮筒。"
+      }
+    ]
+  },
+  {
+    "word": "始まる（はじまる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "开始（自动）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "映画は七時に始まります。",
+        "translation": "电影七点开始。"
+      }
+    ]
+  },
+  {
+    "word": "覚える（おぼえˇる）③",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "记住"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "単語を百個覚えました。",
+        "translation": "记了一百个单字。"
+      }
+    ]
+  },
+  {
+    "word": "止める（とめる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "停下；停放"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここに車を止めます。",
+        "translation": "把车停在这里。"
+      }
+    ]
+  },
+  {
+    "word": "押す（おす）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "推；按"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ボタンを押してください。",
+        "translation": "请按按钮。"
+      }
+    ]
+  },
+  {
+    "word": "引く（ひく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "拉；查（字典）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "辞書を引いて言葉を調べます。",
+        "translation": "查字典找词。"
+      }
+    ]
+  },
+  {
+    "word": "答える（こたえˇる）③",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "回答"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "質問に答えてください。",
+        "translation": "请回答问题。"
+      }
+    ]
+  },
+  {
+    "word": "聞こえる（きこえる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "听得见"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "音楽が聞こえます。",
+        "translation": "听得到音乐。"
+      }
+    ]
+  },
+  {
+    "word": "見える（みえˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "看得见"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここから海が見えます。",
+        "translation": "从这里看得到海。"
+      }
+    ]
+  },
+  {
+    "word": "呼ぶ（よぶ）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "呼叫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "タクシーを呼んでください。",
+        "translation": "请帮我叫出租车。"
+      }
+    ]
+  },
+  {
+    "word": "頼む（たのˇむ）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "拜托；点（餐）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "店員にコーヒーを頼みます。",
+        "translation": "向店员点咖啡。"
+      }
+    ]
+  },
+  {
+    "word": "違う（ちがう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "不同；错"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "答えが違います。",
+        "translation": "答案错了。"
+      }
+    ]
+  },
+  {
+    "word": "なˇる①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "变成"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "春になって暖かくなりました。",
+        "translation": "到了春天变暖了。"
+      }
+    ]
+  },
+  {
+    "word": "できˇる②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "会；完成"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語が少しできます。",
+        "translation": "我会一点日文。"
+      }
+    ]
+  },
+  {
+    "word": "吸う（すう）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "吸；抽（烟）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここでたばこを吸わないでください。",
+        "translation": "请不要在这里抽烟。"
+      }
+    ]
+  },
+  {
+    "word": "浴びる（あびる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "淋（浴）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝、シャワーを浴びます。",
+        "translation": "早上冲澡。"
+      }
+    ]
+  },
+  {
+    "word": "登る（のぼる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "攀登"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏に富士山に登ります。",
+        "translation": "夏天爬富士山。"
+      }
+    ]
+  },
+  {
+    "word": "履く（はく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "穿（鞋袜裤）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "靴を履いて外に出ます。",
+        "translation": "穿鞋出门。"
+      }
+    ]
+  },
+  {
+    "word": "曇る（くもˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "天阴"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "午後から空が曇ってきました。",
+        "translation": "下午开始天阴了。"
+      }
+    ]
+  },
+  {
+    "word": "降る（ふˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "下（雨雪）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝から雨が降っています。",
+        "translation": "从早上就下着雨。"
+      }
+    ]
+  },
+  {
+    "word": "吹く（ふˇく）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "吹"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "強い風が吹いています。",
+        "translation": "吹着强风。"
+      }
+    ]
+  },
+  {
+    "word": "晴れる（はれˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "放晴"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日は晴れるでしょう。",
+        "translation": "明天应该会放晴。"
+      }
+    ]
+  },
+  {
+    "word": "見せる（みせˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "给～看"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パスポートを見せてください。",
+        "translation": "请出示护照。"
+      }
+    ]
+  },
+  {
+    "word": "知らせる（しらせる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "通知"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "決まったら知らせます。",
+        "translation": "决定后会通知你。"
+      }
+    ]
+  },
+  {
+    "word": "やる⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "做；给"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は宿題を全部やりました。",
+        "translation": "今天把作业全做完了。"
+      }
+    ]
+  },
+  {
+    "word": "切る（きˇる）①",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "切；剪"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ナイフでパンを切ります。",
+        "translation": "用刀切面包。"
+      }
+    ]
+  },
+  {
+    "word": "あまり⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "（不）太～"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この料理はあまり辛くないです。",
+        "translation": "这道菜不太辣。"
+      }
+    ]
+  },
+  {
+    "word": "全部（ぜˇんぶ）①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "全部"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "宿題を全部終わりました。",
+        "translation": "作业全做完了。"
+      }
+    ]
+  },
+  {
+    "word": "ちょˇっと①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "一点；稍微"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ちょっと待ってください。",
+        "translation": "请等一下。"
+      }
+    ]
+  },
+  {
+    "word": "もˇっと①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "更"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もっとゆっくり話してください。",
+        "translation": "请讲慢一点。"
+      }
+    ]
+  },
+  {
+    "word": "初めて（はじˇめて）②",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "第一次"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "初めて日本へ来ました。",
+        "translation": "第一次来日本。"
+      }
+    ]
+  },
+  {
+    "word": "まˇず①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "首先"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まず手を洗ってください。",
+        "translation": "请先洗手。"
+      }
+    ]
+  },
+  {
+    "word": "ぜˇひ①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "务必；一定要"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ぜひ遊びに来てください。",
+        "translation": "请一定要来玩。"
+      }
+    ]
+  },
+  {
+    "word": "一度（いちどˇ）③",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "一次"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もう一度言ってください。",
+        "translation": "请再说一次。"
+      }
+    ]
+  },
+  {
+    "word": "そして⓪",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "然后；而且"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "顔を洗って、そして朝ご飯を食べます。",
+        "translation": "洗脸，然后吃早餐。"
+      }
+    ]
+  },
+  {
+    "word": "じゃˇあ①",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "那么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "じゃあ、また明日。",
+        "translation": "那么，明天见。"
+      }
+    ]
+  },
+  {
+    "word": "どˇうして①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "为什么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どうして遅れましたか。",
+        "translation": "为什么迟到了？"
+      }
+    ]
+  },
+  {
+    "word": "どˇんな①",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "什么样的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どんな音楽が好きですか。",
+        "translation": "你喜欢什么样的音乐？"
+      }
+    ]
+  },
+  {
+    "word": "どˇちら①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "哪一个；哪边"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "コーヒーとお茶、どちらがいいですか。",
+        "translation": "咖啡和茶，你要哪个？"
+      }
+    ]
+  },
+  {
+    "word": "どのくらい⓪",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "多久；多少"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅までどのくらいかかりますか。",
+        "translation": "到车站要多久？"
+      }
+    ]
+  },
+  {
+    "word": "こちら⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "这边；这位"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "こちらは山田さんです。",
+        "translation": "这位是山田先生。"
+      }
+    ]
+  },
+  {
+    "word": "そちら⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那边；您那里"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "そちらの天気はどうですか。",
+        "translation": "你那边天气如何？"
+      }
+    ]
+  },
+  {
+    "word": "あちら⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "那边（较远）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "トイレはあちらです。",
+        "translation": "厕所在那边。"
+      }
+    ]
+  },
+  {
+    "word": "自分（じぶん）⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "自己"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "自分でやってみます。",
+        "translation": "我自己试试看。"
+      }
+    ]
+  },
+  {
+    "word": "皆（みんなˇ）③",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "大家"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "皆で写真を撮りました。",
+        "translation": "大家一起拍了照。"
+      }
+    ]
+  },
+  {
+    "word": "皆さん（みなˇさん）②",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "各位"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "皆さん、こんにちは。",
+        "translation": "各位好。"
+      }
+    ]
+  },
+  {
+    "word": "何か（なˇにか）①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "某物；什么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "何か飲みますか。",
+        "translation": "要喝点什么吗？"
+      }
+    ]
+  },
+  {
+    "word": "誰か（だˇれか）①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "某人"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誰か来ましたよ。",
+        "translation": "有人来了喔。"
+      }
+    ]
+  },
+  {
+    "word": "どˇこか①",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "某处"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏休みにどこか行きますか。",
+        "translation": "暑假要去哪里吗？"
+      }
+    ]
+  },
+  {
+    "word": "何も（なにも）⓪",
+    "translations": [
+      {
+        "type": "代名词",
+        "translation": "什么都（不）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冷蔵庫に何もありません。",
+        "translation": "冰箱里什么都没有。"
+      }
+    ]
+  },
+  {
+    "word": "この⓪",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "这个～"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "このかばんは私のです。",
+        "translation": "这个包包是我的。"
+      }
+    ]
+  },
+  {
+    "word": "その⓪",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "那个～"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "その本を見せてください。",
+        "translation": "请给我看那本书。"
+      }
+    ]
+  },
+  {
+    "word": "あの⓪",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "那个～（较远）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの人は先生です。",
+        "translation": "那个人是老师。"
+      }
+    ]
+  },
+  {
+    "word": "どˇの①",
+    "translations": [
+      {
+        "type": "连体词",
+        "translation": "哪个～"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どの電車に乗りますか。",
+        "translation": "要搭哪班电车？"
+      }
+    ]
+  },
+  {
+    "word": "方（かたˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "位（人的尊称）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの方はどなたですか。",
+        "translation": "那位是谁？"
+      }
+    ]
+  },
+  {
+    "word": "どˇなた①",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "哪位"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どなたですか。",
+        "translation": "请问是哪位？"
+      }
+    ]
+  },
+  {
+    "word": "この間（このあいだ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "前几天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この間、友達に会いました。",
+        "translation": "前几天遇到了朋友。"
+      }
+    ]
+  },
+  {
+    "word": "これからˇ④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "从现在起"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これから宿題をします。",
+        "translation": "现在开始要写作业。"
+      }
+    ]
+  },
+  {
+    "word": "今度（こˇんど）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "下次；这次"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今度、一緒に食事しましょう。",
+        "translation": "下次一起吃饭吧。"
+      }
+    ]
+  },
+  {
+    "word": "今夜（こˇんや）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "今晚"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今夜は月がきれいです。",
+        "translation": "今晚月色很美。"
+      }
+    ]
+  },
+  {
+    "word": "夕方（ゆうがた）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "傍晚"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夕方から雨が降りました。",
+        "translation": "傍晚开始下雨。"
+      }
+    ]
+  },
+  {
+    "word": "昼間（ひるまˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "白天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼間は家にいません。",
+        "translation": "白天不在家。"
+      }
+    ]
+  },
+  {
+    "word": "午前中（ごぜんちゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "上午期间"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "午前中に電話します。",
+        "translation": "上午会打电话。"
+      }
+    ]
+  },
+  {
+    "word": "一日中（いちにちじゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一整天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一日中歩いて疲れました。",
+        "translation": "走了一整天很累。"
+      }
+    ]
+  },
+  {
+    "word": "メˇール①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电子邮件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "後でメールを送ります。",
+        "translation": "我待会寄邮件给你。"
+      }
+    ]
+  },
+  {
+    "word": "パソコン⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电脑"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パソコンで仕事をします。",
+        "translation": "用电脑工作。"
+      }
+    ]
+  },
+  {
+    "word": "携帯電話（けいたいでˇんわ）⑤",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "手机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "携帯電話を家に忘れました。",
+        "translation": "把手机忘在家里了。"
+      }
+    ]
+  },
+  {
+    "word": "電話番号（でんわばˇんごう）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电话号码"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "電話番号を教えてください。",
+        "translation": "请告诉我电话号码。"
+      }
+    ]
+  },
+  {
+    "word": "テˇープ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "胶带；录音带"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "テープで箱を留めます。",
+        "translation": "用胶带封箱。"
+      }
+    ]
+  },
+  {
+    "word": "電池（でˇんち）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电池"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "時計の電池がなくなりました。",
+        "translation": "时钟的电池没电了。"
+      }
+    ]
+  },
+  {
+    "word": "ノˇート①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "笔记本"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ノートに漢字を書きます。",
+        "translation": "在笔记本上写汉字。"
+      }
+    ]
+  },
+  {
+    "word": "消しゴム（けしゴム）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "橡皮擦"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "消しゴムを貸してください。",
+        "translation": "请借我橡皮擦。"
+      }
+    ]
+  },
+  {
+    "word": "ボールペン⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "原子笔"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ボールペンで名前を書きます。",
+        "translation": "用原子笔写名字。"
+      }
+    ]
+  },
+  {
+    "word": "教科書（きょうかˇしょ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "教科书"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "教科書の五ページを開きます。",
+        "translation": "翻开教科书第五页。"
+      }
+    ]
+  },
+  {
+    "word": "黒板（こくばん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "黑板"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "先生が黒板に字を書きます。",
+        "translation": "老师在黑板上写字。"
+      }
+    ]
+  },
+  {
+    "word": "はさˇみ②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "剪刀"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "はさみで紙を切ります。",
+        "translation": "用剪刀剪纸。"
+      }
+    ]
+  },
+  {
+    "word": "船（ふˇね）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "船"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "島まで船で行きます。",
+        "translation": "坐船去岛上。"
+      }
+    ]
+  },
+  {
+    "word": "急行（きゅうこう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "快车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "急行に乗ると速いです。",
+        "translation": "搭快车比较快。"
+      }
+    ]
+  },
+  {
+    "word": "特急（とっきゅう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "特快车"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "特急は次の駅に止まりません。",
+        "translation": "特快车不停下一站。"
+      }
+    ]
+  },
+  {
+    "word": "乗り換え（のりかえ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "转乘"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "次の駅で乗り換えです。",
+        "translation": "下一站要转车。"
+      }
+    ]
+  },
+  {
+    "word": "片道（かたみち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "单程"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "片道の切符を買いました。",
+        "translation": "买了单程票。"
+      }
+    ]
+  },
+  {
+    "word": "往復（おうふく）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "来回"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "往復で二千円です。",
+        "translation": "来回两千日圆。"
+      }
+    ]
+  },
+  {
+    "word": "席（せˇき）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "座位"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓側の席に座ります。",
+        "translation": "坐靠窗的位子。"
+      }
+    ]
+  },
+  {
+    "word": "運転（うんてん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "驾驶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "父は運転が上手です。",
+        "translation": "爸爸开车很厉害。"
+      }
+    ]
+  },
+  {
+    "word": "運転手（うんてˇんしゅ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "司机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "バスの運転手に道を聞きます。",
+        "translation": "向公交车司机问路。"
+      }
+    ]
+  },
+  {
+    "word": "信号（しんごう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "红绿灯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "信号が赤です。止まってください。",
+        "translation": "红灯，请停下。"
+      }
+    ]
+  },
+  {
+    "word": "駐車場（ちゅうしゃじょう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "停车场"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駐車場に車を止めます。",
+        "translation": "把车停在停车场。"
+      }
+    ]
+  },
+  {
+    "word": "交通（こうつう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "交通"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この町は交通が便利です。",
+        "translation": "这个城镇交通方便。"
+      }
+    ]
+  },
+  {
+    "word": "二階（にかい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "二楼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寝室は二階にあります。",
+        "translation": "卧室在二楼。"
+      }
+    ]
+  },
+  {
+    "word": "一階（いっかい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "一楼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一階に台所があります。",
+        "translation": "一楼有厨房。"
+      }
+    ]
+  },
+  {
+    "word": "階段（かいだん）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "楼梯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "階段を上って三階へ行きます。",
+        "translation": "上楼梯到三楼。"
+      }
+    ]
+  },
+  {
+    "word": "引き出し（ひきだし）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "抽屉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "引き出しにペンが入っています。",
+        "translation": "抽屉里有笔。"
+      }
+    ]
+  },
+  {
+    "word": "屋根（やˇね）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "屋顶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "屋根の上に猫がいます。",
+        "translation": "屋顶上有只猫。"
+      }
+    ]
+  },
+  {
+    "word": "床（ゆか）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "地板"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "床に座って本を読みます。",
+        "translation": "坐在地板上看书。"
+      }
+    ]
+  },
+  {
+    "word": "お風呂（おふˇろ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "浴缸；洗澡"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夜、お風呂に入ります。",
+        "translation": "晚上洗澡。"
+      }
+    ]
+  },
+  {
+    "word": "シャˇワー①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "淋浴"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝、シャワーを浴びます。",
+        "translation": "早上冲澡。"
+      }
+    ]
+  },
+  {
+    "word": "水道（すいどう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "自来水（管）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水道の水を飲みます。",
+        "translation": "喝自来水。"
+      }
+    ]
+  },
+  {
+    "word": "ガˇス①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "瓦斯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "出かける前にガスを消します。",
+        "translation": "出门前关瓦斯。"
+      }
+    ]
+  },
+  {
+    "word": "入口（いりぐち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "入口"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "入口は建物の右側です。",
+        "translation": "入口在建筑物右侧。"
+      }
+    ]
+  },
+  {
+    "word": "出口（でˇぐち）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "出口"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "出口はあちらです。",
+        "translation": "出口在那边。"
+      }
+    ]
+  },
+  {
+    "word": "エレベˇーター③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "电梯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "エレベーターで五階へ行きます。",
+        "translation": "搭电梯到五楼。"
+      }
+    ]
+  },
+  {
+    "word": "エスカレˇーター④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "手扶梯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "エスカレーターは右側に立ちます。",
+        "translation": "手扶梯靠右站。"
+      }
+    ]
+  },
+  {
+    "word": "神社（じˇんじゃ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "神社"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "正月に神社へ行きます。",
+        "translation": "过年去神社。"
+      }
+    ]
+  },
+  {
+    "word": "寺（てらˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "寺庙"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "古い寺を見に行きました。",
+        "translation": "去看了古老的寺庙。"
+      }
+    ]
+  },
+  {
+    "word": "シャˇツ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "衬衫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "白いシャツを着ます。",
+        "translation": "穿白衬衫。"
+      }
+    ]
+  },
+  {
+    "word": "ズˇボン①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "裤子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "黒いズボンをはきます。",
+        "translation": "穿黑裤子。"
+      }
+    ]
+  },
+  {
+    "word": "スカˇート②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "裙子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "妹は赤いスカートが好きです。",
+        "translation": "妹妹喜欢红裙子。"
+      }
+    ]
+  },
+  {
+    "word": "コˇート①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "大衣"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寒いのでコートを着ます。",
+        "translation": "很冷所以穿大衣。"
+      }
+    ]
+  },
+  {
+    "word": "セˇーター①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "毛衣"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冬はセーターを着ます。",
+        "translation": "冬天穿毛衣。"
+      }
+    ]
+  },
+  {
+    "word": "上着（うわぎ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "外套；上衣"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暑いので上着を脱ぎます。",
+        "translation": "很热所以脱外套。"
+      }
+    ]
+  },
+  {
+    "word": "靴下（くつˇした）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "袜子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "靴下をはいてから靴をはきます。",
+        "translation": "先穿袜子再穿鞋。"
+      }
+    ]
+  },
+  {
+    "word": "ネˇクタイ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "领带"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "仕事の時、ネクタイをします。",
+        "translation": "上班时打领带。"
+      }
+    ]
+  },
+  {
+    "word": "手袋（てぶˇくろ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "手套"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寒いので手袋をします。",
+        "translation": "很冷所以戴手套。"
+      }
+    ]
+  },
+  {
+    "word": "指輪（ゆびわ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "戒指"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "きれいな指輪ですね。",
+        "translation": "好漂亮的戒指。"
+      }
+    ]
+  },
+  {
+    "word": "スーツケˇース④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "行李箱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "スーツケースに服を入れます。",
+        "translation": "把衣服放进行李箱。"
+      }
+    ]
+  },
+  {
+    "word": "のˇど①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "喉咙"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "のどが渇きました。",
+        "translation": "口渴了。"
+      }
+    ]
+  },
+  {
+    "word": "おなか⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "肚子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "おなかがすきました。",
+        "translation": "肚子饿了。"
+      }
+    ]
+  },
+  {
+    "word": "火（ひˇ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "火"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ガスの火をつけます。",
+        "translation": "点瓦斯的火。"
+      }
+    ]
+  },
+  {
+    "word": "氷（こおり）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "冰"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ジュースに氷を入れます。",
+        "translation": "在果汁里加冰块。"
+      }
+    ]
+  },
+  {
+    "word": "波（なみˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "波浪"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は波が高いです。",
+        "translation": "今天浪很大。"
+      }
+    ]
+  },
+  {
+    "word": "挨拶（あˇいさつ）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "打招呼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝、先生に挨拶します。",
+        "translation": "早上向老师打招呼。"
+      }
+    ]
+  },
+  {
+    "word": "気分（きˇぶん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "心情；感觉"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は気分がいいです。",
+        "translation": "今天心情很好。"
+      }
+    ]
+  },
+  {
+    "word": "具合（ぐあい）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "状况（身体）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "体の具合が悪いです。",
+        "translation": "身体状况不好。"
+      }
+    ]
+  },
+  {
+    "word": "お金（おかね）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "钱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "財布にお金がありません。",
+        "translation": "钱包里没钱。"
+      }
+    ]
+  },
+  {
+    "word": "紅茶（こうちゃ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "红茶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝は紅茶を飲みます。",
+        "translation": "早上喝红茶。"
+      }
+    ]
+  },
+  {
+    "word": "お湯（おゆ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "热水"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お湯を沸かしてお茶を入れます。",
+        "translation": "烧开水泡茶。"
+      }
+    ]
+  },
+  {
+    "word": "豆腐（とうふ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "豆腐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "味噌汁に豆腐を入れます。",
+        "translation": "味噌汤里加豆腐。"
+      }
+    ]
+  },
+  {
+    "word": "天ぷら（てんぷら）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "天妇罗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼に天ぷらを食べました。",
+        "translation": "中午吃了天妇罗。"
+      }
+    ]
+  },
+  {
+    "word": "寿司（すしˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "寿司"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "週末、家族で寿司を食べます。",
+        "translation": "周末全家吃寿司。"
+      }
+    ]
+  },
+  {
+    "word": "カレー⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "咖哩"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "晩ご飯はカレーです。",
+        "translation": "晚餐是咖哩。"
+      }
+    ]
+  },
+  {
+    "word": "サンドイˇッチ④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "三明治"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昼はサンドイッチを買います。",
+        "translation": "中午买三明治。"
+      }
+    ]
+  },
+  {
+    "word": "チョコレˇート③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "巧克力"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "甘いチョコレートが好きです。",
+        "translation": "喜欢甜的巧克力。"
+      }
+    ]
+  },
+  {
+    "word": "アイスクリˇーム⑤",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "冰淇淋"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暑いのでアイスクリームを食べます。",
+        "translation": "很热所以吃冰淇淋。"
+      }
+    ]
+  },
+  {
+    "word": "開く（あく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "开着（自动）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓が開いています。",
+        "translation": "窗户开着。"
+      }
+    ]
+  },
+  {
+    "word": "閉まる（しまˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "关上（自动）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "店は八時に閉まります。",
+        "translation": "店八点关门。"
+      }
+    ]
+  },
+  {
+    "word": "集める（あつめˇる）③",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "收集"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "切手を集めています。",
+        "translation": "我在收集邮票。"
+      }
+    ]
+  },
+  {
+    "word": "投げる（なげˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "投掷"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ボールを投げます。",
+        "translation": "丢球。"
+      }
+    ]
+  },
+  {
+    "word": "触る（さわる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "触摸"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "作品に触らないでください。",
+        "translation": "请不要触摸作品。"
+      }
+    ]
+  },
+  {
+    "word": "手伝う（てつだˇう）③",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "帮忙"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母の料理を手伝います。",
+        "translation": "帮妈妈做菜。"
+      }
+    ]
+  },
+  {
+    "word": "貼る（はる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "贴"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "封筒に切手を貼ります。",
+        "translation": "在信封上贴邮票。"
+      }
+    ]
+  },
+  {
+    "word": "泊まる（とまる）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "住宿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "京都でホテルに泊まります。",
+        "translation": "在京都住酒店。"
+      }
+    ]
+  },
+  {
+    "word": "鳴く（なく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "鸣叫（动物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫が鳴いています。",
+        "translation": "猫在叫。"
+      }
+    ]
+  },
+  {
+    "word": "渇く（かわˇく）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "口渴；干"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "走ったのでのどが渇きました。",
+        "translation": "跑步了所以口渴。"
+      }
+    ]
+  },
+  {
+    "word": "生きる（いきˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "活着"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "祖母は百歳まで生きました。",
+        "translation": "祖母活到一百岁。"
+      }
+    ]
+  },
+  {
+    "word": "うれしˇい③",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "高兴的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "プレゼントをもらってうれしいです。",
+        "translation": "收到礼物很开心。"
+      }
+    ]
+  },
+  {
+    "word": "きつい⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "紧的；吃力的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この靴は少しきついです。",
+        "translation": "这双鞋有点紧。"
+      }
+    ]
+  },
+  {
+    "word": "大人しい（おとなしˇい）④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "温顺的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あの犬は大人しいです。",
+        "translation": "那只狗很乖。"
+      }
+    ]
+  },
+  {
+    "word": "心配（しんぱい）⓪",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "担心的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "試験の結果が心配です。",
+        "translation": "担心考试结果。"
+      }
+    ]
+  },
+  {
+    "word": "もうすˇぐ③",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "快要"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もうすぐ春です。",
+        "translation": "快要春天了。"
+      }
+    ]
+  },
+  {
+    "word": "たいてい⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "大多；通常"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝はたいていパンを食べます。",
+        "translation": "早上通常吃面包。"
+      }
+    ]
+  },
+  {
+    "word": "けˇっこう①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "相当地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この店はけっこう有名です。",
+        "translation": "这家店相当有名。"
+      }
+    ]
+  },
+  {
+    "word": "別に（べつに）⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "并不特别"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "別に急ぎません。",
+        "translation": "也不特别赶。"
+      }
+    ]
+  },
+  {
+    "word": "例えば（たとˇえば）②",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "例如"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "果物、例えばりんごやみかんが好きです。",
+        "translation": "水果，例如苹果、橘子我喜欢。"
+      }
+    ]
+  },
+  {
+    "word": "だいぶ⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "相当；很"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "熱はだいぶ下がりました。",
+        "translation": "烧退了不少。"
+      }
+    ]
+  },
+  {
+    "word": "ところˇで③",
+    "translations": [
+      {
+        "type": "接续词",
+        "translation": "对了（转话题）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ところで、明日は暇ですか。",
+        "translation": "对了，你明天有空吗？"
+      }
+    ]
+  },
+  {
+    "word": "あげる⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "给（他人）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "友達に本をあげました。",
+        "translation": "把书给了朋友。"
+      }
+    ]
+  },
+  {
+    "word": "くれる⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "给（我方）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "姉が時計をくれました。",
+        "translation": "姊姊给了我一支表。"
+      }
+    ]
+  },
+  {
+    "word": "もらう⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "得到"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "先生に辞書をもらいました。",
+        "translation": "从老师那里得到字典。"
+      }
+    ]
+  },
+  {
+    "word": "届く（とどˇく）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "送达"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今朝、荷物が届きました。",
+        "translation": "今天早上包裹送到了。"
+      }
+    ]
+  },
+  {
+    "word": "建てる（たてˇる）②",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "建造"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来年、家を建てます。",
+        "translation": "明年要盖房子。"
+      }
+    ]
+  },
+  {
+    "word": "弾く（ひく）⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "弹（乐器）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "妹はピアノを弾きます。",
+        "translation": "妹妹会弹钢琴。"
+      }
+    ]
+  },
+  {
+    "word": "なくなる⓪",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "没了；用完"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "牛乳がなくなりました。",
+        "translation": "牛奶用完了。"
+      }
+    ]
+  },
+  {
+    "word": "両親（りょˇうしん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "父母"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "両親は台南に住んでいます。",
+        "translation": "父母住在台南。"
+      }
+    ]
+  },
+  {
+    "word": "おじ⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "伯父；叔叔；舅舅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "おじは医者です。",
+        "translation": "我叔叔是医生。"
+      }
+    ]
+  },
+  {
+    "word": "おば⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "伯母；阿姨；舅妈"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "おばは料理が上手です。",
+        "translation": "我阿姨很会做菜。"
+      }
+    ]
+  },
+  {
+    "word": "おじˇいさん②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "爷爷；老爷爷"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "おじいさんは元気です。",
+        "translation": "爷爷很健康。"
+      }
+    ]
+  },
+  {
+    "word": "おばˇあさん②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "奶奶；老奶奶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "おばあさんに手紙を書きます。",
+        "translation": "写信给奶奶。"
+      }
+    ]
+  },
+  {
+    "word": "息子（むすこ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "儿子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "息子は今年五歳です。",
+        "translation": "儿子今年五岁。"
+      }
+    ]
+  },
+  {
+    "word": "娘（むすめˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "女儿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "娘は大学生です。",
+        "translation": "女儿是大学生。"
+      }
+    ]
+  },
+  {
+    "word": "赤ちゃん（あˇかちゃん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "婴儿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "赤ちゃんが寝ています。",
+        "translation": "婴儿在睡觉。"
+      }
+    ]
+  },
+  {
+    "word": "大人（おとな）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "大人"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "大人は千円、子供は五百円です。",
+        "translation": "大人一千日圆，小孩五百日圆。"
+      }
+    ]
+  },
+  {
+    "word": "男（おとこˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "男性"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "男の人が二人います。",
+        "translation": "有两个男的。"
+      }
+    ]
+  },
+  {
+    "word": "女（おんなˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "女性"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "女の子が歌っています。",
+        "translation": "女孩在唱歌。"
+      }
+    ]
+  },
+  {
+    "word": "奥さん（おˇくさん）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "太太（尊称他人妻子）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "田中さんの奥さんは親切です。",
+        "translation": "田中先生的太太很亲切。"
+      }
+    ]
+  },
+  {
+    "word": "黄色（きいろ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "黄色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "黄色の花が咲いています。",
+        "translation": "黄色的花开了。"
+      }
+    ]
+  },
+  {
+    "word": "黄色い（きいろい）⓪",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "黄色的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "黄色いシャツを着ています。",
+        "translation": "穿着黄色衬衫。"
+      }
+    ]
+  },
+  {
+    "word": "茶色（ちゃいろ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "茶色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "茶色のかばんを買いました。",
+        "translation": "买了咖啡色的包包。"
+      }
+    ]
+  },
+  {
+    "word": "緑（みˇどり）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "绿色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "信号が緑になりました。",
+        "translation": "灯变绿了。"
+      }
+    ]
+  },
+  {
+    "word": "灰色（はいいろ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "灰色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日の空は灰色です。",
+        "translation": "今天的天空是灰色的。"
+      }
+    ]
+  },
+  {
+    "word": "光（ひかりˇ）③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "光"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓から朝の光が入ります。",
+        "translation": "窗户透进晨光。"
+      }
+    ]
+  },
+  {
+    "word": "雲（くˇも）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "云"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "空に白い雲があります。",
+        "translation": "天上有白云。"
+      }
+    ]
+  },
+  {
+    "word": "色（いろˇ）②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "颜色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "好きな色は青です。",
+        "translation": "我喜欢的颜色是蓝色。"
+      }
+    ]
+  },
+  {
+    "word": "形（かたち）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "形状"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この皿は丸い形です。",
+        "translation": "这个盘子是圆的。"
+      }
+    ]
+  },
+  {
+    "word": "味（あじ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "味道"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "このスープは味が薄いです。",
+        "translation": "这个汤味道很淡。"
+      }
+    ]
+  },
+  {
+    "word": "におˇい②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "气味"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いいにおいがします。",
+        "translation": "有香味。"
+      }
+    ]
+  },
+  {
+    "word": "スˇイッチ①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "开关"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "電気のスイッチはドアの横です。",
+        "translation": "电灯开关在门旁边。"
+      }
+    ]
+  },
+  {
+    "word": "天井（てんじょう）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "天花板"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この部屋は天井が高いです。",
+        "translation": "这个房间天花板很高。"
+      }
+    ]
+  },
+  {
+    "word": "テーブル⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "桌子"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "テーブルの上に花を置きます。",
+        "translation": "把花放在桌上。"
+      }
+    ]
+  },
+  {
+    "word": "ソˇファー①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "沙发"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ソファーに座ってテレビを見ます。",
+        "translation": "坐在沙发上看电视。"
+      }
+    ]
+  },
+  {
+    "word": "カˇーテン①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "窗帘"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝、カーテンを開けます。",
+        "translation": "早上拉开窗帘。"
+      }
+    ]
+  },
+  {
+    "word": "ごみˇ②",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "垃圾"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ごみを外に出します。",
+        "translation": "把垃圾拿出去。"
+      }
+    ]
+  },
+  {
+    "word": "ごみ箱（ごみばこ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "垃圾桶"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "紙をごみ箱に捨てます。",
+        "translation": "把纸丢进垃圾桶。"
+      }
+    ]
+  },
+  {
+    "word": "お土産（おみやげ）⓪",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "伴手礼"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "京都のお土産を買いました。",
+        "translation": "买了京都的伴手礼。"
+      }
+    ]
+  },
+  {
+    "word": "パスポˇート③",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "护照"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "空港でパスポートを見せます。",
+        "translation": "在机场出示护照。"
+      }
+    ]
+  },
+  {
+    "word": "切符売り場（きっぷうˇりば）④",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "售票处"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "切符売り場で切符を買います。",
+        "translation": "在售票处买票。"
+      }
+    ]
+  },
+  {
+    "word": "留守（るˇす）①",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不在家"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母は今、留守です。",
+        "translation": "妈妈现在不在家。"
+      }
+    ]
+  },
+  {
+    "word": "すばらしˇい④",
+    "translations": [
+      {
+        "type": "形容词（い形）",
+        "translation": "极好的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "景色がすばらしいです。",
+        "translation": "景色美极了。"
+      }
+    ]
+  },
+  {
+    "word": "真っ白（まっしˇろ）③",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "纯白的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "山が雪で真っ白です。",
+        "translation": "山被雪覆盖一片雪白。"
+      }
+    ]
+  },
+  {
+    "word": "真っ黒（まっくˇろ）③",
+    "translations": [
+      {
+        "type": "形容动词（な形）",
+        "translation": "全黑的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "手が真っ黒になりました。",
+        "translation": "手变得乌黑。"
+      }
+    ]
+  },
+  {
+    "word": "いˇつか①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "总有一天"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いつか日本に住みたいです。",
+        "translation": "总有一天想住在日本。"
+      }
+    ]
+  },
+  {
+    "word": "今すぐ（いˇますぐ）①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "现在马上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今すぐ行きます。",
+        "translation": "我现在马上去。"
+      }
+    ]
+  },
+  {
+    "word": "ちゃんと⓪",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "好好地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ちゃんと手を洗ってください。",
+        "translation": "请好好洗手。"
+      }
+    ]
+  },
+  {
+    "word": "かˇなり①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "相当"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅までかなり歩きました。",
+        "translation": "走到车站走了不少路。"
+      }
+    ]
+  },
+  {
+    "word": "どˇんどん①",
+    "translations": [
+      {
+        "type": "副词",
+        "translation": "接连不断；越来越"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "人がどんどん増えています。",
+        "translation": "人越来越多。"
+      }
+    ]
+  }
+]
