@@ -23,6 +23,7 @@
             <tabs>
                 <Tab fx:id="generalTab" text="常规" closable="false" />
                 <Tab fx:id="vocabularyTab" text="词库" closable="false" />
+                <Tab fx:id="savedTab" text="收藏" closable="false" />
                 <Tab fx:id="customVocabularyTab" text="自定义" closable="false" />
                 <Tab fx:id="appearanceTab" text="外观" closable="false" />
                 <Tab fx:id="recordsTabContainer" text="记录" closable="false" />

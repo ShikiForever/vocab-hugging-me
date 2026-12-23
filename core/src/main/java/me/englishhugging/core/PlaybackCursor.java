@@ -29,7 +29,7 @@ import java.util.Set;
  * int secondIndex = cursor.next(); // 返回 1
  * </code></pre>
  */
-final class PlaybackCursor {
+public final class PlaybackCursor {
 
     /** 词库中的单词总数 */
     private final int wordCount;
@@ -60,7 +60,7 @@ final class PlaybackCursor {
      * @param initial      历史进度数据
      * @param random       随机数对象
      */
-    PlaybackCursor(int wordCount, PlaybackMode playbackMode, boolean loopPlayback, PlaybackProgress initial, Random random) {
+    public PlaybackCursor(int wordCount, PlaybackMode playbackMode, boolean loopPlayback, PlaybackProgress initial, Random random) {
         this.wordCount = wordCount;
         this.playbackMode = playbackMode;
         this.loopPlayback = loopPlayback;
@@ -96,7 +96,7 @@ final class PlaybackCursor {
      *
      * @return 有效单词序号；-1 代表本轮已无可播放的词（不循环时播完）
      */
-    int next() {
+    public int next() {
         // 完全随机模式没有天然的“播完”概念，用本轮会话计数判定
         boolean isRandomFinished = !this.loopPlayback
                 && this.playbackMode == PlaybackMode.RANDOM
@@ -115,7 +115,7 @@ final class PlaybackCursor {
     /**
      * 获取当前播放进度快照。
      */
-    PlaybackProgress snapshot() {
+    public PlaybackProgress snapshot() {
         return new PlaybackProgress(
                 this.nextWordIndex,
                 serializeShuffleOrder(this.shuffleOrder),

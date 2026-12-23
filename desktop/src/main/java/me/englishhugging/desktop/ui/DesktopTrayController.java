@@ -87,7 +87,7 @@ public final class DesktopTrayController {
         }
         
         try {
-            this.trayIcon = new TrayIcon(createTrayImage(), "English Hugging Me");
+            this.trayIcon = new TrayIcon(createTrayImage(), "English Hugging Me Plus");
             this.trayIcon.setImageAutoSize(true);
             
             this.trayIcon.addMouseListener(new MouseAdapter() {

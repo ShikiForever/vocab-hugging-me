@@ -22,7 +22,7 @@ import java.util.List;
  * String frame4 = session.nextFrame(); // 结束返回 null
  * </code></pre>
  */
-final class FillBlankSession {
+public final class FillBlankSession {
 
     /** 当前参与填空复习的原始单词条目 */
     private final WordEntry entry;
@@ -45,7 +45,7 @@ final class FillBlankSession {
      * @param entry     要进行填空测试的单词条目
      * @param generator 填空提示工具
      */
-    FillBlankSession(WordEntry entry, FillBlankGenerator generator) {
+    public FillBlankSession(WordEntry entry, FillBlankGenerator generator) {
         this.entry = entry;
         this.generator = generator;
 
@@ -70,7 +70,7 @@ final class FillBlankSession {
      *
      * @return 当前要显示的单词字符串，若全部填完则返回 null
      */
-    String nextFrame() {
+    public String nextFrame() {
         if (!this.initialShown) {
             // 首次展示初始挖空单词
             this.initialShown = true;

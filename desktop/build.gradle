@@ -15,6 +15,7 @@ javafx {
 }
 
 dependencies {
+    implementation 'com.h2database:h2:2.3.232'
     implementation project(':core')
     implementation libs.atlantafx
     implementation libs.jna
@@ -26,7 +27,7 @@ application {
     applicationDefaultJvmArgs = [
         '-Dfile.encoding=UTF-8',
         '-Xms32m',
-        '-Xmx96m',
+        '-Xmx512m',
         '-XX:+UseSerialGC',
         '-XX:CICompilerCount=2',
         '-Xss512k',
@@ -76,7 +77,7 @@ tasks.register('packageWindowsExe', Exec) {
     commandLine(
             'jpackage',
             '--type', 'exe',
-            '--name', 'English Hugging Me',
+            '--name', 'English Hugging Me Plus',
             '--app-version', project.version.toString(),
             '--input', windowsPackageInput.get().asFile.absolutePath,
             '--main-jar', "${project.name}-${project.version}.jar",
@@ -89,7 +90,7 @@ tasks.register('packageWindowsExe', Exec) {
             '--win-dir-chooser',
             '--java-options', '-Dfile.encoding=UTF-8',
             '--java-options', '-Xms32m',
-            '--java-options', '-Xmx96m',
+            '--java-options', '-Xmx512m',
             '--java-options', '-XX:+UseSerialGC',
             '--java-options', '-XX:CICompilerCount=2',
             '--java-options', '-Xss512k',

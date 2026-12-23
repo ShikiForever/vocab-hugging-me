@@ -215,11 +215,7 @@ final class VocabularySettingsTab {
      * @return 自定义词库文件的本地保存路径
      */
     static Path customVocabularyPath() {
-        return Paths.get(
-                System.getProperty("user.home"),
-                ".english-hugging-me",
-                "custom-vocabulary.json"
-        );
+        return me.englishhugging.desktop.Learning.CUSTOM;
     }
 
     /**
