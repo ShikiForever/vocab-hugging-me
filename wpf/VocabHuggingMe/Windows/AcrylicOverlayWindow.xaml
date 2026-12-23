@@ -1,0 +1,44 @@
+<Window x:Class="VocabHuggingMe.Windows.AcrylicOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vocab Hugging Me Acrylic"
+        WindowStyle="None"
+        AllowsTransparency="False"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        Width="509"
+        Height="218">
+    <WindowChrome.WindowChrome>
+        <WindowChrome GlassFrameThickness="-1"
+                      ResizeBorderThickness="0"
+                      CaptionHeight="0"
+                      UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+    <Grid x:Name="AcrylicRoot" Background="Transparent">
+        <!-- Subtle optional tint overlay controlled by GlassTintPercent -->
+        <Border x:Name="TintOverlay" Background="#141820" Opacity="0.18" IsHitTestVisible="False" />
+
+        <!-- Crisp word typography directly over REAL GPU Windows 11 Acrylic -->
+        <ScrollViewer VerticalScrollBarVisibility="Hidden"
+                      HorizontalScrollBarVisibility="Disabled"
+                      IsHitTestVisible="False"
+                      Margin="24,14,54,14"
+                      VerticalAlignment="Center">
+            <TextBlock x:Name="WordText"
+                       TextWrapping="Wrap"
+                       FontFamily="Microsoft YaHei UI"
+                       LineStackingStrategy="MaxHeight">
+                <TextBlock.Effect>
+                    <DropShadowEffect x:Name="WordShadow"
+                                      BlurRadius="5"
+                                      ShadowDepth="1"
+                                      Direction="270"
+                                      Color="#06080C"
+                                      Opacity="0.45" />
+                </TextBlock.Effect>
+            </TextBlock>
+        </ScrollViewer>
+    </Grid>
+</Window>

@@ -1,0 +1,220 @@
+<ui:FluentWindow x:Class="VocabHuggingMe.Windows.SettingsWindow"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+                 Title="Vocab Hugging Me · 设置"
+                 Icon="pack://application:,,,/Assets/app.png"
+                 Width="680"
+                 Height="610"
+                 WindowStartupLocation="CenterScreen"
+                 WindowBackdropType="Mica"
+                 ExtendsContentIntoTitleBar="True"
+                 ResizeMode="CanResize">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <ui:TitleBar Title="Vocab Hugging Me（WPF 版）" Grid.Row="0" />
+
+        <TabControl Grid.Row="1" Margin="14,6,14,14">
+            <!-- Tab 1: 外观 -->
+            <TabItem Header="外观">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="4,10,4,4">
+                    <StackPanel>
+                        <ui:CardControl Margin="0,0,0,12">
+                            <ui:CardControl.Header>
+                                <StackPanel>
+                                    <TextBlock Text="悬浮窗风格" FontSize="15" FontWeight="SemiBold" />
+                                    <TextBlock Text="切换风格即时生效，所有模式均 100% 支持截图" FontSize="12" Opacity="0.7" />
+                                </StackPanel>
+                            </ui:CardControl.Header>
+                            <ComboBox x:Name="StyleCombo" Width="180" SelectionChanged="StyleCombo_Changed">
+                                <ComboBoxItem Content="纯净水晶边框" Tag="CrystalGlass" />
+                                <ComboBoxItem Content="清透冰霜玻璃" Tag="FrostGlass" />
+                                <ComboBoxItem Content="Win11 磨砂玻璃" Tag="Win11Acrylic" />
+                                <ComboBoxItem Content="经典黑色遮罩" Tag="ClassicBlack" />
+                            </ComboBox>
+                        </ui:CardControl>
+
+                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                            <StackPanel>
+                                <Grid Margin="0,0,0,10">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="46" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="玻璃深浅" VerticalAlignment="Center" Margin="0,0,12,0" />
+                                    <Slider x:Name="TintSlider" Grid.Column="1" Minimum="0" Maximum="70" ValueChanged="TintSlider_Changed" VerticalAlignment="Center" />
+                                    <TextBlock x:Name="TintLabel" Grid.Column="2" Text="0%" TextAlignment="Right" VerticalAlignment="Center" />
+                                </Grid>
+                                <WrapPanel>
+                                    <CheckBox x:Name="SnowCheck" Content="顶部积雪与动态飘雪" Margin="0,0,18,4" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                    <CheckBox x:Name="WhiteTextCheck" Content="纯白文字" Margin="0,0,18,4" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                </WrapPanel>
+                            </StackPanel>
+                        </Border>
+
+                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                            <StackPanel>
+                                <TextBlock Text="文字颜色（关闭「纯白文字」时生效，格式如 #FFFFFF）" FontSize="12" Opacity="0.8" Margin="0,0,0,8" />
+                                <Grid Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Margin="0,0,6,0">
+                                        <TextBlock Text="单词颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
+                                        <TextBox x:Name="WordColorBox" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Margin="3,0">
+                                        <TextBlock Text="词性颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
+                                        <TextBox x:Name="TypeColorBox" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2" Margin="3,0">
+                                        <TextBlock Text="释义颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
+                                        <TextBox x:Name="TransColorBox" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="3" Margin="6,0,0,0">
+                                        <TextBlock Text="短语颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
+                                        <TextBox x:Name="PhraseColorBox" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                </Grid>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Margin="0,0,8,0">
+                                        <TextBlock Text="单词字号" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
+                                        <ui:NumberBox x:Name="WordSizeBox" Minimum="14" Maximum="64" ValueChanged="FontBox_Changed" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Margin="8,0,0,0">
+                                        <TextBlock Text="释义/短语字号" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
+                                        <ui:NumberBox x:Name="DetailSizeBox" Minimum="11" Maximum="40" ValueChanged="FontBox_Changed" />
+                                    </StackPanel>
+                                </Grid>
+                            </StackPanel>
+                        </Border>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <ui:Button Content="下一个单词" Margin="0,0,10,0" Click="NextBtn_Click" />
+                            <ui:Button Content="退出程序" Appearance="Danger" Click="ExitBtn_Click" />
+                        </StackPanel>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Tab 2: 常规 -->
+            <TabItem Header="常规">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="4,10,4,4">
+                    <StackPanel>
+                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                            <StackPanel>
+                                <TextBlock Text="悬浮窗交互" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,8" />
+                                <CheckBox x:Name="ClickThroughCheck" Content="鼠标穿透文字区（推荐开启）" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="PauseHoverCheck" Content="鼠标移入悬浮窗时暂停切词" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="ToolbarCheck" Content="悬停时在右侧显示竖排快捷工具栏" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="PhrasesCheck" Content="显示例句与常用短语" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="SkipLearnedCheck" Content="普通播放时跳过已学单词（全部学完自动全量复习）" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="IncludeLearnedReviewCheck" Content="复习指定收藏夹时包含已学词" Checked="Option_Changed" Unchecked="Option_Changed" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border CornerRadius="8" Padding="14" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Margin="0,0,10,0">
+                                    <TextBlock Text="切词间隔（秒）" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
+                                    <ui:NumberBox x:Name="IntervalBox" Minimum="2" Maximum="120" ValueChanged="IntervalBox_Changed" />
+                                </StackPanel>
+                                <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                                    <TextBlock Text="播放顺序" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
+                                    <ComboBox x:Name="OrderCombo" SelectionChanged="OrderCombo_Changed">
+                                        <ComboBoxItem Content="随机不重复" Tag="ShuffleNoRepeat" />
+                                        <ComboBoxItem Content="顺序播放" Tag="Sequential" />
+                                        <ComboBoxItem Content="完全随机" Tag="Random" />
+                                    </ComboBox>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Tab 3: 词库与检索 -->
+            <TabItem Header="词库">
+                <Grid Margin="4,10,4,4">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <!-- Multi-book selector for mixed playback -->
+                    <Border CornerRadius="8" Padding="12" Margin="0,0,0,10" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                        <StackPanel>
+                            <Grid Margin="0,0,0,8">
+                                <TextBlock Text="勾选词库（可多选混合播放）" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                    <ui:Button Content="重新加载" Margin="0,0,8,0" Click="ReloadBooksBtn_Click" />
+                                    <ui:Button Content="开始播放所选" Appearance="Primary" Click="PlaySelectedBooksBtn_Click" />
+                                </StackPanel>
+                            </Grid>
+                            <WrapPanel x:Name="BooksCheckPanel" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Search bar -->
+                    <Grid Grid.Row="1" Margin="0,0,0,8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="SearchBox" TextChanged="SearchBox_TextChanged" />
+                        <CheckBox x:Name="SearchPhrasesCheck" Grid.Column="1" Content="包含例句" Margin="10,0,8,0" VerticalAlignment="Center" Checked="SearchFilter_Changed" Unchecked="SearchFilter_Changed" />
+                        <TextBlock x:Name="SearchCountText" Grid.Column="2" Text="" VerticalAlignment="Center" Opacity="0.7" FontSize="12" MinWidth="58" TextAlignment="Right" />
+                    </Grid>
+
+                    <ListBox x:Name="SearchResultsList" Grid.Row="2" MouseDoubleClick="SearchResultsList_DoubleClick" />
+                </Grid>
+            </TabItem>
+
+            <!-- Tab 4: 收藏与已学 -->
+            <TabItem Header="收藏">
+                <Grid Margin="4,10,4,4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="170" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Folder list -->
+                    <DockPanel Margin="0,0,10,0">
+                        <StackPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                            <ui:Button Content="＋ 新建收藏夹" HorizontalAlignment="Stretch" Margin="0,0,0,6" Click="NewFolderBtn_Click" />
+                            <ui:Button Content="删除选中收藏夹" HorizontalAlignment="Stretch" Click="DeleteFolderBtn_Click" />
+                        </StackPanel>
+                        <ListBox x:Name="FolderList" SelectionChanged="FolderList_SelectionChanged" />
+                    </DockPanel>
+
+                    <!-- Words inside selected folder / learned -->
+                    <DockPanel Grid.Column="1">
+                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
+                            <ui:Button Content="开始复习当前列表" Appearance="Primary" Margin="0,0,8,0" Click="StartReviewBtn_Click" />
+                            <ui:Button Content="移出当前分组 / 恢复未学" Click="RemoveFromFolderBtn_Click" />
+                        </StackPanel>
+                        <ListBox x:Name="MarkedWordsList" MouseDoubleClick="MarkedWordsList_DoubleClick" />
+                    </DockPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</ui:FluentWindow>

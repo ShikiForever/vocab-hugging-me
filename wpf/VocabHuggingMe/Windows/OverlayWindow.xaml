@@ -1,0 +1,74 @@
+<Window x:Class="VocabHuggingMe.Windows.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vocab Hugging Me Overlay"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        Width="490"
+        Height="178">
+    <Grid x:Name="RootGrid">
+        <!-- Air band above snowdrift for physically accurate falling snow -->
+        <Canvas x:Name="SnowCanvas" IsHitTestVisible="False" Panel.ZIndex="10" />
+
+        <!-- Main rounded glass card (SIBLING of text layer so CardShadow NEVER blurs text!) -->
+        <Border x:Name="CardBorder"
+                Margin="10,22,10,12"
+                CornerRadius="28"
+                BorderThickness="1.0"
+                ClipToBounds="True">
+            <Border.Effect>
+                <DropShadowEffect x:Name="CardShadow"
+                                  BlurRadius="18"
+                                  ShadowDepth="4"
+                                  Direction="270"
+                                  Color="#000000"
+                                  Opacity="0.22" />
+            </Border.Effect>
+            <Grid>
+                <!-- Subtle diagonal specular sheen mimicking curved Apple glass -->
+                <Border x:Name="SheenLayer" IsHitTestVisible="False" />
+
+                <!-- Crisp inner hairline bevel highlight -->
+                <Border x:Name="InnerBevel"
+                        CornerRadius="27"
+                        BorderThickness="1.0"
+                        IsHitTestVisible="False" />
+
+                <!-- Cached corner frost crystals & powdery snow dust -->
+                <Canvas x:Name="FrostCanvas" IsHitTestVisible="False" />
+            </Grid>
+        </Border>
+
+        <!-- Razor-sharp vector text layer (NO nested DropShadowEffect!) -->
+        <ScrollViewer x:Name="WordScroll"
+                      Margin="34,36,64,26"
+                      VerticalScrollBarVisibility="Hidden"
+                      HorizontalScrollBarVisibility="Disabled"
+                      IsHitTestVisible="False"
+                      Panel.ZIndex="8"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center">
+            <Grid HorizontalAlignment="Left">
+                <TextBlock x:Name="WordOutlineLayer"
+                           Visibility="Collapsed" />
+                <StackPanel x:Name="WordHost" Orientation="Vertical" HorizontalAlignment="Left" />
+                <TextBlock x:Name="WordText"
+                           TextWrapping="Wrap"
+                           FontFamily="Microsoft YaHei UI"
+                           LineStackingStrategy="MaxHeight"
+                           Visibility="Collapsed" />
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Undulating snowdrift resting directly ON TOP of CardBorder -->
+        <Path x:Name="SnowDriftPath"
+              IsHitTestVisible="False"
+              Panel.ZIndex="12"
+              StrokeThickness="0.9"
+              Stroke="#B8FFFFFF" />
+    </Grid>
+</Window>
