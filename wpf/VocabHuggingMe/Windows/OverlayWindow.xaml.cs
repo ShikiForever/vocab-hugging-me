@@ -26,8 +26,6 @@ public partial class OverlayWindow : Window
     private DateTime _lastFrameUtc = DateTime.UtcNow;
     private bool _snowRunning;
     private WordEntry? _lastEntry;
-    private double _lastFrostW = -1;
-    private double _lastFrostH = -1;
 
     private sealed class FlakeState
     {
@@ -97,20 +95,10 @@ public partial class OverlayWindow : Window
                 CardBorder.Background = new SolidColorBrush(Color.FromArgb(148, 0, 0, 0));
                 SheenLayer.Visibility = Visibility.Collapsed;
                 InnerBevel.Visibility = Visibility.Collapsed;
-                FrostCanvas.Visibility = Visibility.Collapsed;
                 CardShadow.Opacity = 0.0;
                 break;
 
-            case OverlayVisualStyle.Win11Acrylic:
-                // Real hardware DWM Acrylic window renders the card body & text!
-                // OverlayWindow only renders the floating top snowdrift + snow above it.
-                CardBorder.Visibility = Visibility.Collapsed;
-                FrostCanvas.Visibility = Visibility.Collapsed;
-                break;
-
-            case OverlayVisualStyle.CrystalGlass:
-                // Inspired by pure optical crystal widget frames: NO frost, 100% clear center,
-                // multi-stop chrome specular rim + crisp diagonal light sweep.
+            default: // CrystalGlass — pure optical crystal frame, zero frost, 100% transparent center
                 CardBorder.Visibility = Visibility.Visible;
                 CardBorder.CornerRadius = new CornerRadius(24);
                 CardBorder.BorderThickness = new Thickness(1.45);
@@ -127,12 +115,10 @@ public partial class OverlayWindow : Window
                     },
                     new Point(0, 0),
                     new Point(1, 1));
-                // Pure transparent interior (controlled strictly by GlassTintPercent; 0% = 100% clear!).
                 byte ca = (byte)Math.Clamp(Math.Round(shade * 96), 0, 96);
                 CardBorder.Background = ca == 0
                     ? System.Windows.Media.Brushes.Transparent
                     : new SolidColorBrush(Color.FromArgb(ca, 255, 255, 255));
-                // Delicate diagonal reflection stripe across upper glass (like reference image).
                 SheenLayer.Visibility = Visibility.Visible;
                 SheenLayer.Background = new LinearGradientBrush(
                     new GradientStopCollection
@@ -151,47 +137,12 @@ public partial class OverlayWindow : Window
                 CardShadow.BlurRadius = 20;
                 CardShadow.ShadowDepth = 4;
                 CardShadow.Opacity = 0.24;
-                FrostCanvas.Children.Clear();
-                FrostCanvas.Visibility = Visibility.Collapsed;
-                break;
-
-            default: // FrostGlass -> deepika-builds/liquid-glass style (zero refraction!)
-                CardBorder.Visibility = Visibility.Visible;
-                CardBorder.CornerRadius = new CornerRadius(28);
-                CardBorder.BorderThickness = new Thickness(1.0);
-                CardBorder.BorderBrush = CreateDiagonalRimBrush(0.76, 0.22, 0.14, 0.54);
-                byte baseA = (byte)Math.Clamp(Math.Round(shade * 160), 0, 140);
-                CardBorder.Background = new LinearGradientBrush(
-                    new GradientStopCollection
-                    {
-                        new(Color.FromArgb((byte)Math.Min(255, baseA + 28), 255, 255, 255), 0.0),
-                        new(Color.FromArgb((byte)Math.Max(6, (int)baseA), 24, 28, 36), 0.48),
-                        new(Color.FromArgb((byte)Math.Min(255, baseA + 14), 255, 255, 255), 1.0)
-                    },
-                    new Point(0, 0),
-                    new Point(1, 1));
-                SheenLayer.Visibility = Visibility.Visible;
-                SheenLayer.Background = new LinearGradientBrush(
-                    new GradientStopCollection
-                    {
-                        new(Color.FromArgb(40, 255, 255, 255), 0.0),
-                        new(Color.FromArgb(14, 255, 255, 255), 0.28),
-                        new(Color.FromArgb(0, 255, 255, 255), 0.58)
-                    },
-                    new Point(0, 0),
-                    new Point(0.65, 1));
-                InnerBevel.Visibility = Visibility.Visible;
-                InnerBevel.CornerRadius = new CornerRadius(27);
-                InnerBevel.BorderBrush = CreateDiagonalRimBrush(0.32, 0.06, 0.04, 0.18);
-                CardShadow.Opacity = 0.20;
-                FrostCanvas.Visibility = Visibility.Visible;
                 break;
         }
 
         if (snow) StartSnowLoop();
         else StopSnowLoop();
 
-        _lastFrostW = -1;
         RefreshVisualGeometry();
         if (_lastEntry is not null) RenderWord(_lastEntry);
     }
@@ -212,10 +163,6 @@ public partial class OverlayWindow : Window
     {
         _lastEntry = entry;
         WordHost.Children.Clear();
-        if (_config.Style == OverlayVisualStyle.Win11Acrylic)
-        {
-            return; // AcrylicOverlayWindow renders text directly.
-        }
 
         bool useWhite = _config.Style != OverlayVisualStyle.ClassicBlack && _config.WhiteTextInGlass;
         bool useOutline = _config.Style != OverlayVisualStyle.ClassicBlack;
@@ -401,122 +348,19 @@ public partial class OverlayWindow : Window
         double cardW = Math.Max(20, w - 20);
         double cardH = Math.Max(20, h - (snow ? SnowBandHeight : 8) - 12);
 
-        if (_config.Style == OverlayVisualStyle.FrostGlass)
-        {
-            double cr = Math.Max(0, CardBorder.CornerRadius.TopLeft - 1.0);
-            FrostCanvas.Clip = new RectangleGeometry(new Rect(0, 0, cardW, cardH), cr, cr);
-            SheenLayer.Clip = new RectangleGeometry(new Rect(0, 0, cardW, cardH), cr, cr);
-        }
-        else if (_config.Style == OverlayVisualStyle.CrystalGlass)
+        if (_config.Style == OverlayVisualStyle.CrystalGlass)
         {
             double cr = Math.Max(0, CardBorder.CornerRadius.TopLeft - 1.4);
             SheenLayer.Clip = new RectangleGeometry(new Rect(0, 0, cardW, cardH), cr, cr);
-            FrostCanvas.Clip = null;
         }
         else
         {
-            FrostCanvas.Clip = null;
             SheenLayer.Clip = null;
-        }
-
-        if (_config.Style == OverlayVisualStyle.FrostGlass &&
-            (Math.Abs(cardW - _lastFrostW) > 0.5 || Math.Abs(cardH - _lastFrostH) > 0.5))
-        {
-            _lastFrostW = cardW;
-            _lastFrostH = cardH;
-            BuildFrostCrystals(cardW, cardH);
         }
 
         if (snow)
         {
             UpdateSnowDriftGeometry(w, _snowClock);
-        }
-    }
-
-    private void BuildFrostCrystals(double w, double h)
-    {
-        FrostCanvas.Children.Clear();
-        double rad = Math.Max(h * 0.72, 95);
-        AddCornerMist(0, h, rad, 0.20);
-        AddCornerMist(w, h, rad * 1.08, 0.26);
-        AddCornerMist(w, 0, rad * 0.85, 0.18);
-        AddCornerMist(0, 0, rad * 0.65, 0.12);
-
-        var crng = new Random(13379 ^ ((int)w << 12) ^ (int)h);
-        AddCornerScratches(crng, 0, h, 1, -1, w, h, 16);
-        AddCornerScratches(crng, w, h, -1, -1, w, h, 22);
-        AddCornerScratches(crng, w, 0, -1, 1, w, h, 14);
-        AddCornerSpeckles(crng, 0, h, 1, -1, w, h, 65);
-        AddCornerSpeckles(crng, w, h, -1, -1, w, h, 95);
-        AddCornerSpeckles(crng, w, 0, -1, 1, w, h, 55);
-    }
-
-    private void AddCornerMist(double cx, double cy, double rad, double alpha)
-    {
-        var brush = new RadialGradientBrush
-        {
-            GradientOrigin = new Point(0.5, 0.5),
-            Center = new Point(0.5, 0.5),
-            RadiusX = 0.5,
-            RadiusY = 0.5
-        };
-        brush.GradientStops.Add(new GradientStop(Color.FromArgb((byte)(alpha * 255), 220, 236, 255), 0));
-        brush.GradientStops.Add(new GradientStop(Color.FromArgb((byte)(alpha * 0.35 * 255), 205, 224, 248), 0.45));
-        brush.GradientStops.Add(new GradientStop(Color.FromArgb(0, 205, 224, 248), 1));
-        var e = new Ellipse { Width = rad * 2, Height = rad * 2, Fill = brush };
-        Canvas.SetLeft(e, cx - rad);
-        Canvas.SetTop(e, cy - rad);
-        FrostCanvas.Children.Add(e);
-    }
-
-    private void AddCornerScratches(Random r, double ox, double oy, double dx, double dy, double w, double h, int count)
-    {
-        double maxX = Math.Min(w * 0.18, 95);
-        double maxY = Math.Min(h * 0.62, 100);
-        for (int i = 0; i < count; i++)
-        {
-            double t0 = r.NextDouble();
-            double sx = ox + dx * (t0 * t0 * maxX * 0.45);
-            double sy = oy + dy * (r.NextDouble() * maxY * 0.65);
-            double angle = Math.Atan2(dy * (0.2 + r.NextDouble()), dx * (0.2 + r.NextDouble()));
-            double len = 7 + r.NextDouble() * 20;
-            double edgeFade = 1.0 - Math.Min(1.0, Math.Abs(sx - ox) / Math.Max(1.0, maxX));
-            byte a = (byte)Math.Round((0.05 + r.NextDouble() * 0.13) * edgeFade * 255);
-            var line = new Line
-            {
-                X1 = sx,
-                Y1 = sy,
-                X2 = sx + Math.Cos(angle) * len,
-                Y2 = sy + Math.Sin(angle) * len,
-                Stroke = new SolidColorBrush(Color.FromArgb(a, 232, 244, 255)),
-                StrokeThickness = 0.55
-            };
-            FrostCanvas.Children.Add(line);
-        }
-    }
-
-    private void AddCornerSpeckles(Random r, double ox, double oy, double dx, double dy, double w, double h, int count)
-    {
-        double maxX = Math.Min(w * 0.24, 130);
-        double maxY = Math.Min(h * 0.78, 140);
-        for (int i = 0; i < count; i++)
-        {
-            double u = r.NextDouble();
-            double v = r.NextDouble();
-            double x = ox + dx * (u * u * maxX);
-            double y = oy + dy * (v * v * maxY);
-            double dn = Math.Min(1.0, Math.Sqrt(Math.Pow((x - ox) / maxX, 2) + Math.Pow((y - oy) / maxY, 2)));
-            byte a = (byte)Math.Round((0.10 + r.NextDouble() * 0.34) * (1.0 - dn * 0.85) * 255);
-            double sz = 0.8 + r.NextDouble() * 1.25;
-            var dot = new Ellipse
-            {
-                Width = sz,
-                Height = sz,
-                Fill = new SolidColorBrush(Color.FromArgb(a, 238, 247, 255))
-            };
-            Canvas.SetLeft(dot, x);
-            Canvas.SetTop(dot, y);
-            FrostCanvas.Children.Add(dot);
         }
     }
 

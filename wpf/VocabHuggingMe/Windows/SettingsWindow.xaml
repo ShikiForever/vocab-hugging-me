@@ -32,8 +32,6 @@
                             </ui:CardControl.Header>
                             <ComboBox x:Name="StyleCombo" Width="180" SelectionChanged="StyleCombo_Changed">
                                 <ComboBoxItem Content="纯净水晶边框" Tag="CrystalGlass" />
-                                <ComboBoxItem Content="清透冰霜玻璃" Tag="FrostGlass" />
-                                <ComboBoxItem Content="Win11 磨砂玻璃" Tag="Win11Acrylic" />
                                 <ComboBoxItem Content="经典黑色遮罩" Tag="ClassicBlack" />
                             </ComboBox>
                         </ui:CardControl>

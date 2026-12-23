@@ -6,8 +6,6 @@ namespace VocabHuggingMe.Models;
 public enum OverlayVisualStyle
 {
     CrystalGlass,
-    FrostGlass,
-    Win11Acrylic,
     ClassicBlack
 }
 

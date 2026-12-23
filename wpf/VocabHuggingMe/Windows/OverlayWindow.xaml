@@ -37,9 +37,6 @@
                         CornerRadius="27"
                         BorderThickness="1.0"
                         IsHitTestVisible="False" />
-
-                <!-- Cached corner frost crystals & powdery snow dust -->
-                <Canvas x:Name="FrostCanvas" IsHitTestVisible="False" />
             </Grid>
         </Border>
 

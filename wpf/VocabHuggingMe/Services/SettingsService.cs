@@ -38,6 +38,10 @@ public sealed class SettingsService
                 {
                     loaded.StarredWords ??= [];
                     loaded.LearnedWords ??= [];
+                    loaded.Folders ??= ["默认收藏"];
+                    loaded.FolderMarks ??= [];
+                    loaded.SelectedBooks ??= [];
+                    if (!Enum.IsDefined(loaded.Style)) loaded.Style = OverlayVisualStyle.CrystalGlass;
                     return loaded;
                 }
             }

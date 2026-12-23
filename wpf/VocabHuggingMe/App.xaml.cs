@@ -14,7 +14,6 @@ public partial class App : System.Windows.Application
     private VocabService _vocab = null!;
     private WordScheduler _scheduler = null!;
     private OverlayWindow _overlay = null!;
-    private AcrylicOverlayWindow _acrylic = null!;
     private HandlesWindow _handles = null!;
     private SettingsWindow? _settingsWindow;
     private NotifyIcon? _tray;
@@ -48,8 +47,7 @@ public partial class App : System.Windows.Application
         _overlay.Top = double.IsNaN(cfg.OverlayY) ? (wa.Top + 60) : cfg.OverlayY;
         _overlay.Show();
 
-        _acrylic = new AcrylicOverlayWindow(cfg);
-        _handles = new HandlesWindow(_overlay, cfg, () => _settings.Save(), SyncAcrylicBounds)
+        _handles = new HandlesWindow(_overlay, cfg, () => _settings.Save())
         {
             Owner = _overlay
         };
@@ -64,7 +62,6 @@ public partial class App : System.Windows.Application
             f => _scheduler.Current is not null && _settings.Config.IsInFolder(_scheduler.Current.Word, f));
         _handles.Show();
         _handles.SyncBounds();
-        ApplyAcrylicVisibility();
 
         _playTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(Math.Max(2, cfg.IntervalSeconds)) };
         _playTimer.Tick += (_, _) =>
@@ -121,36 +118,6 @@ public partial class App : System.Windows.Application
         _settingsWindow.Activate();
     }
 
-    private void SyncAcrylicBounds()
-    {
-        if (_acrylic is null || _overlay is null) return;
-        double inset = _overlay.TopInset;
-        _acrylic.Left = _overlay.Left;
-        _acrylic.Top = _overlay.Top + inset;
-        _acrylic.Width = Math.Max(100, _overlay.Width);
-        _acrylic.Height = Math.Max(60, _overlay.Height - inset);
-    }
-
-    private void ApplyAcrylicVisibility()
-    {
-        if (_settings.Config.Style == Models.OverlayVisualStyle.Win11Acrylic)
-        {
-            SyncAcrylicBounds();
-            _acrylic.ApplyTint();
-            _acrylic.ApplyClickThrough(_settings.Config.ClickThrough);
-            if (!_acrylic.IsVisible) _acrylic.Show();
-            // Keep overlay snow & handles ABOVE the hardware Acrylic window.
-            _overlay.Topmost = false;
-            _overlay.Topmost = true;
-            _handles.Topmost = false;
-            _handles.Topmost = true;
-        }
-        else if (_acrylic.IsVisible)
-        {
-            _acrylic.Hide();
-        }
-    }
-
     private void OnAppearanceChanged()
     {
         var cfg = _settings.Config;
@@ -158,11 +125,9 @@ public partial class App : System.Windows.Application
         _overlay.ApplyClickThrough(cfg.ClickThrough);
         _overlay.ApplyStyle();
         _handles.SyncBounds();
-        ApplyAcrylicVisibility();
         if (_scheduler.Current is not null)
         {
             _overlay.RenderWord(_scheduler.Current);
-            _acrylic.RenderWord(_scheduler.Current);
         }
         _settings.Save();
     }
@@ -170,7 +135,6 @@ public partial class App : System.Windows.Application
     private void PreviewWord(Models.WordEntry entry)
     {
         _overlay.RenderWord(entry);
-        _acrylic.RenderWord(entry);
         SyncButtonStates();
     }
 
@@ -221,7 +185,6 @@ public partial class App : System.Windows.Application
         var next = _scheduler.Next(_settings.Config.Order);
         if (next is null) return;
         _overlay.RenderWord(next);
-        _acrylic.RenderWord(next);
         SyncButtonStates();
         RestartPlayTimer();
     }
@@ -232,7 +195,6 @@ public partial class App : System.Windows.Application
         var prev = _scheduler.Previous();
         if (prev is null) return;
         _overlay.RenderWord(prev);
-        _acrylic.RenderWord(prev);
         SyncButtonStates();
         RestartPlayTimer();
     }
@@ -305,8 +267,6 @@ public partial class App : System.Windows.Application
             _topmostCounter = 0;
             if (_overlay.IsVisible)
             {
-                if (_settings.Config.Style == Models.OverlayVisualStyle.Win11Acrylic && _acrylic.IsVisible)
-                    Win32Native.EnsureTopmost(new System.Windows.Interop.WindowInteropHelper(_acrylic).Handle);
                 Win32Native.EnsureTopmost(new System.Windows.Interop.WindowInteropHelper(_overlay).Handle);
                 Win32Native.EnsureTopmost(new System.Windows.Interop.WindowInteropHelper(_handles).Handle);
             }
