@@ -162,6 +162,13 @@
                             </StackPanel>
                         </Border>
 
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
+                            <StackPanel>
+                                <TextBlock Text="系统" FontSize="15" FontWeight="SemiBold" Foreground="#0F172A" Margin="0,0,0,12" />
+                                <CheckBox x:Name="StartupCheck" Content="开机自动启动" FontSize="13" Checked="StartupCheck_Changed" Unchecked="StartupCheck_Changed" />
+                            </StackPanel>
+                        </Border>
+
                         <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18">
                             <Grid>
                                 <Grid.ColumnDefinitions>

@@ -111,6 +111,8 @@ public partial class SettingsWindow : Window
         PhrasesCheck.IsChecked = _config.ShowPhrases;
         SkipLearnedCheck.IsChecked = _config.SkipLearned;
         IncludeLearnedReviewCheck.IsChecked = _config.IncludeLearnedInReview;
+        _config.StartWithWindows = StartupService.IsEnabled();
+        StartupCheck.IsChecked = _config.StartWithWindows;
 
         WordColorBox.Text = _config.WordColor;
         TypeColorBox.Text = _config.TypeColor;
@@ -439,6 +441,24 @@ public partial class SettingsWindow : Window
         _config.IncludeLearnedInReview = IncludeLearnedReviewCheck.IsChecked == true;
         _onAppearanceChanged();
         PopulateMarkedWords();
+    }
+
+    private void StartupCheck_Changed(object sender, RoutedEventArgs e)
+    {
+        if (_initializing) return;
+        bool wantEnabled = StartupCheck.IsChecked == true;
+        if (StartupService.SetEnabled(wantEnabled))
+        {
+            _config.StartWithWindows = wantEnabled;
+            _onAppearanceChanged();
+        }
+        else
+        {
+            _initializing = true;
+            StartupCheck.IsChecked = StartupService.IsEnabled();
+            _initializing = false;
+            MessageBox.Show(this, "无法写入 Windows 启动项，请检查权限或安全软件设置。", "设置失败", MessageBoxButton.OK, MessageBoxImage.Warning);
+        }
     }
 
     private void ColorBox_LostFocus(object sender, RoutedEventArgs e)

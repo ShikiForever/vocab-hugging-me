@@ -29,6 +29,14 @@ public partial class App : System.Windows.Application
         base.OnStartup(e);
 
         _settings = new SettingsService();
+        if (_settings.Config.StartWithWindows)
+        {
+            StartupService.SetEnabled(true);
+        }
+        else
+        {
+            StartupService.SyncExecutablePathIfEnabled();
+        }
         _vocab = new VocabService();
         _vocab.LoadAll();
         _scheduler = new WordScheduler();

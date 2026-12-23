@@ -28,6 +28,7 @@ public sealed class AppConfig
     public bool ShowPhrases { get; set; } = true;
     public bool SkipLearned { get; set; } = true;
     public bool IncludeLearnedInReview { get; set; } = true;
+    public bool StartWithWindows { get; set; }
 
     public int GlassTintPercent { get; set; } = 0; // 0..70
     public int IntervalSeconds { get; set; } = 8;
