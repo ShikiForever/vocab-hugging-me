@@ -1,17 +1,41 @@
+using System.Collections.ObjectModel;
+using System.IO;
+using System.Text.RegularExpressions;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
+using Microsoft.Win32;
 using VocabHuggingMe.Models;
 using VocabHuggingMe.Services;
-using Wpf.Ui.Controls;
-using CheckBox = System.Windows.Controls.CheckBox;
+using Brush = System.Windows.Media.Brush;
+using Button = System.Windows.Controls.Button;
+using Color = System.Windows.Media.Color;
+using MessageBox = System.Windows.MessageBox;
+using SolidColorBrush = System.Windows.Media.SolidColorBrush;
 
 namespace VocabHuggingMe.Windows;
 
-public partial class SettingsWindow : FluentWindow
+public sealed class VocabRowItem
+{
+    public bool IsChecked { get; set; }
+    public string Source { get; init; } = string.Empty;
+    public string Headword { get; init; } = string.Empty;
+    public string Reading { get; init; } = string.Empty;
+    public string Type { get; init; } = string.Empty;
+    public string Translation { get; init; } = string.Empty;
+    public bool IsStarred { get; set; }
+    public bool IsLearned { get; set; }
+    public string StarGlyph => IsStarred ? "★" : "☆";
+    public Brush StarColor => new SolidColorBrush(
+        IsStarred ? Color.FromRgb(234, 179, 8) : Color.FromRgb(148, 163, 184));
+    public WordEntry Entry { get; init; } = null!;
+}
+
+public partial class SettingsWindow : Window
 {
     public const string AllStarsFolder = "全部收藏";
     public const string LearnedFolder = "已学";
+    private static readonly Regex ReadingRx = new(@"^([^\(（]+?)[\(（]([^\)）]+)[\)）]\s*(.*)$");
 
     private readonly AppConfig _config;
     private readonly VocabService _vocab;
@@ -22,9 +46,8 @@ public partial class SettingsWindow : FluentWindow
     private readonly Action _onExit;
     private bool _initializing = true;
 
-    private List<SearchHit> _currentHits = [];
+    private readonly ObservableCollection<VocabRowItem> _rows = [];
     private List<WordEntry> _currentMarked = [];
-    private readonly Dictionary<string, CheckBox> _bookChecks = [];
 
     public SettingsWindow(
         AppConfig config,
@@ -44,6 +67,7 @@ public partial class SettingsWindow : FluentWindow
         _onExit = onExit;
 
         InitializeComponent();
+        VocabGrid.ItemsSource = _rows;
         LoadValues();
         _initializing = false;
 
@@ -64,6 +88,7 @@ public partial class SettingsWindow : FluentWindow
         if (prev is not null && FolderList.Items.Contains(prev)) FolderList.SelectedItem = prev;
         else FolderList.SelectedIndex = 0;
         PopulateMarkedWords();
+        PopulateVocabGrid();
     }
 
     private void LoadValues()
@@ -92,47 +117,89 @@ public partial class SettingsWindow : FluentWindow
         TransColorBox.Text = _config.TranslationColor;
         PhraseColorBox.Text = _config.PhraseColor;
 
-        IntervalBox.Value = _config.IntervalSeconds;
-        WordSizeBox.Value = _config.WordFontSize;
-        DetailSizeBox.Value = _config.DetailFontSize;
+        IntervalBox.Text = _config.IntervalSeconds.ToString();
+        WordSizeBox.Text = _config.WordFontSize.ToString();
+        DetailSizeBox.Text = _config.DetailFontSize.ToString();
 
-        RebuildBookCheckboxes();
-        RunSearch();
+        RebuildBookCombo();
+        UpdateNowPlayingLabel();
+        PopulateVocabGrid();
         RefreshMarksView();
     }
 
-    private void RebuildBookCheckboxes()
+    private void RebuildBookCombo()
     {
-        BooksCheckPanel.Children.Clear();
-        _bookChecks.Clear();
-        var active = _config.SelectedBooks.Count > 0
-            ? new HashSet<string>(_config.SelectedBooks)
-            : new HashSet<string> { _config.SelectedBook };
-
-        foreach (var b in _vocab.Books)
-        {
-            var cb = new CheckBox
-            {
-                Content = $"{b.Name} ({b.Words.Count})",
-                IsChecked = active.Contains(b.Name),
-                Margin = new Thickness(0, 0, 14, 6)
-            };
-            _bookChecks[b.Name] = cb;
-            BooksCheckPanel.Children.Add(cb);
-        }
+        var prev = BookCombo.SelectedItem?.ToString();
+        BookCombo.Items.Clear();
+        foreach (var b in _vocab.Books) BookCombo.Items.Add(b.Name);
+        if (prev is not null && BookCombo.Items.Contains(prev)) BookCombo.SelectedItem = prev;
+        else if (BookCombo.Items.Contains(_config.SelectedBook)) BookCombo.SelectedItem = _config.SelectedBook;
+        else if (BookCombo.Items.Count > 0) BookCombo.SelectedIndex = 0;
     }
 
-    private void RunSearch()
+    private void UpdateNowPlayingLabel()
     {
+        if (!string.IsNullOrWhiteSpace(_config.ReviewTarget))
+            NowPlayingLabel.Text = $"正在复习  {_config.ReviewTarget}";
+        else if (_config.SelectedBooks.Count > 1)
+            NowPlayingLabel.Text = $"正在混合播放  {string.Join(" + ", _config.SelectedBooks)}";
+        else
+            NowPlayingLabel.Text = $"正在播放  {_config.SelectedBook}";
+    }
+
+    private static (string head, string reading) SplitWordAndReading(string raw)
+    {
+        var m = ReadingRx.Match(raw.Trim());
+        if (!m.Success) return (raw.Trim(), string.Empty);
+        var head = m.Groups[1].Value.Trim();
+        var reading = (m.Groups[2].Value + m.Groups[3].Value).Trim();
+        return (head, reading);
+    }
+
+    private void PopulateVocabGrid()
+    {
+        _rows.Clear();
+        var scopeTag = (ScopeCombo.SelectedItem as ComboBoxItem)?.Tag?.ToString() ?? "current";
+        var statusTag = (StatusCombo.SelectedItem as ComboBoxItem)?.Tag?.ToString() ?? "all";
         var query = SearchBox.Text ?? string.Empty;
-        var includePhrases = SearchPhrasesCheck.IsChecked == true;
-        _currentHits = SearchService.Search(_vocab.Books, query, includePhrases);
-        SearchResultsList.Items.Clear();
-        foreach (var h in _currentHits)
+        SearchPlaceholder.Visibility = string.IsNullOrEmpty(query) ? Visibility.Visible : Visibility.Collapsed;
+
+        IEnumerable<VocabBook> targetBooks;
+        if (scopeTag == "all")
         {
-            SearchResultsList.Items.Add($"[{h.SourceBook}]  {h.Entry.Word}  —  {h.Summary}");
+            targetBooks = _vocab.Books;
         }
-        SearchCountText.Text = $"{_currentHits.Count} 条";
+        else
+        {
+            var selected = BookCombo.SelectedItem?.ToString() ?? _config.SelectedBook;
+            targetBooks = _vocab.Books.Where(b => b.Name == selected);
+        }
+
+        var hits = SearchService.Search(targetBooks, query, SearchPhrasesCheck.IsChecked == true, maxResults: 5000);
+        foreach (var h in hits)
+        {
+            bool starred = _config.IsStarred(h.Entry.Word);
+            bool learned = _config.LearnedWords.Contains(h.Entry.Word);
+            if (statusTag == "unlearned" && learned) continue;
+            if (statusTag == "learned" && !learned) continue;
+            if (statusTag == "starred" && !starred) continue;
+
+            var (head, reading) = SplitWordAndReading(h.Entry.Word);
+            var firstTr = h.Entry.Translations.FirstOrDefault();
+            var transText = string.Join("；", h.Entry.Translations.Select(t => t.Translation));
+            _rows.Add(new VocabRowItem
+            {
+                Source = h.SourceBook,
+                Headword = head,
+                Reading = reading,
+                Type = firstTr?.Type ?? string.Empty,
+                Translation = transText,
+                IsStarred = starred,
+                IsLearned = learned,
+                Entry = h.Entry
+            });
+        }
+        WordCountText.Text = $"{_rows.Count} 词";
     }
 
     private void PopulateMarkedWords()
@@ -162,6 +229,171 @@ public partial class SettingsWindow : FluentWindow
             var tag = _config.LearnedWords.Contains(k) ? " [已学]" : "";
             MarkedWordsList.Items.Add($"{entry.Word}{tag}  —  {tr}");
         }
+    }
+
+    private void BookCombo_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (!_initializing) PopulateVocabGrid();
+    }
+
+    private void StartPlayBookBtn_Click(object sender, RoutedEventArgs e)
+    {
+        var name = BookCombo.SelectedItem?.ToString();
+        if (string.IsNullOrEmpty(name)) return;
+        _config.SelectedBook = name;
+        _config.SelectedBooks = [name];
+        _config.ReviewTarget = string.Empty;
+        UpdateNowPlayingLabel();
+        _onPlaylistChanged();
+    }
+
+    private void MixPlayBtn_Click(object sender, RoutedEventArgs e)
+    {
+        var win = new Window
+        {
+            Title = "选择混合播放词库",
+            Width = 340,
+            Height = 360,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            Owner = this,
+            ResizeMode = ResizeMode.NoResize
+        };
+        var sp = new StackPanel { Margin = new Thickness(16) };
+        sp.Children.Add(new TextBlock { Text = "勾选要混合播放的词库：", Margin = new Thickness(0, 0, 0, 10), FontWeight = FontWeights.SemiBold });
+        var checks = new Dictionary<string, System.Windows.Controls.CheckBox>();
+        var currentSet = _config.SelectedBooks.Count > 0 ? new HashSet<string>(_config.SelectedBooks) : new HashSet<string> { _config.SelectedBook };
+        var listPanel = new StackPanel();
+        foreach (var b in _vocab.Books)
+        {
+            var cb = new System.Windows.Controls.CheckBox
+            {
+                Content = $"{b.Name}（{b.Words.Count} 词）",
+                IsChecked = currentSet.Contains(b.Name),
+                Margin = new Thickness(0, 0, 0, 6)
+            };
+            checks[b.Name] = cb;
+            listPanel.Children.Add(cb);
+        }
+        sp.Children.Add(new ScrollViewer { Height = 210, Content = listPanel });
+        var ok = new Button { Content = "开始混合播放", Margin = new Thickness(0, 12, 0, 0), Padding = new Thickness(12, 6, 12, 6), HorizontalAlignment = System.Windows.HorizontalAlignment.Right };
+        ok.Click += (_, _) =>
+        {
+            var picked = checks.Where(kv => kv.Value.IsChecked == true).Select(kv => kv.Key).ToList();
+            if (picked.Count == 0 && _vocab.Books.Count > 0) picked.Add(_vocab.Books[0].Name);
+            _config.SelectedBooks = picked;
+            _config.SelectedBook = picked.FirstOrDefault() ?? string.Empty;
+            _config.ReviewTarget = string.Empty;
+            UpdateNowPlayingLabel();
+            _onPlaylistChanged();
+            win.Close();
+        };
+        sp.Children.Add(ok);
+        win.Content = sp;
+        win.ShowDialog();
+    }
+
+    private void ImportBookBtn_Click(object sender, RoutedEventArgs e)
+    {
+        var dlg = new Microsoft.Win32.OpenFileDialog { Filter = "JSON 词库 (*.json)|*.json" };
+        if (dlg.ShowDialog() != true) return;
+        try
+        {
+            var targetDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "VocabHuggingMeWpf", "vocabulary");
+            Directory.CreateDirectory(targetDir);
+            File.Copy(dlg.FileName, Path.Combine(targetDir, Path.GetFileName(dlg.FileName)), overwrite: true);
+            _vocab.LoadAll();
+            RebuildBookCombo();
+            PopulateVocabGrid();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(this, $"导入失败：{ex.Message}", "导入词库", MessageBoxButton.OK, MessageBoxImage.Warning);
+        }
+    }
+
+    private void ReloadBooksBtn_Click(object sender, RoutedEventArgs e)
+    {
+        _vocab.LoadAll();
+        RebuildBookCombo();
+        PopulateVocabGrid();
+    }
+
+    private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
+    {
+        if (!_initializing) PopulateVocabGrid();
+    }
+
+    private void Filter_Changed(object sender, RoutedEventArgs e)
+    {
+        if (!_initializing) PopulateVocabGrid();
+    }
+
+    private void VocabGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (VocabGrid.SelectedItem is not VocabRowItem row) return;
+        var entry = row.Entry;
+        var lines = new List<string> { $"{entry.Word}  ·  {row.Source}" };
+        foreach (var tr in entry.Translations)
+            lines.Add(string.IsNullOrWhiteSpace(tr.Type) ? tr.Translation : $"{tr.Type}  {tr.Translation}");
+        foreach (var ph in entry.Phrases.Take(2))
+            lines.Add(string.IsNullOrWhiteSpace(ph.Translation) ? ph.Phrase : $"{ph.Phrase}    {ph.Translation}");
+        DetailText.Text = string.Join("\n", lines);
+    }
+
+    private void VocabGrid_DoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        if (VocabGrid.SelectedItem is VocabRowItem row) _onPreviewWord(row.Entry);
+    }
+
+    private void RowStar_Click(object sender, RoutedEventArgs e)
+    {
+        if ((sender as Button)?.DataContext is not VocabRowItem row) return;
+        _config.ToggleFolder(row.Entry.Word, "默认收藏");
+        _onAppearanceChanged();
+        PopulateVocabGrid();
+        PopulateMarkedWords();
+    }
+
+    private void RowLearned_Click(object sender, RoutedEventArgs e)
+    {
+        if ((sender as System.Windows.Controls.CheckBox)?.DataContext is not VocabRowItem row) return;
+        if (_config.LearnedWords.Contains(row.Entry.Word)) _config.LearnedWords.Remove(row.Entry.Word);
+        else _config.LearnedWords.Add(row.Entry.Word);
+        _onAppearanceChanged();
+        PopulateVocabGrid();
+        PopulateMarkedWords();
+    }
+
+    private IEnumerable<VocabRowItem> GetTargetRows()
+    {
+        var checkedRows = _rows.Where(r => r.IsChecked).ToList();
+        if (checkedRows.Count > 0) return checkedRows;
+        return VocabGrid.SelectedItem is VocabRowItem single ? [single] : [];
+    }
+
+    private void BatchStarBtn_Click(object sender, RoutedEventArgs e)
+    {
+        foreach (var r in GetTargetRows())
+            if (!_config.IsInFolder(r.Entry.Word, "默认收藏")) _config.ToggleFolder(r.Entry.Word, "默认收藏");
+        _onAppearanceChanged();
+        PopulateVocabGrid();
+        PopulateMarkedWords();
+    }
+
+    private void BatchLearnedBtn_Click(object sender, RoutedEventArgs e)
+    {
+        foreach (var r in GetTargetRows()) _config.LearnedWords.Add(r.Entry.Word);
+        _onAppearanceChanged();
+        PopulateVocabGrid();
+        PopulateMarkedWords();
+    }
+
+    private void BatchUnlearnBtn_Click(object sender, RoutedEventArgs e)
+    {
+        foreach (var r in GetTargetRows()) _config.LearnedWords.Remove(r.Entry.Word);
+        _onAppearanceChanged();
+        PopulateVocabGrid();
+        PopulateMarkedWords();
     }
 
     private void StyleCombo_Changed(object sender, SelectionChangedEventArgs e)
@@ -219,52 +451,27 @@ public partial class SettingsWindow : FluentWindow
         _onAppearanceChanged();
     }
 
-    private void IntervalBox_Changed(object sender, NumberBoxValueChangedEventArgs e)
-    {
-        if (_initializing || !e.NewValue.HasValue) return;
-        _config.IntervalSeconds = Math.Clamp((int)Math.Round(e.NewValue.Value), 2, 120);
-        _onAppearanceChanged();
-    }
-
-    private void FontBox_Changed(object sender, NumberBoxValueChangedEventArgs e)
+    private void IntervalBox_LostFocus(object sender, RoutedEventArgs e)
     {
         if (_initializing) return;
-        if (WordSizeBox.Value.HasValue) _config.WordFontSize = Math.Clamp((int)Math.Round(WordSizeBox.Value.Value), 14, 64);
-        if (DetailSizeBox.Value.HasValue) _config.DetailFontSize = Math.Clamp((int)Math.Round(DetailSizeBox.Value.Value), 11, 40);
+        if (int.TryParse(IntervalBox.Text.Trim(), out int val))
+        {
+            _config.IntervalSeconds = Math.Clamp(val, 2, 120);
+            IntervalBox.Text = _config.IntervalSeconds.ToString();
+            _onAppearanceChanged();
+        }
+    }
+
+    private void FontBox_LostFocus(object sender, RoutedEventArgs e)
+    {
+        if (_initializing) return;
+        if (int.TryParse(WordSizeBox.Text.Trim(), out int ws))
+            _config.WordFontSize = Math.Clamp(ws, 14, 64);
+        if (int.TryParse(DetailSizeBox.Text.Trim(), out int ds))
+            _config.DetailFontSize = Math.Clamp(ds, 11, 40);
+        WordSizeBox.Text = _config.WordFontSize.ToString();
+        DetailSizeBox.Text = _config.DetailFontSize.ToString();
         _onAppearanceChanged();
-    }
-
-    private void ReloadBooksBtn_Click(object sender, RoutedEventArgs e)
-    {
-        _vocab.LoadAll();
-        RebuildBookCheckboxes();
-        RunSearch();
-    }
-
-    private void PlaySelectedBooksBtn_Click(object sender, RoutedEventArgs e)
-    {
-        var picked = _bookChecks.Where(kv => kv.Value.IsChecked == true).Select(kv => kv.Key).ToList();
-        if (picked.Count == 0 && _vocab.Books.Count > 0) picked.Add(_vocab.Books[0].Name);
-        _config.SelectedBooks = picked;
-        _config.SelectedBook = picked.FirstOrDefault() ?? string.Empty;
-        _config.ReviewTarget = string.Empty;
-        _onPlaylistChanged();
-    }
-
-    private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
-    {
-        if (!_initializing) RunSearch();
-    }
-
-    private void SearchFilter_Changed(object sender, RoutedEventArgs e)
-    {
-        if (!_initializing) RunSearch();
-    }
-
-    private void SearchResultsList_DoubleClick(object sender, MouseButtonEventArgs e)
-    {
-        int i = SearchResultsList.SelectedIndex;
-        if (i >= 0 && i < _currentHits.Count) _onPreviewWord(_currentHits[i].Entry);
     }
 
     private void FolderList_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -300,6 +507,7 @@ public partial class SettingsWindow : FluentWindow
         }
         if (_config.ReviewTarget == folder) _config.ReviewTarget = string.Empty;
         _onAppearanceChanged();
+        UpdateNowPlayingLabel();
         RefreshMarksView();
     }
 
@@ -308,6 +516,7 @@ public partial class SettingsWindow : FluentWindow
         var folder = FolderList.SelectedItem?.ToString();
         if (string.IsNullOrEmpty(folder)) return;
         _config.ReviewTarget = folder;
+        UpdateNowPlayingLabel();
         _onPlaylistChanged();
     }
 
@@ -326,6 +535,7 @@ public partial class SettingsWindow : FluentWindow
         else _config.ToggleFolder(word, folder);
         _onAppearanceChanged();
         PopulateMarkedWords();
+        PopulateVocabGrid();
     }
 
     private void MarkedWordsList_DoubleClick(object sender, MouseButtonEventArgs e)
@@ -334,6 +544,5 @@ public partial class SettingsWindow : FluentWindow
         if (idx >= 0 && idx < _currentMarked.Count) _onPreviewWord(_currentMarked[idx]);
     }
 
-    private void NextBtn_Click(object sender, RoutedEventArgs e) => _onNextWord();
     private void ExitBtn_Click(object sender, RoutedEventArgs e) => _onExit();
 }

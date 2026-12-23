@@ -1,141 +1,180 @@
-<ui:FluentWindow x:Class="VocabHuggingMe.Windows.SettingsWindow"
-                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                 xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-                 Title="Vocab Hugging Me · 设置"
-                 Icon="pack://application:,,,/Assets/app.png"
-                 Width="680"
-                 Height="610"
-                 WindowStartupLocation="CenterScreen"
-                 WindowBackdropType="Mica"
-                 ExtendsContentIntoTitleBar="True"
-                 ResizeMode="CanResize">
-    <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
-            <RowDefinition Height="*" />
-        </Grid.RowDefinitions>
+<Window x:Class="VocabHuggingMe.Windows.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vocab Hugging Me · 设置"
+        Icon="pack://application:,,,/Assets/app.png"
+        Width="960"
+        Height="660"
+        MinWidth="780"
+        MinHeight="520"
+        WindowStartupLocation="CenterScreen"
+        Background="#F8FAFC"
+        FontFamily="Microsoft YaHei UI">
+    <Window.Resources>
+        <SolidColorBrush x:Key="LineBrush" Color="#E2E8F0" />
+        <SolidColorBrush x:Key="PrimaryBlue" Color="#1976D2" />
+        <SolidColorBrush x:Key="DangerRed" Color="#D32F2F" />
 
-        <ui:TitleBar Title="Vocab Hugging Me（WPF 版）" Grid.Row="0" />
-
-        <TabControl Grid.Row="1" Margin="14,6,14,14">
-            <!-- Tab 1: 外观 -->
-            <TabItem Header="外观">
-                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="4,10,4,4">
-                    <StackPanel>
-                        <ui:CardControl Margin="0,0,0,12">
-                            <ui:CardControl.Header>
-                                <StackPanel>
-                                    <TextBlock Text="悬浮窗风格" FontSize="15" FontWeight="SemiBold" />
-                                    <TextBlock Text="切换风格即时生效，所有模式均 100% 支持截图" FontSize="12" Opacity="0.7" />
-                                </StackPanel>
-                            </ui:CardControl.Header>
-                            <ComboBox x:Name="StyleCombo" Width="180" SelectionChanged="StyleCombo_Changed">
-                                <ComboBoxItem Content="纯净水晶边框" Tag="CrystalGlass" />
-                                <ComboBoxItem Content="经典黑色遮罩" Tag="ClassicBlack" />
-                            </ComboBox>
-                        </ui:CardControl>
-
-                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
-                            <StackPanel>
-                                <Grid Margin="0,0,0,10">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="46" />
-                                    </Grid.ColumnDefinitions>
-                                    <TextBlock Text="玻璃深浅" VerticalAlignment="Center" Margin="0,0,12,0" />
-                                    <Slider x:Name="TintSlider" Grid.Column="1" Minimum="0" Maximum="70" ValueChanged="TintSlider_Changed" VerticalAlignment="Center" />
-                                    <TextBlock x:Name="TintLabel" Grid.Column="2" Text="0%" TextAlignment="Right" VerticalAlignment="Center" />
-                                </Grid>
-                                <WrapPanel>
-                                    <CheckBox x:Name="SnowCheck" Content="顶部积雪与动态飘雪" Margin="0,0,18,4" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                    <CheckBox x:Name="WhiteTextCheck" Content="纯白文字" Margin="0,0,18,4" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                </WrapPanel>
-                            </StackPanel>
+        <!-- Clean crisp flat button -->
+        <Style x:Key="FlatBtn" TargetType="Button">
+            <Setter Property="Background" Value="#FFFFFF" />
+            <Setter Property="Foreground" Value="#1E293B" />
+            <Setter Property="BorderBrush" Value="#CBD5E1" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="Padding" Value="14,6" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
                         </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#F1F5F9" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
 
-                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
-                            <StackPanel>
-                                <TextBlock Text="文字颜色（关闭「纯白文字」时生效，格式如 #FFFFFF）" FontSize="12" Opacity="0.8" Margin="0,0,0,8" />
-                                <Grid Margin="0,0,0,12">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
-                                    <StackPanel Margin="0,0,6,0">
-                                        <TextBlock Text="单词颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
-                                        <TextBox x:Name="WordColorBox" LostFocus="ColorBox_LostFocus" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="1" Margin="3,0">
-                                        <TextBlock Text="词性颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
-                                        <TextBox x:Name="TypeColorBox" LostFocus="ColorBox_LostFocus" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="2" Margin="3,0">
-                                        <TextBlock Text="释义颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
-                                        <TextBox x:Name="TransColorBox" LostFocus="ColorBox_LostFocus" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="3" Margin="6,0,0,0">
-                                        <TextBlock Text="短语颜色" FontSize="12" Opacity="0.75" Margin="0,0,0,3" />
-                                        <TextBox x:Name="PhraseColorBox" LostFocus="ColorBox_LostFocus" />
-                                    </StackPanel>
-                                </Grid>
-                                <Grid>
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
-                                    <StackPanel Margin="0,0,8,0">
-                                        <TextBlock Text="单词字号" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
-                                        <ui:NumberBox x:Name="WordSizeBox" Minimum="14" Maximum="64" ValueChanged="FontBox_Changed" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="1" Margin="8,0,0,0">
-                                        <TextBlock Text="释义/短语字号" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
-                                        <ui:NumberBox x:Name="DetailSizeBox" Minimum="11" Maximum="40" ValueChanged="FontBox_Changed" />
-                                    </StackPanel>
-                                </Grid>
-                            </StackPanel>
+        <Style x:Key="PrimaryBtn" TargetType="Button" BasedOn="{StaticResource FlatBtn}">
+            <Setter Property="Background" Value="#1976D2" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+            <Setter Property="BorderBrush" Value="#1565C0" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
                         </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#1565C0" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
 
-                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                            <ui:Button Content="下一个单词" Margin="0,0,10,0" Click="NextBtn_Click" />
-                            <ui:Button Content="退出程序" Appearance="Danger" Click="ExitBtn_Click" />
-                        </StackPanel>
-                    </StackPanel>
-                </ScrollViewer>
-            </TabItem>
+        <Style x:Key="DangerBtn" TargetType="Button" BasedOn="{StaticResource PrimaryBtn}">
+            <Setter Property="Background" Value="#DC2626" />
+            <Setter Property="BorderBrush" Value="#B91C1C" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#B91C1C" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
 
-            <!-- Tab 2: 常规 -->
+        <!-- Clean blue-underline TabItem matching reference screenshot -->
+        <Style TargetType="TabItem">
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Padding" Value="14,10" />
+            <Setter Property="Foreground" Value="#475569" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TabItem">
+                        <Border x:Name="Bd"
+                                Background="Transparent"
+                                BorderBrush="Transparent"
+                                BorderThickness="0,0,0,2.5"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Bd" Property="BorderBrush" Value="#1976D2" />
+                                <Setter Property="Foreground" Value="#0F172A" />
+                                <Setter Property="FontWeight" Value="SemiBold" />
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Foreground" Value="#1976D2" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel>
+        <!-- Bottom footer with red Exit button -->
+        <Border DockPanel.Dock="Bottom" Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="0,1,0,0" Padding="16,10">
+            <DockPanel>
+                <TextBlock x:Name="FooterStatusText" Text="Vocab Hugging Me · WPF" VerticalAlignment="Center" Foreground="#64748B" FontSize="12" />
+                <Button Content="退出程序" DockPanel.Dock="Right" HorizontalAlignment="Right" Style="{StaticResource DangerBtn}" Click="ExitBtn_Click" />
+            </DockPanel>
+        </Border>
+
+        <!-- Main light tabbed area -->
+        <TabControl x:Name="MainTabs" SelectedIndex="1" Background="#F8FAFC" BorderThickness="0">
+            <TabControl.Template>
+                <ControlTemplate TargetType="TabControl">
+                    <DockPanel>
+                        <Border DockPanel.Dock="Top" Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="0,0,0,1" Padding="10,0">
+                            <TabPanel IsItemsHost="True" />
+                        </Border>
+                        <ContentPresenter ContentSource="SelectedContent" />
+                    </DockPanel>
+                </ControlTemplate>
+            </TabControl.Template>
+
+            <!-- Tab 1: 常规 -->
             <TabItem Header="常规">
-                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="4,10,4,4">
-                    <StackPanel>
-                        <Border CornerRadius="8" Padding="14" Margin="0,0,0,12" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="20">
+                    <StackPanel MaxWidth="720" HorizontalAlignment="Left">
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
                             <StackPanel>
-                                <TextBlock Text="悬浮窗交互" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,8" />
-                                <CheckBox x:Name="ClickThroughCheck" Content="鼠标穿透文字区（推荐开启）" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="PauseHoverCheck" Content="鼠标移入悬浮窗时暂停切词" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="ToolbarCheck" Content="悬停时在右侧显示竖排快捷工具栏" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="PhrasesCheck" Content="显示例句与常用短语" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="SkipLearnedCheck" Content="普通播放时跳过已学单词（全部学完自动全量复习）" Margin="0,0,0,6" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="IncludeLearnedReviewCheck" Content="复习指定收藏夹时包含已学词" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <TextBlock Text="悬浮窗交互" FontSize="15" FontWeight="SemiBold" Foreground="#0F172A" Margin="0,0,0,12" />
+                                <CheckBox x:Name="ClickThroughCheck" Content="鼠标穿透文字区（推荐开启）" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="PauseHoverCheck" Content="鼠标移入悬浮窗时暂停切词" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="ToolbarCheck" Content="悬停时在右侧显示竖排快捷工具栏" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="PhrasesCheck" Content="显示例句与常用短语" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="SkipLearnedCheck" Content="普通播放时跳过已学单词（全部学完自动全量复习）" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="IncludeLearnedReviewCheck" Content="复习指定收藏夹时包含已学词" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
                             </StackPanel>
                         </Border>
 
-                        <Border CornerRadius="8" Padding="14" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18">
                             <Grid>
                                 <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="200" />
+                                    <ColumnDefinition Width="200" />
                                 </Grid.ColumnDefinitions>
-                                <StackPanel Margin="0,0,10,0">
-                                    <TextBlock Text="切词间隔（秒）" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
-                                    <ui:NumberBox x:Name="IntervalBox" Minimum="2" Maximum="120" ValueChanged="IntervalBox_Changed" />
+                                <StackPanel Margin="0,0,16,0">
+                                    <TextBlock Text="切词间隔（秒）" FontSize="13" Foreground="#475569" Margin="0,0,0,6" />
+                                    <TextBox x:Name="IntervalBox" Padding="8,6" FontSize="13" LostFocus="IntervalBox_LostFocus" />
                                 </StackPanel>
-                                <StackPanel Grid.Column="1" Margin="10,0,0,0">
-                                    <TextBlock Text="播放顺序" FontSize="12" Opacity="0.8" Margin="0,0,0,4" />
-                                    <ComboBox x:Name="OrderCombo" SelectionChanged="OrderCombo_Changed">
+                                <StackPanel Grid.Column="1">
+                                    <TextBlock Text="播放顺序" FontSize="13" Foreground="#475569" Margin="0,0,0,6" />
+                                    <ComboBox x:Name="OrderCombo" Padding="8,6" FontSize="13" SelectionChanged="OrderCombo_Changed">
                                         <ComboBoxItem Content="随机不重复" Tag="ShuffleNoRepeat" />
                                         <ComboBoxItem Content="顺序播放" Tag="Sequential" />
                                         <ComboBoxItem Content="完全随机" Tag="Random" />
@@ -147,72 +186,242 @@
                 </ScrollViewer>
             </TabItem>
 
-            <!-- Tab 3: 词库与检索 -->
+            <!-- Tab 2: 词库 (Matches reference screenshot layout 1:1!) -->
             <TabItem Header="词库">
-                <Grid Margin="4,10,4,4">
+                <Grid Margin="18,14,18,12">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
 
-                    <!-- Multi-book selector for mixed playback -->
-                    <Border CornerRadius="8" Padding="12" Margin="0,0,0,10" Background="#14FFFFFF" BorderBrush="#26FFFFFF" BorderThickness="1">
-                        <StackPanel>
-                            <Grid Margin="0,0,0,8">
-                                <TextBlock Text="勾选词库（可多选混合播放）" FontWeight="SemiBold" VerticalAlignment="Center" />
-                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                                    <ui:Button Content="重新加载" Margin="0,0,8,0" Click="ReloadBooksBtn_Click" />
-                                    <ui:Button Content="开始播放所选" Appearance="Primary" Click="PlaySelectedBooksBtn_Click" />
-                                </StackPanel>
-                            </Grid>
-                            <WrapPanel x:Name="BooksCheckPanel" />
+                    <!-- Row 0: 浏览 + 词库下拉 + 开始播放 / 混合播放 / 导入 / 重新加载 + 正在播放 -->
+                    <DockPanel Grid.Row="0" Margin="0,0,0,12">
+                        <TextBlock Text="正在播放" DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="#1976D2" FontSize="13" Margin="0,0,6,0" x:Name="NowPlayingLabel" />
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <TextBlock Text="浏览" FontSize="14" FontWeight="SemiBold" Foreground="#0F172A" VerticalAlignment="Center" Margin="0,0,10,0" />
+                            <ComboBox x:Name="BookCombo" Width="168" Padding="8,6" FontSize="13" Margin="0,0,10,0" SelectionChanged="BookCombo_Changed" />
+                            <Button Content="开始播放" Style="{StaticResource PrimaryBtn}" Margin="0,0,8,0" Click="StartPlayBookBtn_Click" />
+                            <Button Content="混合播放" Style="{StaticResource FlatBtn}" Margin="0,0,8,0" Click="MixPlayBtn_Click" />
+                            <Button Content="导入" Style="{StaticResource FlatBtn}" Margin="0,0,8,0" Click="ImportBookBtn_Click" />
+                            <Button Content="重新加载" Style="{StaticResource FlatBtn}" Click="ReloadBooksBtn_Click" />
                         </StackPanel>
-                    </Border>
+                    </DockPanel>
 
-                    <!-- Search bar -->
-                    <Grid Grid.Row="1" Margin="0,0,0,8">
+                    <!-- Row 1: 搜索框 + 范围 + 状态 + 包含例句 -->
+                    <Grid Grid.Row="1" Margin="0,0,0,10">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*" />
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
                         </Grid.ColumnDefinitions>
-                        <TextBox x:Name="SearchBox" TextChanged="SearchBox_TextChanged" />
-                        <CheckBox x:Name="SearchPhrasesCheck" Grid.Column="1" Content="包含例句" Margin="10,0,8,0" VerticalAlignment="Center" Checked="SearchFilter_Changed" Unchecked="SearchFilter_Changed" />
-                        <TextBlock x:Name="SearchCountText" Grid.Column="2" Text="" VerticalAlignment="Center" Opacity="0.7" FontSize="12" MinWidth="58" TextAlignment="Right" />
+                        <Grid>
+                            <TextBox x:Name="SearchBox" Padding="10,7" FontSize="13" BorderBrush="#CBD5E1" BorderThickness="1" TextChanged="SearchBox_TextChanged" />
+                            <TextBlock x:Name="SearchPlaceholder" Text="搜索单词、假名或释义" IsHitTestVisible="False" VerticalAlignment="Center" Margin="12,0,0,0" Foreground="#94A3B8" FontSize="13" />
+                        </Grid>
+                        <ComboBox x:Name="ScopeCombo" Grid.Column="1" Width="120" Margin="8,0,0,0" Padding="8,6" FontSize="13" SelectionChanged="Filter_Changed">
+                            <ComboBoxItem Content="当前词库" Tag="current" IsSelected="True" />
+                            <ComboBoxItem Content="全部词库" Tag="all" />
+                        </ComboBox>
+                        <ComboBox x:Name="StatusCombo" Grid.Column="2" Width="110" Margin="8,0,0,0" Padding="8,6" FontSize="13" SelectionChanged="Filter_Changed">
+                            <ComboBoxItem Content="全部状态" Tag="all" IsSelected="True" />
+                            <ComboBoxItem Content="未学" Tag="unlearned" />
+                            <ComboBoxItem Content="已学" Tag="learned" />
+                            <ComboBoxItem Content="已收藏" Tag="starred" />
+                        </ComboBox>
+                        <CheckBox x:Name="SearchPhrasesCheck" Grid.Column="3" Content="包含例句" Margin="12,0,0,0" VerticalAlignment="Center" FontSize="13" Checked="Filter_Changed" Unchecked="Filter_Changed" />
                     </Grid>
 
-                    <ListBox x:Name="SearchResultsList" Grid.Row="2" MouseDoubleClick="SearchResultsList_DoubleClick" />
+                    <!-- Row 2: Crisp light DataGrid table matching reference screenshot -->
+                    <DataGrid x:Name="VocabGrid"
+                              Grid.Row="2"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              CanUserDeleteRows="False"
+                              IsReadOnly="False"
+                              GridLinesVisibility="All"
+                              HorizontalGridLinesBrush="#E2E8F0"
+                              VerticalGridLinesBrush="#E2E8F0"
+                              Background="#FFFFFF"
+                              RowBackground="#FFFFFF"
+                              AlternatingRowBackground="#F8FAFC"
+                              BorderBrush="#CBD5E1"
+                              BorderThickness="1"
+                              RowHeight="34"
+                              ColumnHeaderHeight="36"
+                              FontSize="13"
+                              SelectionMode="Single"
+                              SelectionChanged="VocabGrid_SelectionChanged"
+                              MouseDoubleClick="VocabGrid_DoubleClick">
+                        <DataGrid.Columns>
+                            <DataGridCheckBoxColumn Header="" Binding="{Binding IsChecked, UpdateSourceTrigger=PropertyChanged}" Width="38" />
+                            <DataGridTextColumn Header="单词" Binding="{Binding Headword}" IsReadOnly="True" Width="160" />
+                            <DataGridTextColumn Header="读音" Binding="{Binding Reading}" IsReadOnly="True" Width="160" />
+                            <DataGridTextColumn Header="词性" Binding="{Binding Type}" IsReadOnly="True" Width="105" />
+                            <DataGridTextColumn Header="释义" Binding="{Binding Translation}" IsReadOnly="True" Width="*" />
+                            <DataGridTextColumn Header="来源" Binding="{Binding Source}" IsReadOnly="True" Width="105" />
+                            <DataGridTemplateColumn Header="收藏" Width="62">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button Content="{Binding StarGlyph}"
+                                                Foreground="{Binding StarColor}"
+                                                Background="Transparent"
+                                                BorderThickness="0"
+                                                FontSize="16"
+                                                Cursor="Hand"
+                                                HorizontalAlignment="Center"
+                                                Click="RowStar_Click" />
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="已学" Width="62">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsLearned, Mode=OneWay}"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"
+                                                  Click="RowLearned_Click" />
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <!-- Row 3: Count + Batch Actions -->
+                    <DockPanel Grid.Row="3" Margin="0,10,0,10">
+                        <TextBlock x:Name="WordCountText" Text="0 词" VerticalAlignment="Center" FontSize="13" Foreground="#334155" />
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button Content="加入收藏夹" Style="{StaticResource FlatBtn}" Margin="0,0,8,0" Click="BatchStarBtn_Click" />
+                            <Button Content="标记已学" Style="{StaticResource FlatBtn}" Margin="0,0,8,0" Click="BatchLearnedBtn_Click" />
+                            <Button Content="恢复循环" Style="{StaticResource FlatBtn}" Click="BatchUnlearnBtn_Click" />
+                        </StackPanel>
+                    </DockPanel>
+
+                    <!-- Row 4: Word Detail Expander -->
+                    <Expander Grid.Row="4" IsExpanded="True" Header="单词详情" Background="#FFFFFF" BorderBrush="#CBD5E1" BorderThickness="1" Padding="10,6" FontSize="13" FontWeight="SemiBold">
+                        <TextBlock x:Name="DetailText"
+                                   Text="选择上方任意词条查看详情"
+                                   FontWeight="Normal"
+                                   FontSize="13"
+                                   Foreground="#1E293B"
+                                   TextWrapping="Wrap"
+                                   LineHeight="22"
+                                   Margin="6,6,6,6" />
+                    </Expander>
                 </Grid>
             </TabItem>
 
-            <!-- Tab 4: 收藏与已学 -->
+            <!-- Tab 3: 收藏 -->
             <TabItem Header="收藏">
-                <Grid Margin="4,10,4,4">
+                <Grid Margin="18,14,18,12">
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="170" />
+                        <ColumnDefinition Width="180" />
                         <ColumnDefinition Width="*" />
                     </Grid.ColumnDefinitions>
 
-                    <!-- Folder list -->
-                    <DockPanel Margin="0,0,10,0">
-                        <StackPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
-                            <ui:Button Content="＋ 新建收藏夹" HorizontalAlignment="Stretch" Margin="0,0,0,6" Click="NewFolderBtn_Click" />
-                            <ui:Button Content="删除选中收藏夹" HorizontalAlignment="Stretch" Click="DeleteFolderBtn_Click" />
+                    <DockPanel Margin="0,0,12,0">
+                        <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                            <Button Content="＋ 新建收藏夹" Style="{StaticResource FlatBtn}" Margin="0,0,0,8" Click="NewFolderBtn_Click" />
+                            <Button Content="删除选中收藏夹" Style="{StaticResource FlatBtn}" Click="DeleteFolderBtn_Click" />
                         </StackPanel>
-                        <ListBox x:Name="FolderList" SelectionChanged="FolderList_SelectionChanged" />
+                        <ListBox x:Name="FolderList" BorderBrush="#CBD5E1" BorderThickness="1" FontSize="13" SelectionChanged="FolderList_SelectionChanged" />
                     </DockPanel>
 
-                    <!-- Words inside selected folder / learned -->
                     <DockPanel Grid.Column="1">
-                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-                            <ui:Button Content="开始复习当前列表" Appearance="Primary" Margin="0,0,8,0" Click="StartReviewBtn_Click" />
-                            <ui:Button Content="移出当前分组 / 恢复未学" Click="RemoveFromFolderBtn_Click" />
+                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="开始复习当前列表" Style="{StaticResource PrimaryBtn}" Margin="0,0,8,0" Click="StartReviewBtn_Click" />
+                            <Button Content="移出当前分组 / 恢复未学" Style="{StaticResource FlatBtn}" Click="RemoveFromFolderBtn_Click" />
                         </StackPanel>
-                        <ListBox x:Name="MarkedWordsList" MouseDoubleClick="MarkedWordsList_DoubleClick" />
+                        <ListBox x:Name="MarkedWordsList" BorderBrush="#CBD5E1" BorderThickness="1" FontSize="13" MouseDoubleClick="MarkedWordsList_DoubleClick" />
                     </DockPanel>
                 </Grid>
             </TabItem>
+
+            <!-- Tab 4: 外观 -->
+            <TabItem Header="外观">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="20">
+                    <StackPanel MaxWidth="720" HorizontalAlignment="Left">
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
+                            <DockPanel>
+                                <StackPanel>
+                                    <TextBlock Text="悬浮窗风格" FontSize="15" FontWeight="SemiBold" Foreground="#0F172A" />
+                                    <TextBlock Text="切换即时生效，两套风格均 100% 支持截图" FontSize="12" Foreground="#64748B" Margin="0,2,0,0" />
+                                </StackPanel>
+                                <ComboBox x:Name="StyleCombo" DockPanel.Dock="Right" HorizontalAlignment="Right" Width="180" Padding="8,6" FontSize="13" SelectionChanged="StyleCombo_Changed">
+                                    <ComboBoxItem Content="纯净水晶边框" Tag="CrystalGlass" />
+                                    <ComboBoxItem Content="经典黑色遮罩" Tag="ClassicBlack" />
+                                </ComboBox>
+                            </DockPanel>
+                        </Border>
+
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
+                            <StackPanel>
+                                <Grid Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="46" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="背景深浅" FontSize="13" VerticalAlignment="Center" Margin="0,0,12,0" />
+                                    <Slider x:Name="TintSlider" Grid.Column="1" Minimum="0" Maximum="70" ValueChanged="TintSlider_Changed" VerticalAlignment="Center" />
+                                    <TextBlock x:Name="TintLabel" Grid.Column="2" Text="0%" TextAlignment="Right" VerticalAlignment="Center" FontSize="13" />
+                                </Grid>
+                                <WrapPanel>
+                                    <CheckBox x:Name="SnowCheck" Content="顶部积雪与动态飘雪" Margin="0,0,22,4" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                    <CheckBox x:Name="WhiteTextCheck" Content="纯白文字" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                </WrapPanel>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18">
+                            <StackPanel>
+                                <TextBlock Text="文字颜色与字号（关闭「纯白文字」时颜色生效）" FontSize="13" Foreground="#475569" Margin="0,0,0,10" />
+                                <Grid Margin="0,0,0,14">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Margin="0,0,8,0">
+                                        <TextBlock Text="单词颜色" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="WordColorBox" Padding="8,5" FontSize="13" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Margin="4,0">
+                                        <TextBlock Text="词性颜色" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="TypeColorBox" Padding="8,5" FontSize="13" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2" Margin="4,0">
+                                        <TextBlock Text="释义颜色" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="TransColorBox" Padding="8,5" FontSize="13" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="3" Margin="8,0,0,0">
+                                        <TextBlock Text="短语颜色" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="PhraseColorBox" Padding="8,5" FontSize="13" LostFocus="ColorBox_LostFocus" />
+                                    </StackPanel>
+                                </Grid>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="160" />
+                                        <ColumnDefinition Width="160" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Margin="0,0,14,0">
+                                        <TextBlock Text="单词字号" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="WordSizeBox" Padding="8,5" FontSize="13" LostFocus="FontBox_LostFocus" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="释义/短语字号" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                        <TextBox x:Name="DetailSizeBox" Padding="8,5" FontSize="13" LostFocus="FontBox_LostFocus" />
+                                    </StackPanel>
+                                </Grid>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
         </TabControl>
-    </Grid>
-</ui:FluentWindow>
+    </DockPanel>
+</Window>
