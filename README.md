@@ -6,6 +6,8 @@
 
 **摸鱼也能背单词的 Windows 透明桌面悬浮窗。**
 
+做这个小工具的初衷很简单：在 vibe coding 等着 Agent 思考、写代码或跑命令的碎片时间里，抬头总想有点顺手的事情看一眼，但又不想打开厚重的背词软件、刻意给自己上压力。于是让它安安静静浮在屏幕角落，随缘瞥两眼——记住也好，没记住也无所谓，轻松无负担。
+
 基于 [Yulinanami/english-hugging-me v1.4.3](https://github.com/Yulinanami/english-hugging-me/tree/v1.4.3) Fork 并重做桌面端，使用 **C# / .NET 8 + WPF + WPF-UI** 原生构建，**零抓屏、零卡顿、100% 支持截图**。
 
 ---
