@@ -70,14 +70,6 @@ dotnet publish -c Release -r win-x64 --self-contained true -o ../../outputs/Voca
 
 ---
 
-## Q&A
-
-**Q：悬浮窗（背景、边框或右侧按钮）有时清晰、有时发灰或模糊怎么办？**
-
-A：请先确认已更新到最新版本（已修复浅色背景变浅与像素对齐问题）。若仍偶发整屏亮度/灰阶跳变，可能是显卡的 **内容自适应亮度**（如 AMD 核显的 **Vari-Bright**）或 **Windows HDR** 所致，可前往 **Windows 设置 → 系统 → 屏幕** 关闭 **HDR** 或在显卡驱动中关闭 **Vari-Bright**。
-
----
-
 ## 分支说明与致谢
 
 - `wpf`：**默认分支** — .NET 8 / WPF + WPF-UI 原生桌面版
