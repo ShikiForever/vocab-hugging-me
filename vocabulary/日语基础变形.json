@@ -1,0 +1,2276 @@
+[
+  {
+    "kind": "conjugation",
+    "id": "basic-class1",
+    "word": "一类动词 · 五段活用",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "词尾换段"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書きます",
+        "highlight": "書きます",
+        "reading": "かく → かきます",
+        "translation": ""
+      },
+      {
+        "phrase": "飲む → 飲みます",
+        "highlight": "飲みます",
+        "reading": "のむ → のみます",
+        "translation": ""
+      }
+    ],
+    "connection": "以う段假名结尾，词尾会在不同段之间变化。",
+    "explanation": "不以る结尾的普通动词大多是一类，する和来る除外。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-class2",
+    "word": "二类动词 · 一段活用",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "去る再变形"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べます",
+        "highlight": "食べます",
+        "reading": "たべる → たべます",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見ます",
+        "highlight": "見ます",
+        "reading": "みる → みます",
+        "translation": ""
+      }
+    ],
+    "connection": "以る结尾，る前通常是い段或え段，变形时常去る。",
+    "explanation": "记得排除帰る、切る等一类动词。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-class3",
+    "word": "三类动词 · 不规则活用",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "する・来る"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → します",
+        "highlight": "します",
+        "reading": "する → します",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来ます",
+        "highlight": "来ます",
+        "reading": "くる → きます",
+        "translation": ""
+      }
+    ],
+    "connection": "包含する、来る以及勉強する等复合形式。",
+    "explanation": "来的读音随变形改变。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-class4",
+    "word": "る结尾 · 一类例外",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "帰る・走る・知る"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "帰る → 帰ります",
+        "highlight": "帰ります",
+        "reading": "かえる → かえります",
+        "translation": ""
+      },
+      {
+        "phrase": "走る → 走ります",
+        "highlight": "走ります",
+        "reading": "はしる → はしります",
+        "translation": ""
+      }
+    ],
+    "connection": "虽然る前是い段或え段，仍按五段变化。",
+    "explanation": "要る、入る、切る也属于一类。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-class5",
+    "word": "同音动词辨析 · きる",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "切る一类・着る二类"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "切る → 切ります",
+        "highlight": "切ります",
+        "reading": "きる → きります",
+        "translation": ""
+      },
+      {
+        "phrase": "着る → 着ます",
+        "highlight": "着ます",
+        "reading": "きる → きます",
+        "translation": ""
+      }
+    ],
+    "connection": "切る是剪切，着る是穿衣，读音相同而活用不同。",
+    "explanation": "记忆时把含义和ます形一起记。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-class6",
+    "word": "同音动词辨析 · いる",
+    "translations": [
+      {
+        "type": "辨认",
+        "translation": "要る一类・いる二类"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "要る → 要ります",
+        "highlight": "要ります",
+        "reading": "いる → いります",
+        "translation": ""
+      },
+      {
+        "phrase": "いる → います",
+        "highlight": "います",
+        "reading": "いる → います",
+        "translation": ""
+      }
+    ],
+    "connection": "要る表示需要，いる表示有生命物存在。",
+    "explanation": "否定分别是要らない和いない。",
+    "note": "请结合具体词义确认类别。",
+    "related": "一类改变词尾所在的段，二类通常去る。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te1",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "う・つ・る",
+        "translation": "→ って"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "買う → 買って",
+        "highlight": "買って",
+        "reading": "かう → かって",
+        "translation": ""
+      },
+      {
+        "phrase": "待つ → 待って",
+        "highlight": "待って",
+        "reading": "まつ → まって",
+        "translation": ""
+      },
+      {
+        "phrase": "帰る → 帰って",
+        "reading": "かえる → かえって",
+        "translation": "",
+        "highlight": "帰って"
+      }
+    ],
+    "connection": "词尾う・つ・る换成って。",
+    "explanation": "连接后续表达或动作。",
+    "note": "促音っ写成小字，读时停一拍。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te2",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "む・ぶ・ぬ",
+        "translation": "→ んで"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "飲む → 飲んで",
+        "highlight": "飲んで",
+        "reading": "のむ → のんで",
+        "translation": ""
+      },
+      {
+        "phrase": "遊ぶ → 遊んで",
+        "highlight": "遊んで",
+        "reading": "あそぶ → あそんで",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾む・ぶ・ぬ换成んで。",
+    "explanation": "连接后续表达或动作。",
+    "note": "死ぬ也按同样方式变形，后接浊音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te3",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "く",
+        "translation": "→ いて"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書いて",
+        "highlight": "書いて",
+        "reading": "かく → かいて",
+        "translation": ""
+      },
+      {
+        "phrase": "聞く → 聞いて",
+        "highlight": "聞いて",
+        "reading": "きく → きいて",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾く换成いて。",
+    "explanation": "连接后续表达或动作。",
+    "note": "行く是例外，使用促音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te4",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "ぐ",
+        "translation": "→ いで"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泳ぐ → 泳いで",
+        "highlight": "泳いで",
+        "reading": "およぐ → およいで",
+        "translation": ""
+      },
+      {
+        "phrase": "急ぐ → 急いで",
+        "highlight": "急いで",
+        "reading": "いそぐ → いそいで",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾ぐ换成いで。",
+    "explanation": "连接后续表达或动作。",
+    "note": "注意后接浊音，与く结尾的动词不同。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te5",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "す",
+        "translation": "→ して"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "話す → 話して",
+        "highlight": "話して",
+        "reading": "はなす → はなして",
+        "translation": ""
+      },
+      {
+        "phrase": "貸す → 貸して",
+        "highlight": "貸して",
+        "reading": "かす → かして",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾す换成して。",
+    "explanation": "连接后续表达或动作。",
+    "note": "这里的す属于一类动词，不要与する混淆。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-te6",
+    "word": "て形 · 一类动词",
+    "translations": [
+      {
+        "type": "行く",
+        "translation": "→ 行って"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行く → 行って",
+        "highlight": "行って",
+        "reading": "いく → いって",
+        "translation": ""
+      },
+      {
+        "phrase": "持って行く → 持って行って",
+        "highlight": "持って行って",
+        "reading": "もっていく → もっていって",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾行く换成行って。",
+    "explanation": "连接后续表达或动作。",
+    "note": "行く以及以它结尾的复合词用促音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta1",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "う・つ・る",
+        "translation": "→ った"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "買う → 買った",
+        "highlight": "買った",
+        "reading": "かう → かった",
+        "translation": ""
+      },
+      {
+        "phrase": "待つ → 待った",
+        "highlight": "待った",
+        "reading": "まつ → まった",
+        "translation": ""
+      },
+      {
+        "phrase": "帰る → 帰った",
+        "reading": "かえる → かえった",
+        "translation": "",
+        "highlight": "帰った"
+      }
+    ],
+    "connection": "词尾う・つ・る换成った。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "促音っ写成小字，读时停一拍。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta2",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "む・ぶ・ぬ",
+        "translation": "→ んだ"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "飲む → 飲んだ",
+        "highlight": "飲んだ",
+        "reading": "のむ → のんだ",
+        "translation": ""
+      },
+      {
+        "phrase": "遊ぶ → 遊んだ",
+        "highlight": "遊んだ",
+        "reading": "あそぶ → あそんだ",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾む・ぶ・ぬ换成んだ。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "死ぬ也按同样方式变形，后接浊音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta3",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "く",
+        "translation": "→ いた"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書いた",
+        "highlight": "書いた",
+        "reading": "かく → かいた",
+        "translation": ""
+      },
+      {
+        "phrase": "聞く → 聞いた",
+        "highlight": "聞いた",
+        "reading": "きく → きいた",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾く换成いた。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "行く是例外，使用促音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta4",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "ぐ",
+        "translation": "→ いだ"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泳ぐ → 泳いだ",
+        "highlight": "泳いだ",
+        "reading": "およぐ → およいだ",
+        "translation": ""
+      },
+      {
+        "phrase": "急ぐ → 急いだ",
+        "highlight": "急いだ",
+        "reading": "いそぐ → いそいだ",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾ぐ换成いだ。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "注意后接浊音，与く结尾的动词不同。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta5",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "す",
+        "translation": "→ した"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "話す → 話した",
+        "highlight": "話した",
+        "reading": "はなす → はなした",
+        "translation": ""
+      },
+      {
+        "phrase": "貸す → 貸した",
+        "highlight": "貸した",
+        "reading": "かす → かした",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾す换成した。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "这里的す属于一类动词，不要与する混淆。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-godan-ta6",
+    "word": "た形 · 一类动词",
+    "translations": [
+      {
+        "type": "行く",
+        "translation": "→ 行った"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行く → 行った",
+        "highlight": "行った",
+        "reading": "いく → いった",
+        "translation": ""
+      },
+      {
+        "phrase": "持って行く → 持って行った",
+        "highlight": "持って行った",
+        "reading": "もっていく → もっていった",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾行く换成行った。",
+    "explanation": "用于普通体过去，也可接ことがある等表达。",
+    "note": "行く以及以它结尾的复合词用促音。",
+    "related": "て形和た形遵循相同的音变分组。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-masu1",
+    "word": "ます形 · 一类动词",
+    "translations": [
+      {
+        "type": "い段＋ます",
+        "translation": "礼貌叙述"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書きます",
+        "highlight": "書きます",
+        "reading": "かく → かきます",
+        "translation": ""
+      },
+      {
+        "phrase": "買う → 買います",
+        "highlight": "買います",
+        "reading": "かう → かいます",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的い段，再接ます。",
+    "explanation": "ます前的部分也用来接たい、ながら等。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "过去式把ます换为ました。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-masu2",
+    "word": "ます形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋ます",
+        "translation": "礼貌叙述"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べます",
+        "highlight": "食べます",
+        "reading": "たべる → たべます",
+        "translation": ""
+      },
+      {
+        "phrase": "起きる → 起きます",
+        "highlight": "起きます",
+        "reading": "おきる → おきます",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋ます",
+    "explanation": "ます前的部分也用来接たい、ながら等。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "过去式把ます换为ました。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-masu3",
+    "word": "ます形 · 三类动词",
+    "translations": [
+      {
+        "type": "する・来る",
+        "translation": "礼貌叙述"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → します",
+        "highlight": "します",
+        "reading": "する → します",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来ます",
+        "highlight": "来ます",
+        "reading": "くる → きます",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "ます前的部分也用来接たい、ながら等。",
+    "note": "来る要同时记住假名变化。",
+    "related": "过去式把ます换为ました。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-nai1",
+    "word": "ない形 · 一类动词",
+    "translations": [
+      {
+        "type": "あ段＋ない",
+        "translation": "否定"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読む → 読まない",
+        "highlight": "読まない",
+        "reading": "よむ → よまない",
+        "translation": ""
+      },
+      {
+        "phrase": "買う → 買わない",
+        "highlight": "買わない",
+        "reading": "かう → かわない",
+        "translation": ""
+      }
+    ],
+    "connection": "词尾转到同行あ段，再加ない。う结尾用わない。",
+    "explanation": "う结尾改为わない；ある单独记作ない。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "过去否定把ない换为なかった。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-nai2",
+    "word": "ない形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋ない",
+        "translation": "否定"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べない",
+        "highlight": "食べない",
+        "reading": "たべる → たべない",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見ない",
+        "highlight": "見ない",
+        "reading": "みる → みない",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋ない",
+    "explanation": "う结尾改为わない；ある单独记作ない。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "过去否定把ない换为なかった。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-nai3",
+    "word": "ない形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "否定"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → しない",
+        "highlight": "しない",
+        "reading": "する → しない",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来ない",
+        "highlight": "来ない",
+        "reading": "くる → こない",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "う结尾改为わない；ある单独记作ない。",
+    "note": "来る要同时记住假名变化。",
+    "related": "过去否定把ない换为なかった。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-dict1",
+    "word": "辞书形 · 一类动词",
+    "translations": [
+      {
+        "type": "い段→う段",
+        "translation": "恢复基本形"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読みます → 読む",
+        "highlight": "読む",
+        "reading": "よみます → よむ",
+        "translation": ""
+      },
+      {
+        "phrase": "買います → 買う",
+        "highlight": "買う",
+        "reading": "かいます → かう",
+        "translation": ""
+      }
+    ],
+    "connection": "去掉ます，把末尾的い段假名换为同行う段假名。",
+    "explanation": "辞书形既可以查词，也能作普通体非过去肯定。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "变形前先根据词义确定动词类别。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-dict2",
+    "word": "辞书形 · 二类动词",
+    "translations": [
+      {
+        "type": "ます→る",
+        "translation": "恢复基本形"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べます → 食べる",
+        "highlight": "食べる",
+        "reading": "たべます → たべる",
+        "translation": ""
+      },
+      {
+        "phrase": "見ます → 見る",
+        "highlight": "見る",
+        "reading": "みます → みる",
+        "translation": ""
+      }
+    ],
+    "connection": "ます→る",
+    "explanation": "辞书形既可以查词，也能作普通体非过去肯定。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "变形前先根据词义确定动词类别。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-dict3",
+    "word": "辞书形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "恢复基本形"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "します → する",
+        "highlight": "する",
+        "reading": "します → する",
+        "translation": ""
+      },
+      {
+        "phrase": "来ます → 来る",
+        "highlight": "来る",
+        "reading": "きます → くる",
+        "translation": ""
+      }
+    ],
+    "connection": "します；来ます分别按下方两组例子变化。",
+    "explanation": "辞书形既可以查词，也能作普通体非过去肯定。",
+    "note": "来ます读きます，来る读くる。",
+    "related": "变形前先根据词义确定动词类别。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-vol1",
+    "word": "意志形 · 一类动词",
+    "translations": [
+      {
+        "type": "お段＋う",
+        "translation": "提议或意愿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行く → 行こう",
+        "highlight": "行こう",
+        "reading": "いく → いこう",
+        "translation": ""
+      },
+      {
+        "phrase": "飲む → 飲もう",
+        "highlight": "飲もう",
+        "reading": "のむ → のもう",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的お段，再接う。",
+    "explanation": "可用于自言自语或邀请朋友。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "对不熟悉的人提议时常用ましょう。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-vol2",
+    "word": "意志形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋よう",
+        "translation": "提议或意愿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べよう",
+        "highlight": "食べよう",
+        "reading": "たべる → たべよう",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見よう",
+        "highlight": "見よう",
+        "reading": "みる → みよう",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋よう",
+    "explanation": "可用于自言自语或邀请朋友。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "对不熟悉的人提议时常用ましょう。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-vol3",
+    "word": "意志形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "提议或意愿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → しよう",
+        "highlight": "しよう",
+        "reading": "する → しよう",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来よう",
+        "highlight": "来よう",
+        "reading": "くる → こよう",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "可用于自言自语或邀请朋友。",
+    "note": "来る要同时记住假名变化。",
+    "related": "对不熟悉的人提议时常用ましょう。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-can1",
+    "word": "可能形 · 一类动词",
+    "translations": [
+      {
+        "type": "え段＋る",
+        "translation": "能力或条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書ける",
+        "highlight": "書ける",
+        "reading": "かく → かける",
+        "translation": ""
+      },
+      {
+        "phrase": "話す → 話せる",
+        "highlight": "話せる",
+        "reading": "はなす → はなせる",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的え段，再接る。",
+    "explanation": "标准形式保留ら，注意する变为できる。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "二类动词的可能形和被动形同形，靠语境区分。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-can2",
+    "word": "可能形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋られる",
+        "translation": "能力或条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べられる",
+        "highlight": "食べられる",
+        "reading": "たべる → たべられる",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見られる",
+        "highlight": "見られる",
+        "reading": "みる → みられる",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋られる",
+    "explanation": "标准形式保留ら，注意する变为できる。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "二类动词的可能形和被动形同形，靠语境区分。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-can3",
+    "word": "可能形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "能力或条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → できる",
+        "highlight": "できる",
+        "reading": "する → できる",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来られる",
+        "highlight": "来られる",
+        "reading": "くる → こられる",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "标准形式保留ら，注意する变为できる。",
+    "note": "来る要同时记住假名变化。",
+    "related": "二类动词的可能形和被动形同形，靠语境区分。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-imp1",
+    "word": "命令形 · 一类动词",
+    "translations": [
+      {
+        "type": "え段",
+        "translation": "强烈命令"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "待つ → 待て",
+        "highlight": "待て",
+        "reading": "まつ → まて",
+        "translation": ""
+      },
+      {
+        "phrase": "行く → 行け",
+        "highlight": "行け",
+        "reading": "いく → いけ",
+        "translation": ""
+      }
+    ],
+    "connection": "把词尾的う段假名改为同行え段假名。",
+    "explanation": "命令形语气强，多见于紧急情况或口号。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "日常请求常用てください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-imp2",
+    "word": "命令形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋ろ",
+        "translation": "强烈命令"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べろ",
+        "highlight": "食べろ",
+        "reading": "たべる → たべろ",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見ろ",
+        "highlight": "見ろ",
+        "reading": "みる → みろ",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋ろ",
+    "explanation": "命令形语气强，多见于紧急情况或口号。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "日常请求常用てください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-imp3",
+    "word": "命令形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "强烈命令"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → しろ",
+        "highlight": "しろ",
+        "reading": "する → しろ",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来い",
+        "highlight": "来い",
+        "reading": "くる → こい",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "命令形语气强，多见于紧急情况或口号。",
+    "note": "来る要同时记住假名变化。",
+    "related": "日常请求常用てください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ban1",
+    "word": "禁止形 · 一类动词",
+    "translations": [
+      {
+        "type": "辞书形＋な",
+        "translation": "禁止动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "入る → 入るな",
+        "highlight": "入るな",
+        "reading": "はいる → はいるな",
+        "translation": ""
+      },
+      {
+        "phrase": "行く → 行くな",
+        "highlight": "行くな",
+        "reading": "いく → いくな",
+        "translation": ""
+      }
+    ],
+    "connection": "辞书形＋な",
+    "explanation": "直接禁止对方做事，语气强。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "更礼貌的请求用ないでください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ban2",
+    "word": "禁止形 · 二类动词",
+    "translations": [
+      {
+        "type": "辞书形＋な",
+        "translation": "禁止动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べるな",
+        "highlight": "食べるな",
+        "reading": "たべる → たべるな",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見るな",
+        "highlight": "見るな",
+        "reading": "みる → みるな",
+        "translation": ""
+      }
+    ],
+    "connection": "辞书形＋な",
+    "explanation": "直接禁止对方做事，语气强。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "更礼貌的请求用ないでください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ban3",
+    "word": "禁止形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "禁止动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → するな",
+        "highlight": "するな",
+        "reading": "する → するな",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来るな",
+        "highlight": "来るな",
+        "reading": "くる → くるな",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "直接禁止对方做事，语气强。",
+    "note": "来る要同时记住假名变化。",
+    "related": "更礼貌的请求用ないでください。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ba1",
+    "word": "ば形 · 一类动词",
+    "translations": [
+      {
+        "type": "え段＋ば",
+        "translation": "假设条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行く → 行けば",
+        "highlight": "行けば",
+        "reading": "いく → いけば",
+        "translation": ""
+      },
+      {
+        "phrase": "読む → 読めば",
+        "highlight": "読めば",
+        "reading": "よむ → よめば",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的え段，再接ば。",
+    "explanation": "表示如果某个条件成立，后项就成立。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "否定用なければ。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ba2",
+    "word": "ば形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋れば",
+        "translation": "假设条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べれば",
+        "highlight": "食べれば",
+        "reading": "たべる → たべれば",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見れば",
+        "highlight": "見れば",
+        "reading": "みる → みれば",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋れば",
+    "explanation": "表示如果某个条件成立，后项就成立。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "否定用なければ。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ba3",
+    "word": "ば形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "假设条件"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → すれば",
+        "highlight": "すれば",
+        "reading": "する → すれば",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来れば",
+        "highlight": "来れば",
+        "reading": "くる → くれば",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "表示如果某个条件成立，后项就成立。",
+    "note": "来る要同时记住假名变化。",
+    "related": "否定用なければ。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-pass1",
+    "word": "被动形 · 一类动词",
+    "translations": [
+      {
+        "type": "あ段＋れる",
+        "translation": "被做某事"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "書く → 書かれる",
+        "highlight": "書かれる",
+        "reading": "かく → かかれる",
+        "translation": ""
+      },
+      {
+        "phrase": "買う → 買われる",
+        "highlight": "買われる",
+        "reading": "かう → かわれる",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的あ段，再接れる。う结尾改为わ行。",
+    "explanation": "以承受者为叙述中心，动作发出者常用に。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类う结尾变成われる；二类与可能形同形。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-pass2",
+    "word": "被动形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋られる",
+        "translation": "被做某事"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べられる",
+        "highlight": "食べられる",
+        "reading": "たべる → たべられる",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見られる",
+        "highlight": "見られる",
+        "reading": "みる → みられる",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋られる",
+    "explanation": "以承受者为叙述中心，动作发出者常用に。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类う结尾变成われる；二类与可能形同形。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-pass3",
+    "word": "被动形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "被做某事"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → される",
+        "highlight": "される",
+        "reading": "する → される",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来られる",
+        "highlight": "来られる",
+        "reading": "くる → こられる",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "以承受者为叙述中心，动作发出者常用に。",
+    "note": "来る要同时记住假名变化。",
+    "related": "一类う结尾变成われる；二类与可能形同形。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cause1",
+    "word": "使役形 · 一类动词",
+    "translations": [
+      {
+        "type": "あ段＋せる",
+        "translation": "让某人做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読む → 読ませる",
+        "highlight": "読ませる",
+        "reading": "よむ → よませる",
+        "translation": ""
+      },
+      {
+        "phrase": "買う → 買わせる",
+        "highlight": "買わせる",
+        "reading": "かう → かわせる",
+        "translation": ""
+      }
+    ],
+    "connection": "把最后的う段假名换为同一行的あ段，再接せる。う结尾改为わ行。",
+    "explanation": "根据语境可以表示强制或允许。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类う结尾变成わせる；使役被动强调被迫。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cause2",
+    "word": "使役形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋させる",
+        "translation": "让某人做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べさせる",
+        "highlight": "食べさせる",
+        "reading": "たべる → たべさせる",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見させる",
+        "highlight": "見させる",
+        "reading": "みる → みさせる",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋させる",
+    "explanation": "根据语境可以表示强制或允许。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类う结尾变成わせる；使役被动强调被迫。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cause3",
+    "word": "使役形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "让某人做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → させる",
+        "highlight": "させる",
+        "reading": "する → させる",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来させる",
+        "highlight": "来させる",
+        "reading": "くる → こさせる",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "根据语境可以表示强制或允许。",
+    "note": "来る要同时记住假名变化。",
+    "related": "一类う结尾变成わせる；使役被动强调被迫。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cp1",
+    "word": "使役被动形 · 一类动词",
+    "translations": [
+      {
+        "type": "あ段＋せられる",
+        "translation": "被迫做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読む → 読ませられる",
+        "highlight": "読ませられる",
+        "reading": "よむ → よませられる",
+        "translation": ""
+      },
+      {
+        "phrase": "書く → 書かせられる",
+        "highlight": "書かせられる",
+        "reading": "かく → かかせられる",
+        "translation": ""
+      }
+    ],
+    "connection": "把末尾的う段换为同行あ段，再接せられる。以う结尾时改为わ。",
+    "explanation": "从被要求做事的一方叙述。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类除す结尾外常有缩约，如読まされる。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cp2",
+    "word": "使役被动形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋させられる",
+        "translation": "被迫做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見る → 見させられる",
+        "highlight": "見させられる",
+        "reading": "みる → みさせられる",
+        "translation": ""
+      },
+      {
+        "phrase": "食べる → 食べさせられる",
+        "highlight": "食べさせられる",
+        "reading": "たべる → たべさせられる",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋させられる",
+    "explanation": "从被要求做事的一方叙述。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "一类除す结尾外常有缩约，如読まされる。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-cp3",
+    "word": "使役被动形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "被迫做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → させられる",
+        "highlight": "させられる",
+        "reading": "する → させられる",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来させられる",
+        "highlight": "来させられる",
+        "reading": "くる → こさせられる",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "从被要求做事的一方叙述。",
+    "note": "来る要同时记住假名变化。",
+    "related": "一类除す结尾外常有缩约，如読まされる。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-te2",
+    "word": "て形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋て",
+        "translation": "连接动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べて",
+        "highlight": "食べて",
+        "reading": "たべる → たべて",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見て",
+        "highlight": "見て",
+        "reading": "みる → みて",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋て",
+    "explanation": "て形可连接动作或接辅助表达。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "た形与て形的音变规律相同。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-te3",
+    "word": "て形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "连接动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → して",
+        "highlight": "して",
+        "reading": "する → して",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来て",
+        "highlight": "来て",
+        "reading": "くる → きて",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "て形可连接动作或接辅助表达。",
+    "note": "来る要同时记住假名变化。",
+    "related": "た形与て形的音变规律相同。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ta2",
+    "word": "た形 · 二类动词",
+    "translations": [
+      {
+        "type": "去る＋た",
+        "translation": "过去完成"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べる → 食べた",
+        "highlight": "食べた",
+        "reading": "たべる → たべた",
+        "translation": ""
+      },
+      {
+        "phrase": "見る → 見た",
+        "highlight": "見た",
+        "reading": "みる → みた",
+        "translation": ""
+      }
+    ],
+    "connection": "去る＋た",
+    "explanation": "表示普通体过去，也能构成经历表达。",
+    "note": "先确认动词类别，再按规则变形。",
+    "related": "て形与た形的音变规律相同。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ta3",
+    "word": "た形 · 三类动词",
+    "translations": [
+      {
+        "type": "单独记忆",
+        "translation": "过去完成"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "する → した",
+        "highlight": "した",
+        "reading": "する → した",
+        "translation": ""
+      },
+      {
+        "phrase": "来る → 来た",
+        "highlight": "来た",
+        "reading": "くる → きた",
+        "translation": ""
+      }
+    ],
+    "connection": "する；来る分别按下方两组例子变化。",
+    "explanation": "表示普通体过去，也能构成经历表达。",
+    "note": "来る要同时记住假名变化。",
+    "related": "て形与た形的音变规律相同。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-ar",
+    "word": "特殊否定 · ある",
+    "translations": [
+      {
+        "type": "ある",
+        "translation": "→ない"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ある → ない",
+        "highlight": "ない",
+        "reading": "ある → ない",
+        "translation": ""
+      },
+      {
+        "phrase": "あります → ありません",
+        "highlight": "ありません",
+        "reading": "あります → ありません",
+        "translation": ""
+      }
+    ],
+    "connection": "→ない",
+    "explanation": "表示物品不存在时不用あらない。",
+    "note": "いる的否定是いない。",
+    "related": "注意普通体和礼貌体的对应。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-neg",
+    "word": "过去否定 · ない形",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "ない→なかった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行かない → 行かなかった",
+        "highlight": "行かなかった",
+        "reading": "いかない → いかなかった",
+        "translation": ""
+      },
+      {
+        "phrase": "しない → しなかった",
+        "highlight": "しなかった",
+        "reading": "しない → しなかった",
+        "translation": ""
+      }
+    ],
+    "connection": "ない→なかった",
+    "explanation": "否定助动词ない按い形变形。",
+    "note": "礼貌体用ませんでした。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-pol",
+    "word": "礼貌否定 · ます形",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "ます→ません"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読みます → 読みません",
+        "highlight": "読みません",
+        "reading": "よみます → よみません",
+        "translation": ""
+      },
+      {
+        "phrase": "来ます → 来ません",
+        "highlight": "来ません",
+        "reading": "きます → きません",
+        "translation": ""
+      }
+    ],
+    "connection": "ます→ません",
+    "explanation": "表示礼貌的非过去否定。",
+    "note": "过去否定用ませんでした。",
+    "related": "注意普通体和礼貌体的对应。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-past",
+    "word": "礼貌过去 · ます形",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "ます→ました"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行きます → 行きました",
+        "highlight": "行きました",
+        "reading": "いきます → いきました",
+        "translation": ""
+      },
+      {
+        "phrase": "します → しました",
+        "highlight": "しました",
+        "reading": "します → しました",
+        "translation": ""
+      }
+    ],
+    "connection": "ます→ました",
+    "explanation": "表示过去的礼貌说法。",
+    "note": "普通体用た形。",
+    "related": "注意普通体和礼貌体的对应。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-polneg",
+    "word": "礼貌过去否定 · ます形",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "ます→ませんでした"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見ます → 見ませんでした",
+        "highlight": "見ませんでした",
+        "reading": "みます → みませんでした",
+        "translation": ""
+      },
+      {
+        "phrase": "します → しませんでした",
+        "highlight": "しませんでした",
+        "reading": "します → しませんでした",
+        "translation": ""
+      }
+    ],
+    "connection": "ます→ませんでした",
+    "explanation": "表示过去没有做某事。",
+    "note": "普通体用なかった。",
+    "related": "注意普通体和礼貌体的对应。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i1",
+    "word": "非过去肯定 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "保留い"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高い → 高いです",
+        "highlight": "高いです",
+        "reading": "たかい → たかいです",
+        "translation": ""
+      },
+      {
+        "phrase": "暑い → 暑いです",
+        "highlight": "暑いです",
+        "reading": "あつい → あついです",
+        "translation": ""
+      }
+    ],
+    "connection": "保留い",
+    "explanation": "い形结尾可以直接加です表示礼貌。",
+    "note": "普通体不加だ。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i2",
+    "word": "非过去否定 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "去い＋くない"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高い → 高くない",
+        "highlight": "高くない",
+        "reading": "たかい → たかくない",
+        "translation": ""
+      },
+      {
+        "phrase": "安い → 安くない",
+        "highlight": "安くない",
+        "reading": "やすい → やすくない",
+        "translation": ""
+      }
+    ],
+    "connection": "去い＋くない",
+    "explanation": "否定当前的性质。",
+    "note": "いい的否定是よくない。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i3",
+    "word": "过去肯定 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "去い＋かった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高い → 高かった",
+        "highlight": "高かった",
+        "reading": "たかい → たかかった",
+        "translation": ""
+      },
+      {
+        "phrase": "寒い → 寒かった",
+        "highlight": "寒かった",
+        "reading": "さむい → さむかった",
+        "translation": ""
+      }
+    ],
+    "connection": "去い＋かった",
+    "explanation": "回顾过去的状态。",
+    "note": "礼貌体在かった后加です。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i4",
+    "word": "过去否定 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "去い＋くなかった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高い → 高くなかった",
+        "highlight": "高くなかった",
+        "reading": "たかい → たかくなかった",
+        "translation": ""
+      },
+      {
+        "phrase": "暑い → 暑くなかった",
+        "highlight": "暑くなかった",
+        "reading": "あつい → あつくなかった",
+        "translation": ""
+      }
+    ],
+    "connection": "去い＋くなかった",
+    "explanation": "否定过去的性质。",
+    "note": "いい变成よくなかった。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i5",
+    "word": "连接 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "去い＋くて"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "安い → 安くて",
+        "highlight": "安くて",
+        "reading": "やすい → やすくて",
+        "translation": ""
+      },
+      {
+        "phrase": "早い → 早くて",
+        "highlight": "早くて",
+        "reading": "はやい → はやくて",
+        "translation": ""
+      }
+    ],
+    "connection": "去い＋くて",
+    "explanation": "连接性质或说明原因。",
+    "note": "修饰动词时用く。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i6",
+    "word": "修饰动词 · い形",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "去い＋く"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "早い → 早く",
+        "highlight": "早く",
+        "reading": "はやい → はやく",
+        "translation": ""
+      },
+      {
+        "phrase": "大きい → 大きく",
+        "highlight": "大きく",
+        "reading": "おおきい → おおきく",
+        "translation": ""
+      }
+    ],
+    "connection": "去い＋く",
+    "explanation": "变成修饰动作的形式。",
+    "note": "修饰名词时保留い。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-i7",
+    "word": "特殊变化 · いい",
+    "translations": [
+      {
+        "type": "いい",
+        "translation": "以よい为基础"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いい → よくない",
+        "highlight": "よくない",
+        "reading": "いい → よくない",
+        "translation": ""
+      },
+      {
+        "phrase": "いい → よかった",
+        "highlight": "よかった",
+        "reading": "いい → よかった",
+        "translation": ""
+      }
+    ],
+    "connection": "以よい为基础",
+    "explanation": "变形时使用よい的词干。",
+    "note": "连接形式为よくて。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na1",
+    "word": "非过去肯定 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋だ"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かだ",
+        "highlight": "静かだ",
+        "reading": "しずか → しずかだ",
+        "translation": ""
+      },
+      {
+        "phrase": "便利 → 便利だ",
+        "highlight": "便利だ",
+        "reading": "べんり → べんりだ",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋だ",
+    "explanation": "普通体判断时词干后接だ。",
+    "note": "礼貌体用です，修饰名词用な。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na2",
+    "word": "非过去否定 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋じゃない"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かじゃない",
+        "highlight": "静かじゃない",
+        "reading": "しずか → しずかじゃない",
+        "translation": ""
+      },
+      {
+        "phrase": "便利 → 便利じゃない",
+        "highlight": "便利じゃない",
+        "reading": "べんり → べんりじゃない",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋じゃない",
+    "explanation": "否定当前的状态。",
+    "note": "正式说法用ではない。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na3",
+    "word": "过去肯定 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋だった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かだった",
+        "highlight": "静かだった",
+        "reading": "しずか → しずかだった",
+        "translation": ""
+      },
+      {
+        "phrase": "便利 → 便利だった",
+        "highlight": "便利だった",
+        "reading": "べんり → べんりだった",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋だった",
+    "explanation": "表示过去的情况。",
+    "note": "礼貌体用でした。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na4",
+    "word": "过去否定 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋じゃなかった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かじゃなかった",
+        "highlight": "静かじゃなかった",
+        "reading": "しずか → しずかじゃなかった",
+        "translation": ""
+      },
+      {
+        "phrase": "便利 → 便利じゃなかった",
+        "highlight": "便利じゃなかった",
+        "reading": "べんり → べんりじゃなかった",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋じゃなかった",
+    "explanation": "否定过去的状态。",
+    "note": "正式说法用ではなかった。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na5",
+    "word": "连接 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋で"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かで",
+        "highlight": "静かで",
+        "reading": "しずか → しずかで",
+        "translation": ""
+      },
+      {
+        "phrase": "便利 → 便利で",
+        "highlight": "便利で",
+        "reading": "べんり → べんりで",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋で",
+    "explanation": "把多个性质相连。",
+    "note": "修饰动词用に。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-na6",
+    "word": "修饰名词 · な形",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "词干＋な"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静か → 静かな町",
+        "highlight": "静かな町",
+        "reading": "しずか → しずかなまち",
+        "translation": ""
+      },
+      {
+        "phrase": "きれい → きれいな花",
+        "highlight": "きれいな花",
+        "reading": "きれい → きれいなはな",
+        "translation": ""
+      }
+    ],
+    "connection": "词干＋な",
+    "explanation": "后接名词时加な。",
+    "note": "きれい以い结尾但属于な形。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-n1",
+    "word": "非过去肯定 · 名词",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "加だ"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生 → 学生だ",
+        "highlight": "学生だ",
+        "reading": "がくせい → がくせいだ",
+        "translation": ""
+      },
+      {
+        "phrase": "雨 → 雨だ",
+        "highlight": "雨だ",
+        "reading": "あめ → あめだ",
+        "translation": ""
+      }
+    ],
+    "connection": "加だ",
+    "explanation": "普通体的肯定判断。",
+    "note": "礼貌体用です。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-n2",
+    "word": "非过去否定 · 名词",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "加じゃない"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生 → 学生じゃない",
+        "highlight": "学生じゃない",
+        "reading": "がくせい → がくせいじゃない",
+        "translation": ""
+      },
+      {
+        "phrase": "雨 → 雨じゃない",
+        "highlight": "雨じゃない",
+        "reading": "あめ → あめじゃない",
+        "translation": ""
+      }
+    ],
+    "connection": "加じゃない",
+    "explanation": "普通体的否定判断。",
+    "note": "礼貌体可用ではありません。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-n3",
+    "word": "过去肯定 · 名词",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "加だった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生 → 学生だった",
+        "highlight": "学生だった",
+        "reading": "がくせい → がくせいだった",
+        "translation": ""
+      },
+      {
+        "phrase": "雨 → 雨だった",
+        "highlight": "雨だった",
+        "reading": "あめ → あめだった",
+        "translation": ""
+      }
+    ],
+    "connection": "加だった",
+    "explanation": "说明过去的身份或情况。",
+    "note": "礼貌体用でした。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-n4",
+    "word": "过去否定 · 名词",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "加じゃなかった"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生 → 学生じゃなかった",
+        "highlight": "学生じゃなかった",
+        "reading": "がくせい → がくせいじゃなかった",
+        "translation": ""
+      },
+      {
+        "phrase": "雨 → 雨じゃなかった",
+        "highlight": "雨じゃなかった",
+        "reading": "あめ → あめじゃなかった",
+        "translation": ""
+      }
+    ],
+    "connection": "加じゃなかった",
+    "explanation": "普通体的过去否定。",
+    "note": "礼貌体可用ではありませんでした。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  },
+  {
+    "kind": "conjugation",
+    "id": "basic-n5",
+    "word": "连接 · 名词",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "加で"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生 → 学生で",
+        "highlight": "学生で",
+        "reading": "がくせい → がくせいで",
+        "translation": ""
+      },
+      {
+        "phrase": "雨 → 雨で",
+        "highlight": "雨で",
+        "reading": "あめ → あめで",
+        "translation": ""
+      }
+    ],
+    "connection": "加で",
+    "explanation": "在句中连接两个判断。",
+    "note": "名词修饰名词用の。",
+    "related": "对照同类词的肯定、否定与过去形式。"
+  }
+]

@@ -20,6 +20,7 @@ public enum PlaybackOrder
 public sealed class AppConfig
 {
     public OverlayVisualStyle Style { get; set; } = OverlayVisualStyle.CrystalGlass;
+    public bool NearReflection { get; set; } = true;
     public bool SnowEnabled { get; set; } = true;
     public bool PauseOnHover { get; set; } = true;
     public bool ShowToolbarOnHover { get; set; } = true;

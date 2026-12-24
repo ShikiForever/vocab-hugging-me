@@ -4,6 +4,8 @@
         Title="Vocab Hugging Me Overlay"
         WindowStyle="None"
         AllowsTransparency="True"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
         Background="Transparent"
         Topmost="True"
         ShowInTaskbar="False"
@@ -19,7 +21,7 @@
                 Margin="10,22,10,12"
                 CornerRadius="28"
                 BorderThickness="1.0"
-                ClipToBounds="True">
+                ClipToBounds="False">
             <Border.Effect>
                 <DropShadowEffect x:Name="CardShadow"
                                   BlurRadius="18"
@@ -30,7 +32,7 @@
             </Border.Effect>
             <Grid>
                 <!-- Subtle diagonal specular sheen mimicking curved Apple glass -->
-                <Border x:Name="SheenLayer" IsHitTestVisible="False" />
+                <Border x:Name="SheenLayer" CornerRadius="23" IsHitTestVisible="False" />
 
                 <!-- Crisp inner hairline bevel highlight -->
                 <Border x:Name="InnerBevel"
@@ -39,6 +41,27 @@
                         IsHitTestVisible="False" />
             </Grid>
         </Border>
+
+        <!-- Only the two thin strokes move. The glass surface and text stay stationary. -->
+        <Grid x:Name="NearRim" IsHitTestVisible="False" Opacity="0">
+            <Border CornerRadius="24" BorderThickness="1">
+                <Border.BorderBrush>
+                    <RadialGradientBrush x:Name="RimShade" MappingMode="Absolute" RadiusX="175" RadiusY="175">
+                        <GradientStop Offset="0" Color="#91111111" />
+                        <GradientStop Offset="1" Color="#00111111" />
+                    </RadialGradientBrush>
+                </Border.BorderBrush>
+            </Border>
+            <Border Margin="1" CornerRadius="23" BorderThickness="1.55">
+                <Border.BorderBrush>
+                    <RadialGradientBrush x:Name="RimLight" MappingMode="Absolute" RadiusX="170" RadiusY="170">
+                        <GradientStop Offset="0" Color="White" />
+                        <GradientStop Offset="0.32" Color="#D1FFFFFF" />
+                        <GradientStop Offset="1" Color="#00FFFFFF" />
+                    </RadialGradientBrush>
+                </Border.BorderBrush>
+            </Border>
+        </Grid>
 
         <!-- Razor-sharp vector text layer (NO nested DropShadowEffect!) -->
         <ScrollViewer x:Name="WordScroll"
@@ -61,11 +84,19 @@
             </Grid>
         </ScrollViewer>
 
-        <!-- Undulating snowdrift resting directly ON TOP of CardBorder -->
-        <Path x:Name="SnowDriftPath"
-              IsHitTestVisible="False"
-              Panel.ZIndex="12"
-              StrokeThickness="0.9"
-              Stroke="#B8FFFFFF" />
+        <!-- Snow follows the rounded shoulders. Scale the original 510-DIP profile horizontally only. -->
+        <Canvas IsHitTestVisible="False" Panel.ZIndex="12">
+            <Path x:Name="SnowDriftPath" StrokeThickness="0.55" Stroke="#35888888"
+                  Data="M 12 3.4 C 16 -1 21 -3.6 31 -4.4 S 55 -9.5 73 -8.5 S 96 -5 116 -5.5 S 142 -8.2 162 -6.3 S 189 -3.1 207 -4.3 S 231 -7.9 253 -7.1 S 287 -3.2 309 -3.9 S 339 -6.5 361 -5.7 S 395 -3.4 412 -4.3 S 449 -6.8 466 -4.7 Q 489 -3.5 498 3.4 Q 492 .4 485 .45 L 25 .45 Q 18 .4 12 3.4 Z">
+                <Path.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Offset="0" Color="White" />
+                        <GradientStop Offset="0.48" Color="#FAFBFC" />
+                        <GradientStop Offset="0.84" Color="#E0E3E6" />
+                        <GradientStop Offset="1" Color="#B4B9BF" />
+                    </LinearGradientBrush>
+                </Path.Fill>
+            </Path>
+        </Canvas>
     </Grid>
 </Window>

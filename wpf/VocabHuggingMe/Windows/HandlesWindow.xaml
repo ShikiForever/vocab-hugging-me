@@ -4,6 +4,8 @@
         Title="Vocab Hugging Me Handles"
         WindowStyle="None"
         AllowsTransparency="True"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
         Background="Transparent"
         Topmost="True"
         ShowInTaskbar="False"
@@ -31,10 +33,10 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Opacity" Value="0.68" />
+                                <Setter Property="Background" Value="#24FFFFFF" />
                             </Trigger>
                             <Trigger Property="IsEnabled" Value="False">
-                                <Setter Property="Opacity" Value="0.32" />
+                                <Setter Property="Opacity" Value="0.52" />
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -81,7 +83,7 @@
                     Padding="2,4"
                     BorderThickness="1"
                     Visibility="Collapsed"
-                    Background="#4D1C2028"
+                    Background="#CC1C2028"
                     BorderBrush="#75FFFFFF">
                 <StackPanel Orientation="Vertical">
                     <Button x:Name="BackBtn" Content="∧" ToolTip="上一词" Style="{StaticResource ToolBtn}" Click="BackBtn_Click" />

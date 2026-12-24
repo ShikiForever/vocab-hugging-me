@@ -3,7 +3,6 @@ using System.Windows.Controls;
 using System.Windows.Documents;
 using System.Windows.Interop;
 using System.Windows.Media;
-using System.Windows.Media.Effects;
 using System.Windows.Shapes;
 using VocabHuggingMe.Models;
 using VocabHuggingMe.Services;
@@ -57,7 +56,7 @@ public partial class OverlayWindow : Window
             ApplyStyle();
             RefreshVisualGeometry();
         };
-        Closed += (_, _) => StopSnowLoop();
+        Closed += (_, _) => { StopSnowLoop(); StopReflection(); };
     }
 
     public void ApplyClickThrough(bool enabled)
@@ -79,6 +78,8 @@ public partial class OverlayWindow : Window
         bool snow = _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled;
         double topPad = snow ? SnowBandHeight : 8;
         CardBorder.Margin = new Thickness(10, topPad, 10, 12);
+        NearRim.Margin = CardBorder.Margin;
+        if (!ReflectionEnabled) StopReflection();
         WordScroll.Margin = new Thickness(34, topPad + 14, 64, 26);
         SnowCanvas.Visibility = snow ? Visibility.Visible : Visibility.Collapsed;
         SnowDriftPath.Visibility = snow ? Visibility.Visible : Visibility.Collapsed;
@@ -101,20 +102,8 @@ public partial class OverlayWindow : Window
             default: // CrystalGlass — pure optical crystal frame, zero frost, 100% transparent center
                 CardBorder.Visibility = Visibility.Visible;
                 CardBorder.CornerRadius = new CornerRadius(24);
-                CardBorder.BorderThickness = new Thickness(1.45);
-                CardBorder.BorderBrush = new LinearGradientBrush(
-                    new GradientStopCollection
-                    {
-                        new(Color.FromArgb(145, 70, 78, 92), 0.00),
-                        new(Color.FromArgb(245, 255, 255, 255), 0.14),
-                        new(Color.FromArgb(120, 148, 158, 174), 0.30),
-                        new(Color.FromArgb(235, 255, 255, 255), 0.48),
-                        new(Color.FromArgb(110, 82, 90, 104), 0.64),
-                        new(Color.FromArgb(240, 255, 255, 255), 0.84),
-                        new(Color.FromArgb(150, 110, 120, 136), 1.00)
-                    },
-                    new Point(0, 0),
-                    new Point(1, 1));
+                CardBorder.BorderThickness = new Thickness(1);
+                CardBorder.BorderBrush = new SolidColorBrush(Color.FromArgb(135, 64, 64, 64));
                 byte ca = (byte)Math.Clamp(Math.Round(shade * 96), 0, 96);
                 CardBorder.Background = ca == 0
                     ? System.Windows.Media.Brushes.Transparent
@@ -132,8 +121,8 @@ public partial class OverlayWindow : Window
                     new Point(0, 0),
                     new Point(0.85, 1));
                 InnerBevel.Visibility = Visibility.Visible;
-                InnerBevel.CornerRadius = new CornerRadius(22.5);
-                InnerBevel.BorderBrush = CreateDiagonalRimBrush(0.55, 0.14, 0.10, 0.42);
+                InnerBevel.CornerRadius = new CornerRadius(23);
+                InnerBevel.BorderBrush = new SolidColorBrush(Color.FromArgb(131, 255, 255, 255));
                 CardShadow.BlurRadius = 20;
                 CardShadow.ShadowDepth = 4;
                 CardShadow.Opacity = 0.24;
@@ -147,17 +136,66 @@ public partial class OverlayWindow : Window
         if (_lastEntry is not null) RenderWord(_lastEntry);
     }
 
-    private static Brush CreateDiagonalRimBrush(double a0, double a1, double a2, double a3) =>
-        new LinearGradientBrush(
-            new GradientStopCollection
-            {
-                new(Color.FromArgb((byte)(a0 * 255), 255, 255, 255), 0.0),
-                new(Color.FromArgb((byte)(a1 * 255), 240, 246, 255), 0.24),
-                new(Color.FromArgb((byte)(a2 * 255), 232, 242, 255), 0.58),
-                new(Color.FromArgb((byte)(a3 * 255), 255, 255, 255), 1.0)
-            },
-            new Point(0, 0),
-            new Point(1, 1));
+    private bool ReflectionEnabled => _config.Style == OverlayVisualStyle.CrystalGlass && _config.NearReflection;
+    private bool _tracking;
+    private Point _light;
+    private TimeSpan? _lastLightFrame;
+
+    // The overlay can be click-through. Use the existing desktop cursor poll to wake
+    // the animation, then sample per frame only while the pointer is over the glass.
+    public void TrackRim(Point screenPoint)
+    {
+        if (_tracking || !ReflectionEnabled || !IsVisible || !NearRim.IsArrangeValid) return;
+        var local = NearRim.PointFromScreen(screenPoint);
+        if (!InsideGlass(local)) return;
+        _light = local;
+        _tracking = true;
+        CompositionTarget.Rendering += RenderReflection;
+    }
+
+    private bool InsideGlass(Point p)
+    {
+        double w = NearRim.ActualWidth, h = NearRim.ActualHeight;
+        double r = Math.Min(24, Math.Min(w, h) / 2);
+        if (r <= 0) return false;
+        double dx = p.X - Math.Clamp(p.X, r, w - r);
+        double dy = p.Y - Math.Clamp(p.Y, r, h - r);
+        return dx * dx + dy * dy <= r * r;
+    }
+
+    private void RenderReflection(object? sender, EventArgs args)
+    {
+        if (!IsVisible || !ReflectionEnabled) { StopReflection(); return; }
+        var now = ((RenderingEventArgs)args).RenderingTime;
+        if (_lastLightFrame == now) return;
+        double dt = _lastLightFrame is TimeSpan last ? Math.Clamp((now - last).TotalSeconds, 0, .05) : 1.0 / 60;
+        _lastLightFrame = now;
+        bool found = Win32Native.GetCursorPos(out var pt);
+        Point target = found ? NearRim.PointFromScreen(new Point(pt.X, pt.Y)) : _light;
+        UpdateReflection(target, found && InsideGlass(target), dt);
+    }
+
+    private void UpdateReflection(Point target, bool inside, double dt)
+    {
+        if (inside)
+        {
+            _light += (target - _light) * (1 - Math.Exp(-dt / .045));
+            if ((_light - target).LengthSquared < .01) _light = target;
+            RimShade.Center = RimShade.GradientOrigin = _light;
+            RimLight.Center = RimLight.GradientOrigin = new Point(_light.X - 1, _light.Y - 1);
+        }
+        double opacity = NearRim.Opacity + ((inside ? 1 : 0) - NearRim.Opacity) * (1 - Math.Exp(-dt / .055));
+        if (!inside && opacity < .01) StopReflection();
+        else NearRim.Opacity = opacity > .99 ? 1 : opacity;
+    }
+
+    private void StopReflection()
+    {
+        if (_tracking) CompositionTarget.Rendering -= RenderReflection;
+        _tracking = false;
+        _lastLightFrame = null;
+        NearRim.Opacity = 0;
+    }
 
     public void RenderWord(WordEntry entry)
     {
@@ -198,12 +236,42 @@ public partial class OverlayWindow : Window
         if (_config.ShowPhrases && entry.Phrases.Count > 0)
         {
             var ph = entry.Phrases[0];
-            var segs = new List<(string text, double size, FontWeight weight, Brush brush)>
+            var segs = new List<(string text, double size, FontWeight weight, Brush brush)>();
+            void AppendExample(PhraseItem example)
             {
-                (ph.Phrase, _config.DetailFontSize, FontWeights.Bold, phraseBrush)
-            };
-            if (!string.IsNullOrWhiteSpace(ph.Translation))
-                segs.Add(("  " + ph.Translation, _config.DetailFontSize, FontWeights.Normal, transBrush));
+                int offset = 0;
+                if (entry.IsLesson && !string.IsNullOrEmpty(example.Highlight))
+                {
+                    foreach (var mark in example.AlsoHighlight.Prepend(example.Highlight))
+                    {
+                        if (string.IsNullOrEmpty(mark)) continue;
+                        int start = example.Phrase.IndexOf(mark, offset, StringComparison.Ordinal);
+                        if (start < 0) continue;
+                        if (start > offset)
+                            segs.Add((example.Phrase[offset..start], _config.DetailFontSize, FontWeights.Bold, phraseBrush));
+                        segs.Add((mark, _config.DetailFontSize, FontWeights.Bold, System.Windows.Media.Brushes.DarkOrange));
+                        offset = start + mark.Length;
+                    }
+                }
+                if (offset < example.Phrase.Length)
+                    segs.Add((example.Phrase[offset..], _config.DetailFontSize, FontWeights.Bold, phraseBrush));
+                if (!string.IsNullOrWhiteSpace(example.Translation))
+                    segs.Add(("  " + example.Translation, _config.DetailFontSize, FontWeights.Normal, transBrush));
+            }
+            AppendExample(ph);
+            if (entry.Kind == "conjugation" && entry.Phrases.Count > 1)
+            {
+                // Reserve a full em per character so adding a second pair never crowds the line.
+                var second = entry.Phrases[1];
+                int length = ph.Phrase.Length + second.Phrase.Length + 1;
+                if (length * _config.DetailFontSize <= maxW - 14 &&
+                    string.IsNullOrEmpty(ph.Translation) && string.IsNullOrEmpty(second.Translation))
+                {
+                    segs.Add(("　", _config.DetailFontSize, FontWeights.Normal, phraseBrush));
+                    AppendExample(second);
+                }
+            }
+            if (segs.Count == 0) return;
             WordHost.Children.Add(BuildSharpLine(segs, maxW, useOutline ? 2.6 : 0.0, topMargin: 2));
         }
     }
@@ -233,19 +301,15 @@ public partial class OverlayWindow : Window
             return fg;
         }
 
-        // Exact subtitle spec: #101018 @ 80% outline (1.25px visible rim) + soft shadow (5px blur, 1px down).
-        // Kept with safe pad around all 4 sides so left/top outer strokes are NEVER clipped!
+        // Keep a solid outline and the glyphs in one visual, without a bitmap effect.
         var dpi = VisualTreeHelper.GetDpi(this).PixelsPerDip;
-        double visibleRim = 1.25;
-        var outlineBrush = new SolidColorBrush(Color.FromArgb(204, 0x10, 0x10, 0x18));
-        var shadowEffect = new DropShadowEffect
+        double visibleRim = Math.Max(1.25, Math.Round(1.25 * dpi) / dpi);
+        var outline = new System.Windows.Media.Pen(
+            new SolidColorBrush(Color.FromRgb(0x10, 0x10, 0x18)), visibleRim * 2)
         {
-            BlurRadius = 5.0,
-            ShadowDepth = 1.0,
-            Direction = 270,
-            Color = Color.FromRgb(0x10, 0x10, 0x18),
-            Opacity = 0.60
+            LineJoin = PenLineJoin.Round
         };
+        outline.Freeze();
 
         var canvas = new Canvas
         {
@@ -289,21 +353,10 @@ public partial class OverlayWindow : Window
 
         var pt = new Point(pad, pad);
         var fullGeo = baseFt.BuildGeometry(pt);
-        canvas.Children.Add(new Path
-        {
-            Data = fullGeo,
-            Stroke = outlineBrush,
-            StrokeThickness = visibleRim * 2.0,
-            StrokeLineJoin = PenLineJoin.Round,
-            StrokeStartLineCap = PenLineCap.Round,
-            StrokeEndLineCap = PenLineCap.Round,
-            IsHitTestVisible = false,
-            Effect = shadowEffect
-        });
-
         var fillVisual = new DrawingVisual();
         using (var dc = fillVisual.RenderOpen())
         {
+            dc.DrawGeometry(null, outline, fullGeo);
             dc.DrawText(baseFt, pt);
         }
 
@@ -346,21 +399,11 @@ public partial class OverlayWindow : Window
 
         bool snow = _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled;
         double cardW = Math.Max(20, w - 20);
-        double cardH = Math.Max(20, h - (snow ? SnowBandHeight : 8) - 12);
-
-        if (_config.Style == OverlayVisualStyle.CrystalGlass)
-        {
-            double cr = Math.Max(0, CardBorder.CornerRadius.TopLeft - 1.4);
-            SheenLayer.Clip = new RectangleGeometry(new Rect(0, 0, cardW, cardH), cr, cr);
-        }
-        else
-        {
-            SheenLayer.Clip = null;
-        }
-
         if (snow)
         {
-            UpdateSnowDriftGeometry(w, _snowClock);
+            double scale = (cardW - 24) / 486;
+            SnowDriftPath.RenderTransform = new MatrixTransform(scale, 0, 0, 1,
+                10 + 12 * (1 - scale), SnowBandHeight);
         }
     }
 
@@ -442,40 +485,5 @@ public partial class OverlayWindow : Window
             Canvas.SetLeft(f.Shape, f.X - f.R);
             Canvas.SetTop(f.Shape, f.Y - f.R);
         }
-
-        UpdateSnowDriftGeometry(w, _snowClock);
-    }
-
-    private void UpdateSnowDriftGeometry(double w, double t)
-    {
-        double startX = 28;
-        double endX = Math.Max(startX + 12, w - 28);
-        int steps = Math.Max(24, (int)((endX - startX) / 8.0));
-        var fig = new PathFigure { IsClosed = true };
-        for (int i = 0; i <= steps; i++)
-        {
-            double u = (double)i / steps;
-            double x = startX + (endX - startX) * u;
-            double taper = Math.Pow(Math.Sin(u * Math.PI), 0.52);
-            double wave = 0.55
-                + 0.24 * Math.Sin(u * Math.PI * 5.2 + 0.4)
-                + 0.14 * Math.Cos(u * Math.PI * 11.4 - 0.8)
-                + 0.06 * Math.Sin(u * Math.PI * 19.0 + t * 0.28);
-            double y = SnowBandHeight + 1.1 - Math.Max(0.8, 7.2 * taper * wave);
-            if (i == 0) fig.StartPoint = new Point(x, y);
-            else fig.Segments.Add(new LineSegment(new Point(x, y), true));
-        }
-        fig.Segments.Add(new LineSegment(new Point(endX, SnowBandHeight + 1.8), true));
-        fig.Segments.Add(new LineSegment(new Point(startX, SnowBandHeight + 1.8), true));
-        SnowDriftPath.Data = new PathGeometry([fig]);
-        SnowDriftPath.Fill = new LinearGradientBrush(
-            new GradientStopCollection
-            {
-                new(Color.FromArgb(245, 248, 252, 255), 0.0),
-                new(Color.FromArgb(228, 220, 236, 255), 0.65),
-                new(Color.FromArgb(110, 188, 212, 245), 1.0)
-            },
-            new Point(0, 0),
-            new Point(0, 1));
     }
 }

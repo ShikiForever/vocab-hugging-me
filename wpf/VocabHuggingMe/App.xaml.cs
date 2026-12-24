@@ -20,6 +20,8 @@ public partial class App : System.Windows.Application
 
     private DispatcherTimer _playTimer = null!;
     private DispatcherTimer _hoverTimer = null!;
+    private Models.WordEntry? _preview;
+    private Models.WordEntry? Displayed => _preview ?? _scheduler.Current;
     private bool _hovered;
     private bool _advanceOnLeave;
     private int _topmostCounter;
@@ -67,7 +69,7 @@ public partial class App : System.Windows.Application
         _handles.DoneRequested += ToggleDone;
         _handles.SetFolderProvider(
             () => _settings.Config.Folders,
-            f => _scheduler.Current is not null && _settings.Config.IsInFolder(_scheduler.Current.Word, f));
+            f => Displayed is not null && _settings.Config.IsInFolder(Displayed.StudyKey, f));
         _handles.Show();
         _handles.SyncBounds();
 
@@ -133,15 +135,16 @@ public partial class App : System.Windows.Application
         _overlay.ApplyClickThrough(cfg.ClickThrough);
         _overlay.ApplyStyle();
         _handles.SyncBounds();
-        if (_scheduler.Current is not null)
+        if (Displayed is not null)
         {
-            _overlay.RenderWord(_scheduler.Current);
+            _overlay.RenderWord(Displayed);
         }
         _settings.Save();
     }
 
     private void PreviewWord(Models.WordEntry entry)
     {
+        _preview = entry;
         _overlay.RenderWord(entry);
         SyncButtonStates();
     }
@@ -154,7 +157,7 @@ public partial class App : System.Windows.Application
         if (!string.IsNullOrWhiteSpace(cfg.ReviewTarget))
         {
             var allByWord = _vocab.Books.SelectMany(b => b.Words)
-                .GroupBy(w => w.Word)
+                .GroupBy(w => w.StudyKey)
                 .ToDictionary(g => g.Key, g => g.First());
             IEnumerable<string> keys = cfg.ReviewTarget switch
             {
@@ -171,7 +174,7 @@ public partial class App : System.Windows.Application
         {
             pool = _vocab.Books.Where(b => cfg.SelectedBooks.Contains(b.Name))
                 .SelectMany(b => b.Words)
-                .GroupBy(w => w.Word)
+                .GroupBy(w => w.StudyKey)
                 .Select(g => g.First())
                 .ToList();
         }
@@ -192,6 +195,7 @@ public partial class App : System.Windows.Application
         _advanceOnLeave = false;
         var next = _scheduler.Next(_settings.Config.Order);
         if (next is null) return;
+        _preview = null;
         _overlay.RenderWord(next);
         SyncButtonStates();
         RestartPlayTimer();
@@ -202,6 +206,7 @@ public partial class App : System.Windows.Application
         _advanceOnLeave = false;
         var prev = _scheduler.Previous();
         if (prev is null) return;
+        _preview = null;
         _overlay.RenderWord(prev);
         SyncButtonStates();
         RestartPlayTimer();
@@ -209,16 +214,16 @@ public partial class App : System.Windows.Application
 
     private void ToggleStarFolder(string folder)
     {
-        var cur = _scheduler.Current;
+        var cur = Displayed;
         if (cur is null) return;
-        bool had = _settings.Config.IsInFolder(cur.Word, folder);
-        _settings.Config.ToggleFolder(cur.Word, folder);
+        bool had = _settings.Config.IsInFolder(cur.StudyKey, folder);
+        _settings.Config.ToggleFolder(cur.StudyKey, folder);
         _settings.Save();
         SyncButtonStates();
         _settingsWindow?.RefreshMarksView();
         _handles.ShowToast(had ? "已移出" : $"已收藏({folder})", () =>
         {
-            _settings.Config.ToggleFolder(cur.Word, folder);
+            _settings.Config.ToggleFolder(cur.StudyKey, folder);
             _settings.Save();
             SyncButtonStates();
             _settingsWindow?.RefreshMarksView();
@@ -234,20 +239,22 @@ public partial class App : System.Windows.Application
 
     private void ToggleDone()
     {
-        var cur = _scheduler.Current;
+        var cur = Displayed;
         if (cur is null) return;
         var learned = _settings.Config.LearnedWords;
-        bool was = learned.Contains(cur.Word);
-        if (was) learned.Remove(cur.Word);
-        else learned.Add(cur.Word);
+        bool was = learned.Contains(cur.StudyKey);
+        if (was) learned.Remove(cur.StudyKey);
+        else learned.Add(cur.StudyKey);
         _settings.Save();
         SyncButtonStates();
+        _settingsWindow?.RefreshMarksView();
         _advanceOnLeave = !was;
         _handles.ShowToast(was ? "已恢复" : "已学", () =>
         {
             _advanceOnLeave = false;
-            if (was) learned.Add(cur.Word);
-            else learned.Remove(cur.Word);
+            if (was) learned.Add(cur.StudyKey);
+            else learned.Remove(cur.StudyKey);
+            _settingsWindow?.RefreshMarksView();
             _settings.Save();
             SyncButtonStates();
         });
@@ -256,9 +263,9 @@ public partial class App : System.Windows.Application
 
     private void SyncButtonStates()
     {
-        var cur = _scheduler.Current;
-        bool starred = cur is not null && _settings.Config.IsStarred(cur.Word);
-        bool learned = cur is not null && _settings.Config.LearnedWords.Contains(cur.Word);
+        var cur = Displayed;
+        bool starred = cur is not null && _settings.Config.IsStarred(cur.StudyKey);
+        bool learned = cur is not null && _settings.Config.LearnedWords.Contains(cur.StudyKey);
         _handles.UpdateButtonStates(_scheduler.CanGoBack, starred, learned);
     }
 
@@ -280,6 +287,7 @@ public partial class App : System.Windows.Application
             }
         }
         if (!Win32Native.GetCursorPos(out var pt)) return;
+        _overlay.TrackRim(new System.Windows.Point(pt.X, pt.Y));
         var source = PresentationSource.FromVisual(_overlay);
         double dpiX = source?.CompositionTarget?.TransformToDevice.M11 ?? 1.0;
         double dpiY = source?.CompositionTarget?.TransformToDevice.M22 ?? 1.0;

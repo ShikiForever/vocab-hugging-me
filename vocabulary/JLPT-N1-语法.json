@@ -1,0 +1,3480 @@
+[
+  {
+    "id": "n1-001",
+    "kind": "grammar",
+    "word": "～をもって",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "以……为止"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本日をもって閉店。",
+        "reading": "ほんじつをもってへいてん。",
+        "translation": "今日停业",
+        "highlight": "をもって"
+      },
+      {
+        "phrase": "今月末をもって退職します。",
+        "reading": "こんげつまつをもってたいしょくします。",
+        "translation": "我将于本月底离职。"
+      }
+    ],
+    "connection": "名词＋をもって",
+    "explanation": "正式宣布某项活动截止的时间。",
+    "note": "常见于营业结束、卸任或宣布截止的场合。",
+    "related": "～をもって（凭借）"
+  },
+  {
+    "id": "n1-002",
+    "kind": "grammar",
+    "word": "～をよそに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不顾"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "心配をよそに出発。",
+        "reading": "しんぱいをよそにしゅっぱつ。",
+        "translation": "不顾担忧出发",
+        "highlight": "をよそに"
+      },
+      {
+        "phrase": "親の心配をよそに、彼は旅に出た。",
+        "reading": "おやのしんぱいをよそに、かれはたびにでた。",
+        "translation": "他不顾父母担心就去旅行了。"
+      }
+    ],
+    "connection": "名词＋をよそに",
+    "explanation": "「无视～、不顾……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～を顧みず（不顾）"
+  },
+  {
+    "id": "n1-003",
+    "kind": "grammar",
+    "word": "～を余儀なくされる",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "被迫"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "変更を余儀なくされた。",
+        "reading": "へんこうをよぎなくされた。",
+        "translation": "被迫更改",
+        "highlight": "を余儀なくされた"
+      },
+      {
+        "phrase": "資金不足で計画の中止を余儀なくされた。",
+        "reading": "しきんぶそくでけいかくのちゅうしをよぎなくされた。",
+        "translation": "因资金不足被迫中止计划。"
+      }
+    ],
+    "connection": "名词＋を余儀なくされる",
+    "explanation": "「被迫～、不得不……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～を余儀なくさせる（迫使）"
+  },
+  {
+    "id": "n1-004",
+    "kind": "grammar",
+    "word": "～ならではの",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "独有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "京都ならではの味。",
+        "reading": "きょうとならではのあじ。",
+        "translation": "京都特有的味道",
+        "highlight": "ならではの"
+      },
+      {
+        "phrase": "プロならではの技術だ。",
+        "reading": "プロならではのぎじゅつだ。",
+        "translation": "这是专家才有的技术。"
+      }
+    ],
+    "connection": "名词＋ならではの",
+    "explanation": "「只有～才有的」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～きっての（首屈一指）"
+  },
+  {
+    "id": "n1-005",
+    "kind": "grammar",
+    "word": "～いかんによらず",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不论"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "理由のいかんによらず。",
+        "reading": "りゆうのいかんによらず。",
+        "translation": "无论理由",
+        "highlight": "いかんによらず"
+      },
+      {
+        "phrase": "理由のいかんによらず、遅刻は認めない。",
+        "reading": "りゆうのいかんによらず、ちこくはみとめない。",
+        "translation": "不论理由为何都不接受迟到。"
+      }
+    ],
+    "connection": "名词（＋の）＋いかんによらず",
+    "explanation": "「无论～如何」（正式）",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ずじまい（终究没）"
+  },
+  {
+    "id": "n1-006",
+    "kind": "grammar",
+    "word": "～をものともせず",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "无惧"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨をものともせず走る。",
+        "reading": "あめをものともせずはしる。",
+        "translation": "冒雨奔跑",
+        "highlight": "をものともせず"
+      },
+      {
+        "phrase": "荒天をものともせず出港した。",
+        "reading": "こうてんをものともせずしゅっこうした。",
+        "translation": "不畏恶劣天候出港了。"
+      }
+    ],
+    "connection": "名词＋をものともせず",
+    "explanation": "「不畏～、不把～当一回事」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～を顧みず（不顾）"
+  },
+  {
+    "id": "n1-007",
+    "kind": "grammar",
+    "word": "～にひきかえ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "对比"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄にひきかえ弟は静か",
+        "reading": "あににひきかえおとうとはしずか",
+        "translation": "弟比兄安静",
+        "highlight": "にひきかえ"
+      },
+      {
+        "phrase": "兄の慎重さにひきかえ、弟は大胆だ。",
+        "reading": "あにのしんちょうさにひきかえ、おとうとはだいたんだ。",
+        "translation": "相较于哥哥的谨慎，弟弟很大胆。"
+      }
+    ],
+    "connection": "名词（＋の）／普通形＋の＋にひきかえ",
+    "explanation": "「与～相反、相较之下」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に比べて（相比）"
+  },
+  {
+    "id": "n1-008",
+    "kind": "grammar",
+    "word": "～きらいがある",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "有……倾向"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "急ぐきらいがある。",
+        "reading": "いそぐきらいがある。",
+        "translation": "有急躁倾向",
+        "highlight": "きらいがある"
+      },
+      {
+        "phrase": "彼は物事を悲観的に見るきらいがある。",
+        "reading": "かれはものごとをひかんてきにみるきらいがある。",
+        "translation": "他有把事情看得悲观的倾向。"
+      }
+    ],
+    "connection": "动词辞书形／名词＋の＋きらいがある",
+    "explanation": "「有～的倾向」（多为负面）",
+    "note": "保留辞书形，不接ます。",
+    "related": "～がち（容易、常常）"
+  },
+  {
+    "id": "n1-009",
+    "kind": "grammar",
+    "word": "～に足る",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "值得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "信頼するに足る人。",
+        "reading": "しんらいするにたるひと。",
+        "translation": "值得信赖的人",
+        "highlight": "に足る"
+      },
+      {
+        "phrase": "信頼するに足る人物だ。",
+        "reading": "しんらいするにたるじんぶつだ。",
+        "translation": "是值得信赖的人。"
+      }
+    ],
+    "connection": "动词辞书形／名词＋に足る",
+    "explanation": "「值得……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～がたい（难以）"
+  },
+  {
+    "id": "n1-010",
+    "kind": "grammar",
+    "word": "～すら",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "甚至"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "名前すら知らない。",
+        "reading": "なまえすらしらない。",
+        "translation": "连名字都不知",
+        "highlight": "すら"
+      },
+      {
+        "phrase": "専門家すら答えられない問題だ。",
+        "reading": "せんもんかすらこたえられないもんだいだ。",
+        "translation": "连专家都答不出的问题。"
+      }
+    ],
+    "connection": "名词＋すら",
+    "explanation": "「连～都」（极端例子）",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～抜きで（省去）"
+  },
+  {
+    "id": "n1-011",
+    "kind": "grammar",
+    "word": "～だに",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "光是……就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "考えるだに怖い。",
+        "reading": "かんがえるだにこわい。",
+        "translation": "想想就怕",
+        "highlight": "だに"
+      },
+      {
+        "phrase": "想像するだに恐ろしい。",
+        "reading": "そうぞうするだにおそろしい。",
+        "translation": "光是想象就觉得可怕。"
+      }
+    ],
+    "connection": "动词辞书形／名词＋だに",
+    "explanation": "即便只是想到或想象就有强烈感受。",
+    "note": "书面说法，常和想像する、考える搭配。",
+    "related": "～だに（连……都）"
+  },
+  {
+    "id": "n1-012",
+    "kind": "grammar",
+    "word": "～ともなると",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "到了……阶段"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "春ともなると忙しい。",
+        "reading": "はるともなるといそがしい。",
+        "translation": "一到春天就忙",
+        "highlight": "ともなると"
+      },
+      {
+        "phrase": "管理職ともなると、責任も重い。",
+        "reading": "かんりしょくともなると、せきにんもおもい。",
+        "translation": "一旦当上主管，责任也重。"
+      }
+    ],
+    "connection": "名词／动词辞书形＋ともなると",
+    "explanation": "「一旦到了～的地步」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～にして（直到）"
+  },
+  {
+    "id": "n1-013",
+    "kind": "grammar",
+    "word": "～を皮切りに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "以……为开端"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "東京を皮切りに巡業",
+        "reading": "とうきょうをかわきりにじゅんぎょう",
+        "translation": "从东京开始巡演",
+        "highlight": "を皮切りに"
+      },
+      {
+        "phrase": "東京を皮切りに全国ツアーが始まった。",
+        "reading": "とうきょうをかわきりにぜんこくツアーがはじまった。",
+        "translation": "以东京为起点展开全国巡演。"
+      }
+    ],
+    "connection": "名词＋を皮切りに",
+    "explanation": "「以～为开端」",
+    "note": "常用于一连串巡演、活动的第一站。",
+    "related": "～を中心に（以……为中心）"
+  },
+  {
+    "id": "n1-014",
+    "kind": "grammar",
+    "word": "～べく",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "为了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "勝つべく戦う。",
+        "reading": "かつべくたたかう。",
+        "translation": "为胜利而战",
+        "highlight": "べく"
+      },
+      {
+        "phrase": "真相を確かめるべく調査を始めた。",
+        "reading": "しんそうをたしかめるべくちょうさをはじめた。",
+        "translation": "为查明真相而展开调查。"
+      }
+    ],
+    "connection": "辞书形＋べく（する也可变为すべく）",
+    "explanation": "「为了……」（正式・书面）",
+    "note": "保留辞书形，不接ます。",
+    "related": "～んがために（为了）"
+  },
+  {
+    "id": "n1-015",
+    "kind": "grammar",
+    "word": "～んがために",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "为了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "勝たんがために戦う。",
+        "reading": "かたんがためにたたかう。",
+        "translation": "为获胜而战",
+        "highlight": "んがために"
+      },
+      {
+        "phrase": "勝たんがために手段を選ばない。",
+        "reading": "かたんがためにしゅだんをえらばない。",
+        "translation": "为求胜不择手段。"
+      }
+    ],
+    "connection": "ない形去ない＋んがために（する→せんがために）",
+    "explanation": "「为了……」（强烈目的・文语）",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～べく（为了）"
+  },
+  {
+    "id": "n1-016",
+    "kind": "grammar",
+    "word": "～や否や",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "刚一……就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見るや否や逃げた。",
+        "reading": "みるやいなやにげた。",
+        "translation": "一看就逃",
+        "highlight": "や否や"
+      },
+      {
+        "phrase": "ベルが鳴るや否や、生徒は教室を飛び出した。",
+        "reading": "ベルがなるやいなや、せいとはきょうしつをとびだした。",
+        "translation": "钟一响学生就冲出教室。"
+      }
+    ],
+    "connection": "动词辞书形＋や否や",
+    "explanation": "「一～就立刻……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～が早いか（一……马上）"
+  },
+  {
+    "id": "n1-017",
+    "kind": "grammar",
+    "word": "～が早いか",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "一……马上"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "着くが早いか寝た。",
+        "reading": "つくがはやいかねた。",
+        "translation": "一到就睡",
+        "highlight": "が早いか"
+      },
+      {
+        "phrase": "席に着くが早いか、彼は話し始めた。",
+        "reading": "せきにつくがはやいか、かれははなしはじめた。",
+        "translation": "他一坐下就开始说话。"
+      }
+    ],
+    "connection": "动词辞书形／た形＋が早いか",
+    "explanation": "「刚一～就……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～なり（刚……就）"
+  },
+  {
+    "id": "n1-018",
+    "kind": "grammar",
+    "word": "～なり",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "刚……就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "座るなり泣いた。",
+        "reading": "すわるなりないた。",
+        "translation": "一坐下就哭",
+        "highlight": "なり"
+      },
+      {
+        "phrase": "彼は帰ってくるなり、部屋に閉じこもった。",
+        "reading": "かれはかえってくるなり、へやにとじこもった。",
+        "translation": "他一回来就把自己关在房里。"
+      }
+    ],
+    "connection": "动词辞书形＋なり",
+    "explanation": "「一～就立刻……」（同主语・意外行为）",
+    "note": "保留辞书形，不接ます。",
+    "related": "～はずみに（趁势）"
+  },
+  {
+    "id": "n1-019",
+    "kind": "grammar",
+    "word": "～ところを",
+    "translations": [
+      {
+        "type": "普通形・名词",
+        "translation": "正当"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お休みのところを失礼します",
+        "reading": "おやすみのところをしつれいします",
+        "translation": "打扰了",
+        "highlight": "ところを"
+      },
+      {
+        "phrase": "お忙しいところを恐縮です。",
+        "reading": "おいそがしいところをきょうしゅくです。",
+        "translation": "百忙之中打扰，实在抱歉。"
+      }
+    ],
+    "connection": "动词普通形／い形／な形＋な／名词＋の＋ところを",
+    "explanation": "「正当～的时候（打扰了）」（客套）",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～折に（……之际）"
+  },
+  {
+    "id": "n1-020",
+    "kind": "grammar",
+    "word": "～とはいえ",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "虽说"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "春とはいえ寒い。",
+        "reading": "はるとはいえさむい。",
+        "translation": "虽是春天仍冷",
+        "highlight": "とはいえ"
+      },
+      {
+        "phrase": "春とはいえ、まだ肌寒い。",
+        "reading": "はるとはいえ、まだはだざむい。",
+        "translation": "虽说是春天，还是有点冷。"
+      }
+    ],
+    "connection": "普通形／名词＋とはいえ",
+    "explanation": "「虽说～，但……」",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～とはいうものの（话虽如此）"
+  },
+  {
+    "id": "n1-021",
+    "kind": "grammar",
+    "word": "～まじき",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不该有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "親にあるまじき行為",
+        "reading": "おやにあるまじきこうい",
+        "translation": "父母不该做的事",
+        "highlight": "まじき"
+      },
+      {
+        "phrase": "教師にあるまじき行為だ。",
+        "reading": "きょうしにあるまじきこういだ。",
+        "translation": "是教师不该有的行为。"
+      }
+    ],
+    "connection": "身份名词＋にあるまじき＋名词",
+    "explanation": "「不该有的……」（强烈谴责）",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～たる者（身为）"
+  },
+  {
+    "id": "n1-022",
+    "kind": "grammar",
+    "word": "～ならいざ知らず",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "若是另当别论"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供ならいざ知らず。",
+        "reading": "こどもならいざしらず。",
+        "translation": "若是孩子另说",
+        "highlight": "ならいざ知らず"
+      },
+      {
+        "phrase": "新人ならいざ知らず、ベテランがこのミスとは。",
+        "reading": "しんじんならいざしらず、ベテランがこのミスとは。",
+        "translation": "若是新人也就罢了，老手竟犯这种错。"
+      }
+    ],
+    "connection": "名词／普通形＋ならいざ知らず",
+    "explanation": "「若是～还说得过去，但……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ならまだしも（若是尚可）"
+  },
+  {
+    "id": "n1-023",
+    "kind": "grammar",
+    "word": "～に至っては",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "至于"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼に至っては欠席。",
+        "reading": "かれにいたってはけっせき。",
+        "translation": "至于他竟缺席",
+        "highlight": "に至っては"
+      },
+      {
+        "phrase": "弟に至っては、返事すらしない。",
+        "reading": "おとうとにいたっては、へんじすらしない。",
+        "translation": "至于弟弟，连回应都没有。"
+      }
+    ],
+    "connection": "名词＋に至っては",
+    "explanation": "「至于～更是……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に至るまで（直至）"
+  },
+  {
+    "id": "n1-024",
+    "kind": "grammar",
+    "word": "～きわまりない",
+    "translations": [
+      {
+        "type": "形容词",
+        "translation": "极其"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "危険きわまりない。",
+        "reading": "きけんきわまりない。",
+        "translation": "极其危险",
+        "highlight": "きわまりない"
+      },
+      {
+        "phrase": "危険極まりない運転だった。",
+        "reading": "きけんきわまりないうんてんだった。",
+        "translation": "是极其危险的驾驶。"
+      }
+    ],
+    "connection": "な形容词词干（＋なこと）＋きわまりない",
+    "explanation": "「极其～、～至极」",
+    "note": "区分い形和な形，留意词尾。",
+    "related": "～の至り（极其）"
+  },
+  {
+    "id": "n1-025",
+    "kind": "grammar",
+    "word": "～ずにはおかない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "必定使"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泣かせずにはおかない。",
+        "reading": "なかせずにはおかない。",
+        "translation": "必催人泪下",
+        "highlight": "ずにはおかない"
+      },
+      {
+        "phrase": "その映画は観る者を感動させずにはおかない。",
+        "reading": "そのえいがはみるものをかんどうさせずにはおかない。",
+        "translation": "那部电影必定会让观众感动。"
+      }
+    ],
+    "connection": "ない形去ない＋ずにはおかない，する→せずにはおかない",
+    "explanation": "「必定会～、不～不罢休」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～ずにはいられない（忍不住）"
+  },
+  {
+    "id": "n1-026",
+    "kind": "grammar",
+    "word": "～ずにはいられない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "忍不住"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "笑わずにはいられない。",
+        "reading": "わらわずにはいられない。",
+        "translation": "忍不住笑",
+        "highlight": "ずにはいられない"
+      },
+      {
+        "phrase": "あの光景を見て、涙を流さずにはいられなかった。",
+        "reading": "あのこうけいをみて、なみだをながさずにはいられなかった。",
+        "translation": "看到那幕，不禁落泪。"
+      }
+    ],
+    "connection": "ない形去ない＋ずにはいられない，する→せずにはいられない",
+    "explanation": "「不禁～、忍不住……」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～を禁じ得ない（不禁）"
+  },
+  {
+    "id": "n1-027",
+    "kind": "grammar",
+    "word": "～を禁じ得ない",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不禁"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "驚きを禁じ得ない。",
+        "reading": "おどろきをきんじえない。",
+        "translation": "不禁惊讶",
+        "highlight": "を禁じ得ない"
+      },
+      {
+        "phrase": "その知らせに驚きを禁じ得ない。",
+        "reading": "そのしらせにおどろきをきんじえない。",
+        "translation": "对那个消息不禁感到震惊。"
+      }
+    ],
+    "connection": "名词＋を禁じ得ない",
+    "explanation": "「不禁感到……」（书面）",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ずにはいられない（忍不住）"
+  },
+  {
+    "id": "n1-028",
+    "kind": "grammar",
+    "word": "～に堪えない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不忍"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見るに堪えない。",
+        "reading": "みるにたえない。",
+        "translation": "不忍看",
+        "highlight": "に堪えない"
+      },
+      {
+        "phrase": "その報道は見るに堪えない。",
+        "reading": "そのほうどうはみるにたえない。",
+        "translation": "那则报导令人不忍卒睹。"
+      }
+    ],
+    "connection": "名词／动词辞书形＋に堪えない",
+    "explanation": "负担过重或感受强烈，令人无法承受。",
+    "note": "保留辞书形，不接ます。",
+    "related": "～に忍びない（不忍）"
+  },
+  {
+    "id": "n1-029",
+    "kind": "grammar",
+    "word": "～に堪える",
+    "translations": [
+      {
+        "type": "名词・辞书形",
+        "translation": "经得起"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "鑑賞に堪える作品。",
+        "reading": "かんしょうにたえるさくひん。",
+        "translation": "值得欣赏的作品",
+        "highlight": "に堪える"
+      },
+      {
+        "phrase": "大人の鑑賞に堪える作品だ。",
+        "reading": "おとなのかんしょうにたえるさくひんだ。",
+        "translation": "是经得起成人品味的作品。"
+      }
+    ],
+    "connection": "名词／动词辞书形＋に堪える",
+    "explanation": "「经得起～、值得……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～に忍びない（不忍）"
+  },
+  {
+    "id": "n1-030",
+    "kind": "grammar",
+    "word": "～を余儀なくさせる",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "迫使"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雪が延期を余儀なくさせた",
+        "reading": "ゆきがえんきをよぎなくさせた",
+        "translation": "雪迫延期",
+        "highlight": "を余儀なくさせた"
+      },
+      {
+        "phrase": "不況が事業の縮小を余儀なくさせた。",
+        "reading": "ふきょうがじぎょうのしゅくしょうをよぎなくさせた。",
+        "translation": "不景气迫使事业缩编。"
+      }
+    ],
+    "connection": "名词＋を余儀なくさせる",
+    "explanation": "「迫使……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～を余儀なくされる（被迫）"
+  },
+  {
+    "id": "n1-031",
+    "kind": "grammar",
+    "word": "～に至る",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "最终到达"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "合意に至った。",
+        "reading": "ごういにいたった。",
+        "translation": "达成一致",
+        "highlight": "に至った"
+      },
+      {
+        "phrase": "長い議論の末、中止を決定するに至った。",
+        "reading": "ながいぎろんのすえ、ちゅうしをけっていするにいたった。",
+        "translation": "经过长时间讨论，最终决定中止。"
+      }
+    ],
+    "connection": "动词辞书形／名词＋に至る",
+    "explanation": "「到达～的地步」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に至るまで（直至）"
+  },
+  {
+    "id": "n1-032",
+    "kind": "grammar",
+    "word": "～に至るまで",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "直至"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "細部に至るまで美しい。",
+        "reading": "さいぶにいたるまでうつくしい。",
+        "translation": "细节也美",
+        "highlight": "に至るまで"
+      },
+      {
+        "phrase": "服装から言葉遣いに至るまで指導された。",
+        "reading": "ふくそうからことばづかいにいたるまでしどうされた。",
+        "translation": "从服装到用词都被指导。"
+      }
+    ],
+    "connection": "名词＋に至るまで",
+    "explanation": "「甚至到～、直至……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に至る（最终到达）"
+  },
+  {
+    "id": "n1-033",
+    "kind": "grammar",
+    "word": "～をおいて",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "除……之外"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼をおいて他にない。",
+        "reading": "かれをおいてほかにない。",
+        "translation": "非他莫属",
+        "highlight": "をおいて"
+      },
+      {
+        "phrase": "この仕事を任せられるのは彼をおいて他にいない。",
+        "reading": "このしごとをまかせられるのはかれをおいてほかにいない。",
+        "translation": "能托付这工作的非他莫属。"
+      }
+    ],
+    "connection": "名词＋をおいて",
+    "explanation": "「除了～（没有别的）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～あっての（有……才）"
+  },
+  {
+    "id": "n1-034",
+    "kind": "grammar",
+    "word": "～ながらに／～ながらの",
+    "translations": [
+      {
+        "type": "ます形・名词",
+        "translation": "保持原状"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家にいながらに学ぶ。",
+        "reading": "いえにいながらにまなぶ。",
+        "translation": "足不出户学习",
+        "highlight": "ながらに"
+      },
+      {
+        "phrase": "彼女は涙ながらに事情を語った。",
+        "reading": "かのじょはなみだながらにじじょうをかたった。",
+        "translation": "她含泪诉说了原委。"
+      }
+    ],
+    "connection": "动词去ます＋ながらに（して）；名词＋ながらに／ながらの＋名词",
+    "explanation": "「保持～的状态、～著」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～まま（保持状态）"
+  },
+  {
+    "id": "n1-035",
+    "kind": "grammar",
+    "word": "～まみれ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "沾满"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泥まみれの靴。",
+        "reading": "どろまみれのくつ。",
+        "translation": "满是泥的鞋",
+        "highlight": "まみれ"
+      },
+      {
+        "phrase": "泥まみれになって働いた。",
+        "reading": "どろまみれになってはたらいた。",
+        "translation": "浑身是泥地工作。"
+      }
+    ],
+    "connection": "名词＋まみれ",
+    "explanation": "「满是～、沾满……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ずくめ（清一色）"
+  },
+  {
+    "id": "n1-036",
+    "kind": "grammar",
+    "word": "～ずくめ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "清一色"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "黒ずくめの男。",
+        "reading": "くろずくめのおとこ。",
+        "translation": "全身黑衣的男人",
+        "highlight": "ずくめ"
+      },
+      {
+        "phrase": "今年はいいことずくめだった。",
+        "reading": "ことしはいいことずくめだった。",
+        "translation": "今年净是好事。"
+      }
+    ],
+    "connection": "名词＋ずくめ",
+    "explanation": "「清一色～、净是……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～まみれ（沾满）"
+  },
+  {
+    "id": "n1-037",
+    "kind": "grammar",
+    "word": "～めく",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "带有气息"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "春めいてきた。",
+        "reading": "はるめいてきた。",
+        "translation": "渐有春意",
+        "highlight": "めいて"
+      },
+      {
+        "phrase": "ようやく春めいてきた。",
+        "reading": "ようやくはるめいてきた。",
+        "translation": "终于有春天的气息了。"
+      }
+    ],
+    "connection": "名词＋めく",
+    "explanation": "「有～的样子、带有～气息」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～じみる（显得）"
+  },
+  {
+    "id": "n1-038",
+    "kind": "grammar",
+    "word": "～ごとし",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "宛如"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "風のごとく走る。",
+        "reading": "かぜのごとくはしる。",
+        "translation": "疾驰如风",
+        "highlight": "ごとく"
+      },
+      {
+        "phrase": "光陰矢のごとし。",
+        "reading": "こういんやのごとし。",
+        "translation": "光阴似箭。"
+      }
+    ],
+    "connection": "名词＋の＋ごとし",
+    "explanation": "「如同……」（文语）",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～かのようだ（仿佛）"
+  },
+  {
+    "id": "n1-039",
+    "kind": "grammar",
+    "word": "～いかんだ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "取决于"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "結果は努力いかんだ",
+        "reading": "けっかはどりょくいかんだ",
+        "translation": "结果取决于努力",
+        "highlight": "いかんだ"
+      },
+      {
+        "phrase": "成功するかは君の努力いかんだ。",
+        "reading": "せいこうするかはきみのどりょくいかんだ。",
+        "translation": "能否成功取决于你的努力。"
+      }
+    ],
+    "connection": "名词（＋の）＋いかんだ",
+    "explanation": "「取决于～如何」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～次第だ／～次第で（取决于）"
+  },
+  {
+    "id": "n1-040",
+    "kind": "grammar",
+    "word": "～たりとも",
+    "translations": [
+      {
+        "type": "数量词",
+        "translation": "哪怕"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一秒たりとも待てない",
+        "reading": "いちびょうたりともまてない",
+        "translation": "一秒也不能等",
+        "highlight": "たりとも"
+      },
+      {
+        "phrase": "一日たりとも忘れたことはない。",
+        "reading": "いちにちたりともわすれたことはない。",
+        "translation": "没有一天忘记过。"
+      }
+    ],
+    "connection": "一＋量詞＋たりとも",
+    "explanation": "「哪怕～也（不）」",
+    "note": "注意量词和数字组合后的读音。",
+    "related": "～すら（甚至）"
+  },
+  {
+    "id": "n1-041",
+    "kind": "grammar",
+    "word": "～であれ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "无论"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誰であれ許さない。",
+        "reading": "だれであれゆるさない。",
+        "translation": "无论谁都不饶",
+        "highlight": "であれ"
+      },
+      {
+        "phrase": "どんな理由であれ、暴力は許されない。",
+        "reading": "どんなりゆうであれ、ぼうりょくはゆるされない。",
+        "translation": "无论什么理由，暴力都不被容许。"
+      }
+    ],
+    "connection": "名词＋であれ",
+    "explanation": "「即使是～、无论……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～であれ～であれ（不论）"
+  },
+  {
+    "id": "n1-042",
+    "kind": "grammar",
+    "word": "～とあって",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "正因为"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "休日とあって混んでいる。",
+        "reading": "きゅうじつとあってこんでいる。",
+        "translation": "假日人多",
+        "highlight": "とあって"
+      },
+      {
+        "phrase": "大型連休とあって、空港は混雑している。",
+        "reading": "おおがたれんきゅうとあって、くうこうはこんざつしている。",
+        "translation": "由于是大型连假，机场很拥挤。"
+      }
+    ],
+    "connection": "普通形／名词＋とあって",
+    "explanation": "「由于～（特殊情况）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～とあれば（假如是……就……）"
+  },
+  {
+    "id": "n1-043",
+    "kind": "grammar",
+    "word": "～とあれば",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "如果是"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "君のためとあれば行く。",
+        "reading": "きみのためとあればいく。",
+        "translation": "为你就去",
+        "highlight": "とあれば"
+      },
+      {
+        "phrase": "子供のためとあれば、何でもする。",
+        "reading": "こどものためとあれば、なんでもする。",
+        "translation": "如果是为了孩子，什么都愿意做。"
+      }
+    ],
+    "connection": "普通形／名词＋とあれば",
+    "explanation": "「如果是～的话（就）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～にしても（即使）"
+  },
+  {
+    "id": "n1-044",
+    "kind": "grammar",
+    "word": "～ものを",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "明明可以"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "言えばいいものを。",
+        "reading": "いえばいいものを。",
+        "translation": "说出来就好了",
+        "highlight": "ものを"
+      },
+      {
+        "phrase": "言ってくれれば手伝ったものを。",
+        "reading": "いってくれればてつだったものを。",
+        "translation": "你说一声我就帮忙了嘛。"
+      }
+    ],
+    "connection": "普通形（な形＋な）＋ものを",
+    "explanation": "「本来～却…（带埋怨）」",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～ばよかった（早知道）"
+  },
+  {
+    "id": "n1-045",
+    "kind": "grammar",
+    "word": "～とは",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "竟然"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "彼が負けるとは。",
+        "reading": "かれがまけるとは。",
+        "translation": "他竟输了",
+        "highlight": "とは"
+      },
+      {
+        "phrase": "彼が犯人だったとは、信じられない。",
+        "reading": "かれがはんにんだったとは、しんじられない。",
+        "translation": "他竟然是犯人，难以置信。"
+      }
+    ],
+    "connection": "普通形／名词＋とは",
+    "explanation": "「竟然～、居然……」（惊讶）",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～なんて（竟然）"
+  },
+  {
+    "id": "n1-046",
+    "kind": "grammar",
+    "word": "～始末だ",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "竟落得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泣き出す始末だ。",
+        "reading": "なきだすしまつだ。",
+        "translation": "最后竟哭起来",
+        "highlight": "始末だ"
+      },
+      {
+        "phrase": "準備を怠り、当日慌てる始末だ。",
+        "reading": "じゅんびをおこたり、とうじつあわてるしまつだ。",
+        "translation": "疏于准备，落得当天手忙脚乱。"
+      }
+    ],
+    "connection": "动词辞书形＋始末だ",
+    "explanation": "「落得～的下场」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～末（经过……终于）"
+  },
+  {
+    "id": "n1-047",
+    "kind": "grammar",
+    "word": "～たところで",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "即使也无益"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "急いだところで無駄だ。",
+        "reading": "いそいだところでむだだ。",
+        "translation": "急也白急",
+        "highlight": "だところで"
+      },
+      {
+        "phrase": "今から急いだところで間に合わない。",
+        "reading": "いまからいそいだところでまにあわない。",
+        "translation": "现在赶也来不及了。"
+      }
+    ],
+    "connection": "动词た形＋ところで",
+    "explanation": "「即使～也（无济于事）」",
+    "note": "た形包含だ结尾的情况，如読んだ。",
+    "related": "～たって（即使）"
+  },
+  {
+    "id": "n1-048",
+    "kind": "grammar",
+    "word": "～かたがた",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "兼作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お礼かたがた伺う。",
+        "reading": "おれいかたがたうかがう。",
+        "translation": "顺道登门致谢",
+        "highlight": "かたがた"
+      },
+      {
+        "phrase": "お礼かたがたご報告申し上げます。",
+        "reading": "おれいかたがたごほうこくもうしあげます。",
+        "translation": "藉致谢之便向您报告。"
+      }
+    ],
+    "connection": "名词＋かたがた",
+    "explanation": "「顺便～、兼作～（郑重）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～がてら（顺便）"
+  },
+  {
+    "id": "n1-049",
+    "kind": "grammar",
+    "word": "～かたわら",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "兼顾"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "働くかたわら学ぶ。",
+        "reading": "はたらくかたわらまなぶ。",
+        "translation": "工作之余学习",
+        "highlight": "かたわら"
+      },
+      {
+        "phrase": "彼は会社勤めのかたわら小説を書いている。",
+        "reading": "かれはかいしゃづとめのかたわらしょうせつをかいている。",
+        "translation": "他一边上班一边写小说。"
+      }
+    ],
+    "connection": "名词の／动词辞书形＋かたわら",
+    "explanation": "「一边～一边…（长期兼做）」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～がてら（顺便）"
+  },
+  {
+    "id": "n1-050",
+    "kind": "grammar",
+    "word": "～がてら",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "顺便"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "散歩がてら寄る。",
+        "reading": "さんぽがてらよる。",
+        "translation": "散步顺路去",
+        "highlight": "がてら"
+      },
+      {
+        "phrase": "散歩がてら買い物をしてきた。",
+        "reading": "さんぽがてらかいものをしてきた。",
+        "translation": "散步顺便买了东西。"
+      }
+    ],
+    "connection": "名词／动词ます形＋がてら",
+    "explanation": "「顺便……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～かたわら（兼顾）"
+  },
+  {
+    "id": "n1-051",
+    "kind": "grammar",
+    "word": "～そばから",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "刚……就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "覚えるそばから忘れる。",
+        "reading": "おぼえるそばからわすれる。",
+        "translation": "刚记住就忘",
+        "highlight": "そばから"
+      },
+      {
+        "phrase": "片付けるそばから子どもが散らかす。",
+        "reading": "かたづけるそばからこどもがちらかす。",
+        "translation": "才刚收拾好孩子就又弄乱。"
+      }
+    ],
+    "connection": "动词辞书形／た形＋そばから",
+    "explanation": "「才刚～就又…」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～たとたん（刚一……就……，そばから常指反复发生）"
+  },
+  {
+    "id": "n1-052",
+    "kind": "grammar",
+    "word": "～なり～なり",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "或者"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見るなり聞くなりしろ。",
+        "reading": "みるなりきくなりしろ。",
+        "translation": "或看或问",
+        "highlight": "なり",
+        "alsoHighlight": [
+          "なり"
+        ]
+      },
+      {
+        "phrase": "電話なりメールなり連絡してください。",
+        "reading": "でんわなりメールなりれんらくしてください。",
+        "translation": "打电话也好寄信也好，请联络一下。"
+      }
+    ],
+    "connection": "名词／动词辞书形＋なり",
+    "explanation": "「……也好～也好（举例建议）」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～といい～といい（无论是）"
+  },
+  {
+    "id": "n1-053",
+    "kind": "grammar",
+    "word": "～であれ～であれ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不论"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨であれ雪であれ行く。",
+        "reading": "あめであれゆきであれいく。",
+        "translation": "雨雪都去",
+        "highlight": "であれ",
+        "alsoHighlight": [
+          "であれ"
+        ]
+      },
+      {
+        "phrase": "大人であれ子どもであれ規則は同じだ。",
+        "reading": "おとなであれこどもであれきそくはおなじだ。",
+        "translation": "不论大人小孩规则都一样。"
+      }
+    ],
+    "connection": "名词＋であれ＋名词＋であれ",
+    "explanation": "「不论是～还是……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～次第（一……就）"
+  },
+  {
+    "id": "n1-054",
+    "kind": "grammar",
+    "word": "～からある",
+    "translations": [
+      {
+        "type": "数量词",
+        "translation": "足有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "百キロからある石",
+        "reading": "ひゃくキロからあるいし",
+        "translation": "重达百公斤的石头",
+        "highlight": "からある"
+      },
+      {
+        "phrase": "百キロからある荷物を運んだ。",
+        "reading": "ひゃくキロからあるにもつをはこんだ。",
+        "translation": "搬运了重达一百公斤的行李。"
+      }
+    ],
+    "connection": "重量等数量词＋からある＋名词",
+    "explanation": "强调重量、距离或数量之大。",
+    "note": "注意量词和数字组合后的读音。",
+    "related": "～からする（价格高达）"
+  },
+  {
+    "id": "n1-055",
+    "kind": "grammar",
+    "word": "～に即して",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "按照"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "実情に即して決める。",
+        "reading": "じつじょうにそくしてきめる。",
+        "translation": "按实情决定",
+        "highlight": "に即して"
+      },
+      {
+        "phrase": "現状に即して計画を見直す。",
+        "reading": "げんじょうにそくしてけいかくをみなおす。",
+        "translation": "依照现状重新检讨计划。"
+      }
+    ],
+    "connection": "名词＋に即して",
+    "explanation": "「依照～（事实・规定）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に照らして（对照）"
+  },
+  {
+    "id": "n1-056",
+    "kind": "grammar",
+    "word": "～に照らして",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "对照"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "法に照らして裁く。",
+        "reading": "ほうにてらしてさばく。",
+        "translation": "依法审判",
+        "highlight": "に照らして"
+      },
+      {
+        "phrase": "法律に照らして処分を決める。",
+        "reading": "ほうりつにてらしてしょぶんをきめる。",
+        "translation": "对照法律决定处分。"
+      }
+    ],
+    "connection": "名词＋に照らして",
+    "explanation": "「对照～来判断」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に即して（按照）"
+  },
+  {
+    "id": "n1-057",
+    "kind": "grammar",
+    "word": "～に難くない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不难"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "想像に難くない。",
+        "reading": "そうぞうにかたくない。",
+        "translation": "不难想象",
+        "highlight": "に難くない"
+      },
+      {
+        "phrase": "彼の気持ちは想像に難くない。",
+        "reading": "かれのきもちはそうぞうにかたくない。",
+        "translation": "他的心情不难想像。"
+      }
+    ],
+    "connection": "动作性名词或动词辞书形＋に難くない",
+    "explanation": "「不难～（想像等）」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～に足りない（不值得）"
+  },
+  {
+    "id": "n1-058",
+    "kind": "grammar",
+    "word": "～を踏まえて",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "基于"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "経験を踏まえて話す。",
+        "reading": "けいけんをふまえてはなす。",
+        "translation": "结合经验谈",
+        "highlight": "を踏まえて"
+      },
+      {
+        "phrase": "結果を踏まえて方針を決めた。",
+        "reading": "けっかをふまえてほうしんをきめた。",
+        "translation": "基于结果决定了方针。"
+      }
+    ],
+    "connection": "名词＋を踏まえて",
+    "explanation": "「基于～、考量～之后」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～をもとに（以……为素材）"
+  },
+  {
+    "id": "n1-059",
+    "kind": "grammar",
+    "word": "～はおろか",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "别说"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "漢字はおろか仮名も無理",
+        "reading": "かんじはおろかかなもむり",
+        "translation": "假名都不会",
+        "highlight": "はおろか"
+      },
+      {
+        "phrase": "彼は海外はおろか、県外にも出たことがない。",
+        "reading": "かれはかいがいはおろか、けんがいにもでたことがない。",
+        "translation": "他别说出国，连邻县都没去过。"
+      }
+    ],
+    "connection": "名词＋はおろか",
+    "explanation": "「别说～，连…也」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～どころか（别说）"
+  },
+  {
+    "id": "n1-060",
+    "kind": "grammar",
+    "word": "～もさることながら",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不仅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "味もさることながら香りも",
+        "reading": "あじもさることながらかおりも",
+        "translation": "味香皆佳",
+        "highlight": "もさることながら"
+      },
+      {
+        "phrase": "味もさることながら、盛り付けが美しい。",
+        "reading": "あじもさることながら、もりつけがうつくしい。",
+        "translation": "味道自不待言，摆盘更是漂亮。"
+      }
+    ],
+    "connection": "名词＋もさることながら",
+    "explanation": "「……固然如此，更…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～はもとより（自不必说）"
+  },
+  {
+    "id": "n1-061",
+    "kind": "grammar",
+    "word": "～といえども",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "即便"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "専門家といえども迷う",
+        "reading": "せんもんかといえどもまよう",
+        "translation": "专家也会犹豫",
+        "highlight": "といえども"
+      },
+      {
+        "phrase": "専門家といえども間違うことはある。",
+        "reading": "せんもんかといえどもまちがうことはある。",
+        "translation": "即使是专家也会出错。"
+      }
+    ],
+    "connection": "名词／普通形＋といえども",
+    "explanation": "「即使是～也…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～とはいえ（虽说）"
+  },
+  {
+    "id": "n1-062",
+    "kind": "grammar",
+    "word": "～といったらない",
+    "translations": [
+      {
+        "type": "形容词",
+        "translation": "极其"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "怖いといったらない。",
+        "reading": "こわいといったらない。",
+        "translation": "怕得不得了",
+        "highlight": "といったらない"
+      },
+      {
+        "phrase": "あの時の悔しさといったらなかった。",
+        "reading": "あのときのくやしさといったらなかった。",
+        "translation": "当时的懊悔真是难以形容。"
+      }
+    ],
+    "connection": "名词／形容词＋といったらない",
+    "explanation": "「……得不得了（程度极端）」",
+    "note": "区分い形和な形，留意词尾。",
+    "related": "～ことに（令人……）"
+  },
+  {
+    "id": "n1-063",
+    "kind": "grammar",
+    "word": "～の至り",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "极其"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "光栄の至りです。",
+        "reading": "こうえいのいたりです。",
+        "translation": "不胜荣幸",
+        "highlight": "の至り"
+      },
+      {
+        "phrase": "受賞できて光栄の至りです。",
+        "reading": "じゅしょうできてこうえいのいたりです。",
+        "translation": "能够获奖不胜光荣。"
+      }
+    ],
+    "connection": "名词＋の至り",
+    "explanation": "「不胜～（极致，正式）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～の極み（极致）"
+  },
+  {
+    "id": "n1-064",
+    "kind": "grammar",
+    "word": "～の極み",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "极致"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "贅沢の極みだ。",
+        "reading": "ぜいたくのきわみだ。",
+        "translation": "极尽奢华",
+        "highlight": "の極み"
+      },
+      {
+        "phrase": "連日の残業で疲労の極みに達した。",
+        "reading": "れんじつのざんぎょうでひろうのきわみにたっした。",
+        "translation": "连日加班，疲劳到了极点。"
+      }
+    ],
+    "connection": "名词＋の極み",
+    "explanation": "「……之极、极度的……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～の至り（极其）"
+  },
+  {
+    "id": "n1-065",
+    "kind": "grammar",
+    "word": "～限りだ",
+    "translations": [
+      {
+        "type": "形容词",
+        "translation": "无比"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "うれしい限りだ。",
+        "reading": "うれしいかぎりだ。",
+        "translation": "无比高兴",
+        "highlight": "限りだ"
+      },
+      {
+        "phrase": "一人で行くとは心細い限りだ。",
+        "reading": "ひとりでいくとはこころぼそいかぎりだ。",
+        "translation": "要一个人去实在令人不安。"
+      }
+    ],
+    "connection": "形容词＋限りだ",
+    "explanation": "「非常～（感情强烈）」",
+    "note": "区分い形和な形，留意词尾。",
+    "related": "～ものがある（令人感到）"
+  },
+  {
+    "id": "n1-066",
+    "kind": "grammar",
+    "word": "～てやまない",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "衷心"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "平和を願ってやまない",
+        "reading": "へいわをねがってやまない",
+        "translation": "衷心祈愿和平",
+        "highlight": "てやまない"
+      },
+      {
+        "phrase": "ご成功をお祈りしてやみません。",
+        "reading": "ごせいこうをおいのりしてやみません。",
+        "translation": "衷心祝您成功。"
+      }
+    ],
+    "connection": "动词て形＋やまない",
+    "explanation": "「衷心～不已」",
+    "note": "保留音变，て也可能变为で。",
+    "related": "～を込めて（饱含）"
+  },
+  {
+    "id": "n1-067",
+    "kind": "grammar",
+    "word": "～てはばからない",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "公然"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "勝つと言ってはばからない",
+        "reading": "かつといってはばからない",
+        "translation": "自称必赢",
+        "highlight": "てはばからない"
+      },
+      {
+        "phrase": "彼は自分が一番だと公言してはばからない。",
+        "reading": "かれはじぶんがいちばんだとこうげんしてはばからない。",
+        "translation": "他毫不避讳地公开宣称自己最强。"
+      }
+    ],
+    "connection": "动词て形＋はばからない",
+    "explanation": "「毫不顾忌地……」",
+    "note": "保留音变，て也可能变为で。",
+    "related": "～てやまない（衷心）"
+  },
+  {
+    "id": "n1-068",
+    "kind": "grammar",
+    "word": "～を顧みず",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不顾"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "危険を顧みず進む。",
+        "reading": "きけんをかえりみずすすむ。",
+        "translation": "不顾危险前进",
+        "highlight": "を顧みず"
+      },
+      {
+        "phrase": "危険を顧みず人を助けた。",
+        "reading": "きけんをかえりみずひとをたすけた。",
+        "translation": "不顾危险救了人。"
+      }
+    ],
+    "connection": "名词＋を顧みず",
+    "explanation": "「不顾……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～をよそに（不顾）"
+  },
+  {
+    "id": "n1-069",
+    "kind": "grammar",
+    "word": "～たる者",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "身为"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "医師たる者学べ。",
+        "reading": "いしたるものまなべ。",
+        "translation": "为医者要学习",
+        "highlight": "たる者"
+      },
+      {
+        "phrase": "教師たる者、模範であるべきだ。",
+        "reading": "きょうしたるもの、もはんであるべきだ。",
+        "translation": "身为教师，就该以身作则。"
+      }
+    ],
+    "connection": "名词＋たる者",
+    "explanation": "「身为～的人就应该…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～として（作为）"
+  },
+  {
+    "id": "n1-070",
+    "kind": "grammar",
+    "word": "～ともあろう",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "堂堂……竟"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "君ともあろう人が。",
+        "reading": "きみともあろうひとが。",
+        "translation": "你竟然会这样",
+        "highlight": "ともあろう"
+      },
+      {
+        "phrase": "大臣ともあろう人が失言するとは。",
+        "reading": "だいじんともあろうひとがしつげんするとは。",
+        "translation": "堂堂一位大臣竟然失言。"
+      }
+    ],
+    "connection": "名词＋ともあろう",
+    "explanation": "「堂堂～竟然…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～たる者（身为）"
+  },
+  {
+    "id": "n1-071",
+    "kind": "grammar",
+    "word": "～じみる",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "显得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供じみた言い訳。",
+        "reading": "こどもじみたいいわけ。",
+        "translation": "孩子气的借口",
+        "highlight": "じみた"
+      },
+      {
+        "phrase": "彼の言い方は説教じみている。",
+        "reading": "かれのいいかたはせっきょうじみている。",
+        "translation": "他的说法带著说教意味。"
+      }
+    ],
+    "connection": "名词＋じみる",
+    "explanation": "「带有～的样子（多为负面）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～めく（带有气息）"
+  },
+  {
+    "id": "n1-072",
+    "kind": "grammar",
+    "word": "～ずには済まない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "免不了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "謝らずには済まない。",
+        "reading": "あやまらずにはすまない。",
+        "translation": "非道歉不可",
+        "highlight": "ずには済まない"
+      },
+      {
+        "phrase": "壊したのだから弁償せずには済まない。",
+        "reading": "こわしたのだからべんしょうせずにはすまない。",
+        "translation": "既然弄坏了就非赔不可。"
+      }
+    ],
+    "connection": "动词ない形（去ない）＋ずには済まない",
+    "explanation": "「不～不行、势必得……」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～ないわけにはいかない（不能不）"
+  },
+  {
+    "id": "n1-073",
+    "kind": "grammar",
+    "word": "～ではあるまいし",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "又不是"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "子供ではあるまいし。",
+        "reading": "こどもではあるまいし。",
+        "translation": "又不是孩子",
+        "highlight": "ではあるまいし"
+      },
+      {
+        "phrase": "子どもではあるまいし、自分でやりなさい。",
+        "reading": "こどもではあるまいし、じぶんでやりなさい。",
+        "translation": "又不是小孩，自己做。"
+      }
+    ],
+    "connection": "名词＋ではあるまいし",
+    "explanation": "「又不是……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～からといって（不能因为）"
+  },
+  {
+    "id": "n1-074",
+    "kind": "grammar",
+    "word": "～ないものでもない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "并非不能"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行けないものでもない",
+        "reading": "いけないものでもない",
+        "translation": "也不是不能去",
+        "highlight": "ないものでもない"
+      },
+      {
+        "phrase": "条件次第では引き受けないものでもない。",
+        "reading": "じょうけんしだいではひきうけないものでもない。",
+        "translation": "看条件也不是不能接下。"
+      }
+    ],
+    "connection": "动词ない形＋ものでもない",
+    "explanation": "「也不是不能……」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～なくもない（也不是不）"
+  },
+  {
+    "id": "n1-075",
+    "kind": "grammar",
+    "word": "～なくもない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "也不是不"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "分からなくもない。",
+        "reading": "わからなくもない。",
+        "translation": "也能理解",
+        "highlight": "なくもない"
+      },
+      {
+        "phrase": "言いたいことは分からなくもない。",
+        "reading": "いいたいことはわからなくもない。",
+        "translation": "你想说的我也不是不懂。"
+      }
+    ],
+    "connection": "动词ない形（去い）＋くもない",
+    "explanation": "「也不是没有……」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～ないものでもない（并非不能）"
+  },
+  {
+    "id": "n1-076",
+    "kind": "grammar",
+    "word": "～ないまでも",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "即便不能"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "勝てないまでも粘る。",
+        "reading": "かてないまでもねばる。",
+        "translation": "赢不了也要撑",
+        "highlight": "ないまでも"
+      },
+      {
+        "phrase": "毎日とは言わないまでも、週に一度は運動したい。",
+        "reading": "まいにちとはいわないまでも、しゅうにいちどはうんどうしたい。",
+        "translation": "就算做不到每天，至少想一周运动一次。"
+      }
+    ],
+    "connection": "动词ない形＋までも",
+    "explanation": "「即使没到～的程度，至少…」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～ないものでもない（并非不能）"
+  },
+  {
+    "id": "n1-077",
+    "kind": "grammar",
+    "word": "～までのことだ",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "大不了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "またやるまでのことだ。",
+        "reading": "またやるまでのことだ。",
+        "translation": "大不了重来",
+        "highlight": "までのことだ"
+      },
+      {
+        "phrase": "断られたら諦めるまでのことだ。",
+        "reading": "ことわられたらあきらめるまでのことだ。",
+        "translation": "被拒绝的话大不了就放弃。"
+      }
+    ],
+    "connection": "辞书形＋までのことだ",
+    "explanation": "「大不了就……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～ほかない（只好）"
+  },
+  {
+    "id": "n1-078",
+    "kind": "grammar",
+    "word": "～ばこそ",
+    "translations": [
+      {
+        "type": "ば形",
+        "translation": "正因为"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "愛すればこそ叱る。",
+        "reading": "あいすればこそしかる。",
+        "translation": "因爱才责备",
+        "highlight": "ばこそ"
+      },
+      {
+        "phrase": "君を信じればこそ任せたのだ。",
+        "reading": "きみをしんじればこそまかせたのだ。",
+        "translation": "正因为相信你才交给你。"
+      }
+    ],
+    "connection": "动词ば形＋こそ",
+    "explanation": "「正因为～才…」",
+    "note": "一类动词的词尾换成え段再加ば。",
+    "related": "～だけに（正因为）"
+  },
+  {
+    "id": "n1-079",
+    "kind": "grammar",
+    "word": "～こそすれ",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "只会"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "増えこそすれ減らない。",
+        "reading": "ふえこそすれへらない。",
+        "translation": "只增不减",
+        "highlight": "こそすれ"
+      },
+      {
+        "phrase": "感謝こそすれ、恨むことはない。",
+        "reading": "かんしゃこそすれ、うらむことはない。",
+        "translation": "只有感谢，绝不怨恨。"
+      }
+    ],
+    "connection": "名词／动词ます形＋こそすれ",
+    "explanation": "「只会～，绝不…」",
+    "note": "取ます之前的部分，再接句型。",
+    "related": "～こそあれ（虽有）"
+  },
+  {
+    "id": "n1-080",
+    "kind": "grammar",
+    "word": "～たら最後",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "一旦就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見つかったら最後だ。",
+        "reading": "みつかったらさいごだ。",
+        "translation": "被发现就完了",
+        "highlight": "たら最後"
+      },
+      {
+        "phrase": "彼が話し始めたら最後、止まらない。",
+        "reading": "かれがはなしはじめたらさいご、とまらない。",
+        "translation": "他一旦开口就停不下来。"
+      }
+    ],
+    "connection": "动词た形＋ら最後",
+    "explanation": "「一旦～就完了」",
+    "note": "た形包含だ结尾的情况，如読んだ。",
+    "related": "～ばそれまでだ（一旦就完了）"
+  },
+  {
+    "id": "n1-081",
+    "kind": "grammar",
+    "word": "～にして",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "直到"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "四十歳にして初めて。",
+        "reading": "よんじゅっさいにしてはじめて。",
+        "translation": "四十岁才首次",
+        "highlight": "にして"
+      },
+      {
+        "phrase": "六十歳にして初めて海外へ行った。",
+        "reading": "ろくじゅっさいにしてはじめてかいがいへいった。",
+        "translation": "到了六十岁才第一次出国。"
+      }
+    ],
+    "connection": "名词＋にして",
+    "explanation": "到了某个年龄或阶段才出现新的情况。",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～にして（兼具）"
+  },
+  {
+    "id": "n1-082",
+    "kind": "grammar",
+    "word": "～ならまだしも",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "若是尚可"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一度ならまだしも。",
+        "reading": "いちどならまだしも。",
+        "translation": "一次倒还好",
+        "highlight": "ならまだしも"
+      },
+      {
+        "phrase": "一度ならまだしも、三度も遅刻とは。",
+        "reading": "いちどならまだしも、さんどもちこくとは。",
+        "translation": "一次还说得过去，竟然迟到三次。"
+      }
+    ],
+    "connection": "名词／普通形＋ならまだしも",
+    "explanation": "「如果是～还说得过去」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ぐらいなら（与其）"
+  },
+  {
+    "id": "n1-083",
+    "kind": "grammar",
+    "word": "～はさておき",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "暂且不谈"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "冗談はさておき。",
+        "reading": "じょうだんはさておき。",
+        "translation": "玩笑先放一边",
+        "highlight": "はさておき"
+      },
+      {
+        "phrase": "冗談はさておき、本題に入ろう。",
+        "reading": "じょうだんはさておき、ほんだいにはいろう。",
+        "translation": "玩笑先不说，进入正题吧。"
+      }
+    ],
+    "connection": "名词＋はさておき",
+    "explanation": "「……先搁一边」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "ところで（换个话题）"
+  },
+  {
+    "id": "n1-084",
+    "kind": "grammar",
+    "word": "～に当たらない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不值得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "驚くに当たらない。",
+        "reading": "おどろくにあたらない。",
+        "translation": "不足为奇",
+        "highlight": "に当たらない"
+      },
+      {
+        "phrase": "その程度なら驚くに当たらない。",
+        "reading": "そのていどならおどろくにあたらない。",
+        "translation": "那种程度用不著惊讶。"
+      }
+    ],
+    "connection": "动词辞书形＋に当たらない",
+    "explanation": "「不值得～、用不著……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～には及ばない（不必）"
+  },
+  {
+    "id": "n1-085",
+    "kind": "grammar",
+    "word": "～には及ばない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不必"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "心配するには及ばない。",
+        "reading": "しんぱいするにはおよばない。",
+        "translation": "不必担心",
+        "highlight": "には及ばない"
+      },
+      {
+        "phrase": "わざわざ来るには及びません。",
+        "reading": "わざわざくるにはおよびません。",
+        "translation": "不必特地前来。"
+      }
+    ],
+    "connection": "动词辞书形／名词＋には及ばない",
+    "explanation": "「不必～、比不上……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～までもない（无须）"
+  },
+  {
+    "id": "n1-086",
+    "kind": "grammar",
+    "word": "～べからず／～べからざる",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "禁止"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここに入るべからず。",
+        "reading": "ここにはいるべからず。",
+        "translation": "禁止入内",
+        "highlight": "べからず"
+      },
+      {
+        "phrase": "芝生に入るべからず。",
+        "reading": "しばふにはいるべからず。",
+        "translation": "禁止进入草坪。"
+      }
+    ],
+    "connection": "辞书形＋べからず；辞书形＋べからざる＋名词",
+    "explanation": "「不可～（告示・书面）」",
+    "note": "保留辞书形，不接ます。",
+    "related": "禁止形（禁止）"
+  },
+  {
+    "id": "n1-087",
+    "kind": "grammar",
+    "word": "～べくもない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "根本无法"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "比べるべくもない。",
+        "reading": "くらべるべくもない。",
+        "translation": "无法相比",
+        "highlight": "べくもない"
+      },
+      {
+        "phrase": "結果は知るべくもなかった。",
+        "reading": "けっかはしるべくもなかった。",
+        "translation": "当时根本无从得知结果。"
+      }
+    ],
+    "connection": "动词辞书形＋べくもない",
+    "explanation": "「根本无法……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～に足りない（不值得）"
+  },
+  {
+    "id": "n1-088",
+    "kind": "grammar",
+    "word": "～んばかり",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "几乎要"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泣かんばかりだ。",
+        "reading": "なかんばかりだ。",
+        "translation": "几乎要哭了",
+        "highlight": "んばかり"
+      },
+      {
+        "phrase": "泣かんばかりの表情で訴えた。",
+        "reading": "なかんばかりのひょうじょうでうったえた。",
+        "translation": "以几乎要哭出来的表情诉说。"
+      }
+    ],
+    "connection": "动词ない形（去ない）＋んばかり",
+    "explanation": "「几乎要～的样子」",
+    "note": "注意ない是否保留，按上面的接续和例句变化。",
+    "related": "～とばかりに（仿佛在说）"
+  },
+  {
+    "id": "n1-089",
+    "kind": "grammar",
+    "word": "～とばかりに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "仿佛在说"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今だとばかりに走る。",
+        "reading": "いまだとばかりにはしる。",
+        "translation": "趁此时跑",
+        "highlight": "とばかりに"
+      },
+      {
+        "phrase": "早く帰れとばかりに時計を見た。",
+        "reading": "はやくかえれとばかりにとけいをみた。",
+        "translation": "像在催我快回去似地看了看表。"
+      }
+    ],
+    "connection": "普通形／引用＋とばかりに",
+    "explanation": "「像在说～似的」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～んばかり（几乎要）"
+  },
+  {
+    "id": "n1-090",
+    "kind": "grammar",
+    "word": "～と思いきや",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "本以为"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "勝つと思いきや負けた。",
+        "reading": "かつとおもいきやまけた。",
+        "translation": "以为赢却输",
+        "highlight": "と思いきや"
+      },
+      {
+        "phrase": "簡単だと思いきや、意外に難しかった。",
+        "reading": "かんたんだとおもいきや、いがいにむずかしかった。",
+        "translation": "本以为很简单，没想到意外地难。"
+      }
+    ],
+    "connection": "普通形＋と思いきや",
+    "explanation": "「本以为～没想到…」",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "ところが（然而）"
+  },
+  {
+    "id": "n1-091",
+    "kind": "grammar",
+    "word": "～ともなく／～ともなしに",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "无意中"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見るともなく見る。",
+        "reading": "みるともなくみる。",
+        "translation": "漫不经心地看",
+        "highlight": "ともなく"
+      },
+      {
+        "phrase": "見るともなく窓の外を眺めていた。",
+        "reading": "みるともなくまどのそとをながめていた。",
+        "translation": "漫不经心地望著窗外。"
+      }
+    ],
+    "connection": "动词辞书形＋ともなく",
+    "explanation": "「无意间～、漫不经心地……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～ずに／～ないで（不做就）"
+  },
+  {
+    "id": "n1-092",
+    "kind": "grammar",
+    "word": "～を境に",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "以……为界"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日を境に変わる。",
+        "reading": "きょうをさかいにかわる。",
+        "translation": "从今天起改变",
+        "highlight": "を境に"
+      },
+      {
+        "phrase": "入院を境に生活習慣を改めた。",
+        "reading": "にゅういんをさかいにせいかつしゅうかんをあらためた。",
+        "translation": "以住院为分界改变了生活习惯。"
+      }
+    ],
+    "connection": "名词＋を境に",
+    "explanation": "「以～为分界（前后转变）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～を契機に（以……为契机）"
+  },
+  {
+    "id": "n1-093",
+    "kind": "grammar",
+    "word": "～を限りに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "到……为止"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日を限りに辞める。",
+        "reading": "きょうをかぎりにやめる。",
+        "translation": "干到今天为止",
+        "highlight": "を限りに"
+      },
+      {
+        "phrase": "今日を限りに煙草をやめる。",
+        "reading": "きょうをかぎりにたばこをやめる。",
+        "translation": "从今天起戒烟。"
+      }
+    ],
+    "connection": "时间名词＋を限りに",
+    "explanation": "「以～为最后一次」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～をもって（以……为止）"
+  },
+  {
+    "id": "n1-094",
+    "kind": "grammar",
+    "word": "～こととて",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "因为"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "新人のこととて。",
+        "reading": "しんじんのこととて。",
+        "translation": "因为是新人",
+        "highlight": "こととて"
+      },
+      {
+        "phrase": "慣れぬこととて失礼いたしました。",
+        "reading": "なれぬこととてしつれいいたしました。",
+        "translation": "因为还不熟悉，失礼了。"
+      }
+    ],
+    "connection": "名词の／普通形＋こととて",
+    "explanation": "「因为是～（理由，郑重）」",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～ゆえに／～がゆえに（由于）"
+  },
+  {
+    "id": "n1-095",
+    "kind": "grammar",
+    "word": "～と相まって",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "相辅相成"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "風と相まって火が広がる。",
+        "reading": "かぜとあいまってひがひろがる。",
+        "translation": "风助火势",
+        "highlight": "と相まって"
+      },
+      {
+        "phrase": "好天と相まって客足が伸びた。",
+        "reading": "こうてんとあいまってきゃくあしがのびた。",
+        "translation": "加上天气好，来客数增加了。"
+      }
+    ],
+    "connection": "名词＋と相まって",
+    "explanation": "「与～相互作用」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に伴って（伴随）"
+  },
+  {
+    "id": "n1-096",
+    "kind": "grammar",
+    "word": "～もそこそこに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "匆匆"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "朝食もそこそこに出る",
+        "reading": "ちょうしょくもそこそこにでる",
+        "translation": "匆匆吃完就走",
+        "highlight": "もそこそこに"
+      },
+      {
+        "phrase": "食事もそこそこに家を出た。",
+        "reading": "しょくじもそこそこにいえをでた。",
+        "translation": "草草吃完饭就出门了。"
+      }
+    ],
+    "connection": "名词＋もそこそこに",
+    "explanation": "「草草结束～就…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～がてら（顺便）"
+  },
+  {
+    "id": "n1-097",
+    "kind": "grammar",
+    "word": "～をいいことに",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "趁机"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "留守をいいことに遊ぶ。",
+        "reading": "るすをいいことにあそぶ。",
+        "translation": "趁人不在玩",
+        "highlight": "をいいことに"
+      },
+      {
+        "phrase": "親が留守なのをいいことに遊び回った。",
+        "reading": "おやがるすなのをいいことにあそびまわった。",
+        "translation": "趁父母不在到处玩。"
+      }
+    ],
+    "connection": "名词／普通形の＋をいいことに",
+    "explanation": "「趁著～（带不正当意味）」",
+    "note": "名词和な形结尾的だ要按此句型调整。",
+    "related": "～をきっかけに（以……为起点）"
+  },
+  {
+    "id": "n1-098",
+    "kind": "grammar",
+    "word": "～ことなしに",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不做就"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "休むことなしに働く。",
+        "reading": "やすむことなしにはたらく。",
+        "translation": "不休息地工作",
+        "highlight": "ことなしに"
+      },
+      {
+        "phrase": "努力することなしに成功はない。",
+        "reading": "どりょくすることなしにせいこうはない。",
+        "translation": "不努力就不会成功。"
+      }
+    ],
+    "connection": "动词辞书形＋ことなしに",
+    "explanation": "「不～就…」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～ずに／～ないで（不做就）"
+  },
+  {
+    "id": "n1-099",
+    "kind": "grammar",
+    "word": "～なくして",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "没有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "努力なくして成功なし",
+        "reading": "どりょくなくしてせいこうなし",
+        "translation": "不努力不成功",
+        "highlight": "なくして"
+      },
+      {
+        "phrase": "支援なくしては続けられない。",
+        "reading": "しえんなくしてはつづけられない。",
+        "translation": "没有支援就无法继续下去。"
+      }
+    ],
+    "connection": "名词＋なくして",
+    "explanation": "「没有～就…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～あっての（有……才）"
+  },
+  {
+    "id": "n1-100",
+    "kind": "grammar",
+    "word": "～ゆえに／～がゆえに",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "由于"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "若さゆえに迷う。",
+        "reading": "わかさゆえにまよう。",
+        "translation": "因年轻而迷茫",
+        "highlight": "ゆえに"
+      },
+      {
+        "phrase": "若さゆえに無茶をした。",
+        "reading": "わかさゆえにむちゃをした。",
+        "translation": "因为年轻而胡来。"
+      }
+    ],
+    "connection": "名词／普通形＋ゆえに",
+    "explanation": "「因为～（书面语）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ことから（由于）"
+  },
+  {
+    "id": "n1-101",
+    "kind": "grammar",
+    "word": "～あっての",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "有……才"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家族あっての私。",
+        "reading": "かぞくあってのわたし。",
+        "translation": "有家人才有我",
+        "highlight": "あっての"
+      },
+      {
+        "phrase": "客あっての商売だ。",
+        "reading": "きゃくあってのしょうばいだ。",
+        "translation": "有客人才有生意。"
+      }
+    ],
+    "connection": "名词＋あっての",
+    "explanation": "「有～才有…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～をおいて（除……之外）"
+  },
+  {
+    "id": "n1-102",
+    "kind": "grammar",
+    "word": "～ばそれまでだ",
+    "translations": [
+      {
+        "type": "ば形",
+        "translation": "一旦就完了"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "諦めればそれまでだ。",
+        "reading": "あきらめればそれまでだ。",
+        "translation": "放弃就完了",
+        "highlight": "ばそれまでだ"
+      },
+      {
+        "phrase": "どんな名機も壊れればそれまでだ。",
+        "reading": "どんなめいきもこわれればそれまでだ。",
+        "translation": "再好的机器坏了也就没用了。"
+      }
+    ],
+    "connection": "动词ば形＋それまでだ",
+    "explanation": "「如果～就全完了」",
+    "note": "一类动词的词尾换成え段再加ば。",
+    "related": "～たら最後（一旦就）"
+  },
+  {
+    "id": "n1-103",
+    "kind": "grammar",
+    "word": "～といったところだ",
+    "translations": [
+      {
+        "type": "数量词",
+        "translation": "充其量"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "千円といったところだ",
+        "reading": "せんえんといったところだ",
+        "translation": "也就一千日元",
+        "highlight": "といったところだ"
+      },
+      {
+        "phrase": "収穫は例年の半分といったところだ。",
+        "reading": "しゅうかくはれいねんのはんぶんといったところだ。",
+        "translation": "收成顶多是往年的一半。"
+      }
+    ],
+    "connection": "名词／数量＋といったところだ",
+    "explanation": "「顶多～的程度」",
+    "note": "注意量词和数字组合后的读音。",
+    "related": "～からある（足有）"
+  },
+  {
+    "id": "n1-104",
+    "kind": "grammar",
+    "word": "～ぐるみ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "整体"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家族ぐるみの付き合い。",
+        "reading": "かぞくぐるみのつきあい。",
+        "translation": "两家人来往",
+        "highlight": "ぐるみ"
+      },
+      {
+        "phrase": "町ぐるみで祭りを支える。",
+        "reading": "まちぐるみでまつりをささえる。",
+        "translation": "全镇一起支撑这个祭典。"
+      }
+    ],
+    "connection": "名词＋ぐるみ",
+    "explanation": "「整个～一起」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ずくめ（清一色）"
+  },
+  {
+    "id": "n1-105",
+    "kind": "grammar",
+    "word": "～きっての",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "首屈一指"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "町きっての名店。",
+        "reading": "まちきってのめいてん。",
+        "translation": "城中数一数二的店",
+        "highlight": "きっての"
+      },
+      {
+        "phrase": "彼は当代きっての名優だ。",
+        "reading": "かれはとうだいきってのめいゆうだ。",
+        "translation": "他是当代首屈一指的名演员。"
+      }
+    ],
+    "connection": "名词＋きっての",
+    "explanation": "「……当中首屈一指的」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～にかけては（论……）"
+  },
+  {
+    "id": "n1-106",
+    "kind": "grammar",
+    "word": "～この上ない",
+    "translations": [
+      {
+        "type": "形容词",
+        "translation": "无比"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "失礼この上ない。",
+        "reading": "しつれいこのうえない。",
+        "translation": "极其失礼",
+        "highlight": "この上ない"
+      },
+      {
+        "phrase": "迷惑この上ない話だ。",
+        "reading": "めいわくこのうえないはなしだ。",
+        "translation": "这事再扰人不过了。"
+      }
+    ],
+    "connection": "形容词／名词＋この上ない",
+    "explanation": "「再～不过了」",
+    "note": "区分い形和な形，留意词尾。",
+    "related": "～きわまりない（极其）"
+  },
+  {
+    "id": "n1-107",
+    "kind": "grammar",
+    "word": "～に足りない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不值得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "恐れるに足りない。",
+        "reading": "おそれるにたりない。",
+        "translation": "不足为惧",
+        "highlight": "に足りない"
+      },
+      {
+        "phrase": "取るに足りない問題だ。",
+        "reading": "とるにたりないもんだいだ。",
+        "translation": "是微不足道的问题。"
+      }
+    ],
+    "connection": "动词辞书形＋に足りない",
+    "explanation": "「不值得～、微不足道」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～にかかわる（关系到）"
+  },
+  {
+    "id": "n1-108",
+    "kind": "grammar",
+    "word": "～てからというもの",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "自从"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来てからというもの忙しい",
+        "reading": "きてからというものいそがしい",
+        "translation": "来后就忙",
+        "highlight": "てからというもの"
+      },
+      {
+        "phrase": "引っ越してからというもの、体調がいい。",
+        "reading": "ひっこしてからというもの、たいちょうがいい。",
+        "translation": "自从搬家以来身体就一直很好。"
+      }
+    ],
+    "connection": "动词て形＋からというもの",
+    "explanation": "「自从～以来就一直…」",
+    "note": "保留音变，て也可能变为で。",
+    "related": "～以来（自从）"
+  },
+  {
+    "id": "n1-109",
+    "kind": "grammar",
+    "word": "～というもの",
+    "translations": [
+      {
+        "type": "数量词",
+        "translation": "整整"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一年というもの待った",
+        "reading": "いちねんというものまった",
+        "translation": "等了整整一年",
+        "highlight": "というもの"
+      },
+      {
+        "phrase": "この一年というもの、休みがなかった。",
+        "reading": "このいちねんというもの、やすみがなかった。",
+        "translation": "这一年来都没休息过。"
+      }
+    ],
+    "connection": "期间名词＋というもの",
+    "explanation": "「这～期间一直（强调时间长）」",
+    "note": "注意量词和数字组合后的读音。",
+    "related": "～にわたって（长达）"
+  },
+  {
+    "id": "n1-110",
+    "kind": "grammar",
+    "word": "～にあって",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "身处"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "逆境にあって笑う。",
+        "reading": "ぎゃっきょうにあってわらう。",
+        "translation": "逆境中微笑",
+        "highlight": "にあって"
+      },
+      {
+        "phrase": "非常時にあって冷静さを失わない。",
+        "reading": "ひじょうじにあってれいせいさをうしなわない。",
+        "translation": "处于非常时期仍不失冷静。"
+      }
+    ],
+    "connection": "名词＋にあって",
+    "explanation": "「处于～的情况下」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～において（在……场合）"
+  },
+  {
+    "id": "n1-111",
+    "kind": "grammar",
+    "word": "～ずじまい",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "终究没"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "会えずじまいだった。",
+        "reading": "あえずじまいだった。",
+        "translation": "终究没见到",
+        "highlight": "ずじまい"
+      },
+      {
+        "phrase": "会いたかったが、結局会えずじまいだった。",
+        "reading": "あいたかったが、けっきょくあえずじまいだった。",
+        "translation": "虽然想见，结果终究没能见到。"
+      }
+    ],
+    "connection": "动词ない形（去ない）＋ずじまい",
+    "explanation": "「结果终究没能……」",
+    "note": "多带有未能如愿的遗憾。",
+    "related": "～いかんによらず（不论）"
+  },
+  {
+    "id": "n1-112",
+    "kind": "grammar",
+    "word": "～こそあれ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "虽有"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "差こそあれ皆同じ。",
+        "reading": "さこそあれみなおなじ。",
+        "translation": "虽有差别但相似",
+        "highlight": "こそあれ"
+      },
+      {
+        "phrase": "多少の差こそあれ、内容は同じだ。",
+        "reading": "たしょうのさこそあれ、ないようはおなじだ。",
+        "translation": "虽有些许差异，内容是相同的。"
+      }
+    ],
+    "connection": "名词＋こそあれ",
+    "explanation": "「虽有～但…」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～こそすれ（只会）"
+  },
+  {
+    "id": "n1-113",
+    "kind": "grammar",
+    "word": "～に忍びない",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "不忍"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "聞くに忍びない。",
+        "reading": "きくにしのびない。",
+        "translation": "不忍听",
+        "highlight": "に忍びない"
+      },
+      {
+        "phrase": "古い写真は捨てるに忍びない。",
+        "reading": "ふるいしゃしんはすてるにしのびない。",
+        "translation": "旧照片不忍心丢掉。"
+      }
+    ],
+    "connection": "动词辞书形＋に忍びない",
+    "explanation": "「不忍心……」",
+    "note": "保留辞书形，不接ます。",
+    "related": "～に堪える（经得起）"
+  },
+  {
+    "id": "n1-114",
+    "kind": "grammar",
+    "word": "～てしかるべきだ",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "理应"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "謝ってしかるべきだ。",
+        "reading": "あやまってしかるべきだ。",
+        "translation": "理应道歉",
+        "highlight": "てしかるべきだ"
+      },
+      {
+        "phrase": "説明があってしかるべきだ。",
+        "reading": "せつめいがあってしかるべきだ。",
+        "translation": "理应要有个说明。"
+      }
+    ],
+    "connection": "动词て形＋しかるべきだ",
+    "explanation": "「理应……」",
+    "note": "保留音变，て也可能变为で。",
+    "related": "～べきだ（应当）"
+  },
+  {
+    "id": "n1-115",
+    "kind": "grammar",
+    "word": "～を経て",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "经过"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "議論を経て決める。",
+        "reading": "ぎろんをへてきめる。",
+        "translation": "讨论后决定",
+        "highlight": "を経て"
+      },
+      {
+        "phrase": "長い交渉を経て合意に達した。",
+        "reading": "ながいこうしょうをへてごういにたっした。",
+        "translation": "经过长期谈判达成了共识。"
+      }
+    ],
+    "connection": "名词＋を経て",
+    "explanation": "「经过……」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～末（经过……终于）"
+  },
+  {
+    "id": "n1-116",
+    "kind": "grammar",
+    "word": "～はずみに",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "趁势"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "転んだはずみに折れた",
+        "reading": "ころんだはずみにおれた",
+        "translation": "摔倒时折断了",
+        "highlight": "はずみに"
+      },
+      {
+        "phrase": "転んだはずみに眼鏡を落とした。",
+        "reading": "ころんだはずみにめがねをおとした。",
+        "translation": "跌倒的瞬间掉了眼镜。"
+      }
+    ],
+    "connection": "动词た形＋はずみに",
+    "explanation": "「……的一瞬间（无意中）」",
+    "note": "た形包含だ结尾的情况，如読んだ。",
+    "related": "～なり（刚……就）"
+  },
+  {
+    "id": "n1-117",
+    "kind": "grammar",
+    "word": "～折に",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "……之际"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "帰国の折に寄る。",
+        "reading": "きこくのおりによる。",
+        "translation": "回国时顺访",
+        "highlight": "折に"
+      },
+      {
+        "phrase": "お近くへお越しの折にはお寄りください。",
+        "reading": "おちかくへおこしのおりにはおよりください。",
+        "translation": "来附近时请顺道来坐坐。"
+      }
+    ],
+    "connection": "名词の／动词辞书形＋折に",
+    "explanation": "「……之际（郑重）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～最中に（正当）"
+  },
+  {
+    "id": "n1-118",
+    "kind": "grammar",
+    "word": "～ようによっては",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "看怎样"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見ようによっては得だ",
+        "reading": "みようによってはとくだ",
+        "translation": "换个角度也赚",
+        "highlight": "ようによっては"
+      },
+      {
+        "phrase": "考えようによっては幸運だった。",
+        "reading": "かんがえようによってはこううんだった。",
+        "translation": "换个角度想也算幸运。"
+      }
+    ],
+    "connection": "动词去ます＋ようによっては",
+    "explanation": "「看怎么～，也可以说…」",
+    "note": "表示结果取决于采取什么方式或角度。",
+    "related": "～ようがない（无从）"
+  },
+  {
+    "id": "n1-119",
+    "kind": "grammar",
+    "word": "～ときたら",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "说起"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "弟ときたらまた遅刻。",
+        "reading": "おとうとときたらまたちこく。",
+        "translation": "那弟弟又迟到",
+        "highlight": "ときたら"
+      },
+      {
+        "phrase": "うちの犬ときたら、全然言うことを聞かない。",
+        "reading": "うちのいぬときたら、ぜんぜんいうことをきかない。",
+        "translation": "说到我家那只狗，完全不听话。"
+      }
+    ],
+    "connection": "名词＋ときたら",
+    "explanation": "「说到～（多含不满）」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～ことだから（以其性格）"
+  },
+  {
+    "id": "n1-120",
+    "kind": "grammar",
+    "word": "～にもまして",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "更加"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "去年にもまして暑い。",
+        "reading": "きょねんにもましてあつい。",
+        "translation": "比去年更热",
+        "highlight": "にもまして"
+      },
+      {
+        "phrase": "今年は去年にもまして暑い。",
+        "reading": "ことしはきょねんにもましてあつい。",
+        "translation": "今年比去年更热。"
+      }
+    ],
+    "connection": "名词＋にもまして",
+    "explanation": "「比～更加」",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～に比べて（相比）"
+  },
+  {
+    "id": "n1-121",
+    "word": "～をもって",
+    "kind": "grammar",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "凭借"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行動をもって示す。",
+        "reading": "こうどうをもってしめす。",
+        "translation": "用行动证明",
+        "highlight": "をもって"
+      },
+      {
+        "phrase": "誠意をもって対応します。",
+        "reading": "せいいをもってたいおうします。",
+        "translation": "我们将诚心应对。"
+      }
+    ],
+    "connection": "名词＋をもって",
+    "explanation": "用于正式说明手段或态度。",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～をもって（截止时间）"
+  },
+  {
+    "id": "n1-122",
+    "word": "～だに",
+    "kind": "grammar",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "连……都"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "想像だにしなかった。",
+        "reading": "そうぞうだにしなかった。",
+        "translation": "想都没想过",
+        "highlight": "だに"
+      },
+      {
+        "phrase": "彼は微動だにしない。",
+        "reading": "かれはびどうだにしない。",
+        "translation": "他纹丝不动。"
+      }
+    ],
+    "connection": "名词＋だに＋否定",
+    "explanation": "带有书面语色彩，强调最小限度也没有。",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～すら（甚至）"
+  },
+  {
+    "id": "n1-123",
+    "word": "～からする",
+    "kind": "grammar",
+    "translations": [
+      {
+        "type": "数量词",
+        "translation": "价格高达"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一万円からする靴。",
+        "reading": "いちまんえんからするくつ。",
+        "translation": "上万日元的鞋",
+        "highlight": "からする"
+      },
+      {
+        "phrase": "百万円からする時計を買った。",
+        "reading": "ひゃくまんえんからするとけいをかった。",
+        "translation": "买了价格高达百万日元的表。"
+      }
+    ],
+    "connection": "金额＋からする",
+    "explanation": "强调价格之高。",
+    "note": "注意量词和数字组合后的读音。",
+    "related": "～からある（重量等）"
+  },
+  {
+    "id": "n1-124",
+    "word": "～にして",
+    "kind": "grammar",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "兼具"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "医師にして作家。",
+        "reading": "いしにしてさっか。",
+        "translation": "既是医生又是作家",
+        "highlight": "にして"
+      },
+      {
+        "phrase": "彼は学者にして詩人だ。",
+        "reading": "かれはがくしゃにしてしじんだ。",
+        "translation": "他既是学者又是诗人。"
+      }
+    ],
+    "connection": "名词＋にして＋名词",
+    "explanation": "书面表达，列举同一人的两种身份。",
+    "note": "名词后是否需要の，取决于后面的句型。",
+    "related": "～にして（直到）"
+  }
+]

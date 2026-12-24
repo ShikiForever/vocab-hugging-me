@@ -25,7 +25,7 @@ public static class SearchService
                 var transText = string.Join("；", entry.Translations.Select(t =>
                     string.IsNullOrWhiteSpace(t.Type) ? t.Translation : $"{t.Type} {t.Translation}"));
                 var phraseText = includePhrases
-                    ? string.Join(" | ", entry.Phrases.Select(p => $"{p.Phrase} {p.Translation}"))
+                    ? string.Join(" | ", entry.Phrases.Select(p => $"{p.Phrase} {p.Reading} {p.Translation}"))
                     : string.Empty;
 
                 if (string.IsNullOrEmpty(query))
@@ -35,7 +35,7 @@ public static class SearchService
                 }
 
                 var normWord = Normalize(entry.Word);
-                var normTrans = Normalize(transText);
+                var normTrans = Normalize(entry.IsLesson ? $"{transText} {entry.Connection} {entry.Explanation}" : transText);
                 var normPhrase = includePhrases ? Normalize(phraseText) : string.Empty;
 
                 if (normWord.Contains(query, StringComparison.Ordinal) ||
@@ -59,7 +59,7 @@ public static class SearchService
     {
         if (string.IsNullOrWhiteSpace(input)) return string.Empty;
         var chars = input.Trim().ToLowerInvariant()
-            .Where(c => !char.IsWhiteSpace(c) && c != '・' && c != '·' && c != '①' && c != '②' && c != '③' && c != '④' && c != '⑤' && c != '⑥' && c != '⓪');
+            .Where(c => !char.IsWhiteSpace(c) && c != '～' && c != '~' && c != '・' && c != '·' && c != '①' && c != '②' && c != '③' && c != '④' && c != '⑤' && c != '⑥' && c != '⓪');
         return new string(chars.ToArray());
     }
 

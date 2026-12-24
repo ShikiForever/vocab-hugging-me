@@ -14,17 +14,25 @@ public sealed class WordScheduler
     public WordEntry? Current { get; private set; }
     public bool CanGoBack => _historyPos > 0;
 
+    private List<WordEntry> _all = [];
+    private HashSet<string>? _learned;
+    private HashSet<string> _snapshot = [];
+
     public void SetPool(List<WordEntry> words, PlaybackOrder order, bool skipLearned, HashSet<string> learned)
     {
-        var eligible = skipLearned
-            ? words.Where(w => !learned.Contains(w.Word)).ToList()
-            : words.ToList();
-        if (eligible.Count == 0) eligible = words.ToList();
-
-        _pool = eligible;
+        _all = words;
+        _learned = skipLearned ? learned : null;
+        RefreshEligible(order);
         _history.Clear();
         _historyPos = -1;
         Current = null;
+    }
+
+    private void RefreshEligible(PlaybackOrder order)
+    {
+        _snapshot = _learned is null ? [] : new(_learned);
+        _pool = _all.Where(w => !_snapshot.Contains(w.StudyKey)).ToList();
+        if (_pool.Count == 0) _pool = _all;
         RebuildOrder(order);
     }
 
@@ -44,6 +52,12 @@ public sealed class WordScheduler
 
     public WordEntry? Next(PlaybackOrder order)
     {
+        if (_learned is not null && !_snapshot.SetEquals(_learned))
+        {
+            RefreshEligible(order);
+            if (_historyPos + 1 < _history.Count)
+                _history.RemoveRange(_historyPos + 1, _history.Count - _historyPos - 1);
+        }
         if (_pool.Count == 0) return null;
         if (_historyPos + 1 < _history.Count)
         {

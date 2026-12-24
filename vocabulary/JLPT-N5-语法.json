@@ -1,0 +1,4852 @@
+[
+  {
+    "kind": "grammar",
+    "id": "n5-001",
+    "word": "～です",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生です。",
+        "reading": "がくせいです。",
+        "translation": "是学生。",
+        "highlight": "です"
+      },
+      {
+        "phrase": "父は医者です。",
+        "reading": "ちちはいしゃです。",
+        "translation": "爸爸是医生。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋です",
+    "explanation": "礼貌地说明身份或性质。",
+    "note": "说自己的职业时不加さん。",
+    "related": "普通体用だ。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-002",
+    "word": "～じゃありません",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "犬じゃありません。",
+        "reading": "いぬじゃありません。",
+        "translation": "不是狗。",
+        "highlight": "じゃありません"
+      },
+      {
+        "phrase": "今日は休みじゃありません。",
+        "reading": "きょうはやすみじゃありません。",
+        "translation": "今天不放假。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋じゃありません",
+    "explanation": "礼貌地否定判断。",
+    "note": "じゃ是では的口语缩约。",
+    "related": "更正式用ではありません。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-003",
+    "word": "～でした",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "过去是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昨日は雨でした。",
+        "reading": "きのうはあめでした。",
+        "translation": "昨天下雨。",
+        "highlight": "でした"
+      },
+      {
+        "phrase": "昔は先生でした。",
+        "reading": "むかしはせんせいでした。",
+        "translation": "以前是老师。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋でした",
+    "explanation": "回顾过去的身份或状态。",
+    "note": "时间词一般放在句首。",
+    "related": "い形过去式用かったです。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-004",
+    "word": "～じゃなかった",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "过去不是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "休みじゃなかった。",
+        "reading": "やすみじゃなかった。",
+        "translation": "没放假。",
+        "highlight": "じゃなかった"
+      },
+      {
+        "phrase": "あの人は先生じゃなかった。",
+        "reading": "あのひとはせんせいじゃなかった。",
+        "translation": "那个人以前不是老师。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋じゃなかった",
+    "explanation": "用普通体否定过去的判断。",
+    "note": "过去标记落在ない上。",
+    "related": "礼貌体用ではありませんでした。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-005",
+    "word": "～だ",
+    "translations": [
+      {
+        "type": "名词・な形",
+        "translation": "是……（简体）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は休みだ。",
+        "reading": "きょうはやすみだ。",
+        "translation": "今天放假。",
+        "highlight": "だ"
+      },
+      {
+        "phrase": "この町は静かだ。",
+        "reading": "このまちはしずかだ。",
+        "translation": "这座城很安静。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋だ",
+    "explanation": "在熟人对话或日记里作判断。",
+    "note": "い形后面不接だ。",
+    "related": "礼貌体用です。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-006",
+    "word": "～か",
+    "translations": [
+      {
+        "type": "句末",
+        "translation": "提问"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "学生ですか。",
+        "reading": "がくせいですか。",
+        "translation": "是学生吗？",
+        "highlight": "か"
+      },
+      {
+        "phrase": "何を食べますか。",
+        "reading": "なにをたべますか。",
+        "translation": "吃什么？",
+        "highlight": ""
+      }
+    ],
+    "connection": "敬体句＋か",
+    "explanation": "把陈述变成疑问。",
+    "note": "日语问句也可以用句号。",
+    "related": "熟人间可仅靠升调提问。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-007",
+    "word": "～ね",
+    "translations": [
+      {
+        "type": "句末",
+        "translation": "确认、共鸣"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暑いですね。",
+        "reading": "あついですね。",
+        "translation": "真热啊。",
+        "highlight": "ね"
+      },
+      {
+        "phrase": "明日は休みですね。",
+        "reading": "あしたはやすみですね。",
+        "translation": "明天放假吧？",
+        "highlight": ""
+      }
+    ],
+    "connection": "句子＋ね",
+    "explanation": "希望对方认同或确认共同信息。",
+    "note": "语调会影响确认的强弱。",
+    "related": "よ偏重告知。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-008",
+    "word": "～よ",
+    "translations": [
+      {
+        "type": "句末",
+        "translation": "提醒、告知"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "危ないですよ。",
+        "reading": "あぶないですよ。",
+        "translation": "小心啊。",
+        "highlight": "よ"
+      },
+      {
+        "phrase": "バスが来ましたよ。",
+        "reading": "バスがきましたよ。",
+        "translation": "公交车来了哦。",
+        "highlight": ""
+      }
+    ],
+    "connection": "句子＋よ",
+    "explanation": "把自己掌握的信息告诉对方。",
+    "note": "对长辈要注意语气。",
+    "related": "ね偏重征求认同。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-009",
+    "word": "～は",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "提示话题"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私は学生です。",
+        "reading": "わたしはがくせいです。",
+        "translation": "我是学生。",
+        "highlight": "は"
+      },
+      {
+        "phrase": "今日は寒いです。",
+        "reading": "きょうはさむいです。",
+        "translation": "今天很冷。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋は",
+    "explanation": "先说讨论对象，再作说明。",
+    "note": "作助词时读わ。",
+    "related": "が常标出新信息。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-010",
+    "word": "～は",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "强调对比"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "肉は食べない。",
+        "reading": "にくはたべない。",
+        "translation": "肉我不吃。",
+        "highlight": "は"
+      },
+      {
+        "phrase": "お茶は飲みますが、酒は飲みません。",
+        "reading": "おちゃはのみますが、さけはのみません。",
+        "translation": "茶我喝，酒不喝。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或部分助词＋は",
+    "explanation": "从几个对象中挑出一个对比。",
+    "note": "可以叠在に、で后面。",
+    "related": "も表示同样成立。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-011",
+    "word": "～が",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "提示主语"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫がいる。",
+        "reading": "ねこがいる。",
+        "translation": "有只猫。",
+        "highlight": "が"
+      },
+      {
+        "phrase": "誰が来ましたか。",
+        "reading": "だれがきましたか。",
+        "translation": "谁来了？",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋が",
+    "explanation": "标明出现的人、物或动作主体。",
+    "note": "回答谁做了某事时常用が。",
+    "related": "は常提示已知话题。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-012",
+    "word": "～が",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "喜好或能力的对象"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本が好きだ。",
+        "reading": "ほんがすきだ。",
+        "translation": "喜欢书。",
+        "highlight": "が"
+      },
+      {
+        "phrase": "日本語が分かります。",
+        "reading": "にほんごがわかります。",
+        "translation": "懂日语。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋が＋好き／上手／分かる",
+    "explanation": "标记喜好、擅长或理解的对象。",
+    "note": "好き属于な形。",
+    "related": "一般他动词的宾语用を。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-013",
+    "word": "～を",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "动作对象"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水を飲む。",
+        "reading": "みずをのむ。",
+        "translation": "喝水。",
+        "highlight": "を"
+      },
+      {
+        "phrase": "手紙を書きます。",
+        "reading": "てがみをかきます。",
+        "translation": "写信。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋を＋他动词",
+    "explanation": "标出动作直接作用的事物。",
+    "note": "助词を读お。",
+    "related": "自动词的主体多用が。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-014",
+    "word": "～を",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "经过、穿过"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "橋を渡る。",
+        "reading": "はしをわたる。",
+        "translation": "过桥。",
+        "highlight": "を"
+      },
+      {
+        "phrase": "公園を散歩します。",
+        "reading": "こうえんをさんぽします。",
+        "translation": "在公园散步。",
+        "highlight": ""
+      }
+    ],
+    "connection": "路径＋を＋移动动词",
+    "explanation": "把地点视为经过的路线。",
+    "note": "常搭配歩く、通る、渡る。",
+    "related": "で强调活动发生的场所。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-015",
+    "word": "～を",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "离开"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家を出る。",
+        "reading": "いえをでる。",
+        "translation": "出门。",
+        "highlight": "を"
+      },
+      {
+        "phrase": "電車を降ります。",
+        "reading": "でんしゃをおります。",
+        "translation": "下电车。",
+        "highlight": ""
+      }
+    ],
+    "connection": "起点＋を＋出る／降りる",
+    "explanation": "标明脱离的地点或交通工具。",
+    "note": "上车用に乗る。",
+    "related": "から也可明确起点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-016",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "时间",
+        "translation": "在……时"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "七時に起きる。",
+        "reading": "しちじにおきる。",
+        "translation": "七点起。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "月曜日に会いましょう。",
+        "reading": "げつようびにあいましょう。",
+        "translation": "周一见吧。",
+        "highlight": ""
+      }
+    ],
+    "connection": "具体时刻或日期＋に",
+    "explanation": "指定动作发生的时间点。",
+    "note": "今日、明日一般不加に。",
+    "related": "时间长度通常直接修饰动词。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-017",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "存在地点"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "庭に猫がいる。",
+        "reading": "にわにねこがいる。",
+        "translation": "院里有猫。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "机の上に本があります。",
+        "reading": "つくえのうえにほんがあります。",
+        "translation": "桌上有书。",
+        "highlight": ""
+      }
+    ],
+    "connection": "地点＋に＋人或物＋がいる／ある",
+    "explanation": "说明某处存在什么。",
+    "note": "住む的居住地也用に。",
+    "related": "动作场所通常用で。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-018",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "到达目的地"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家に帰る。",
+        "reading": "いえにかえる。",
+        "translation": "回家。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "学校に行きます。",
+        "reading": "がっこうにいきます。",
+        "translation": "去学校。",
+        "highlight": ""
+      }
+    ],
+    "connection": "目的地＋に＋行く／来る／帰る",
+    "explanation": "指明移动的落点。",
+    "note": "到达车站说駅に着く。",
+    "related": "へ更强调方向。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-019",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "人",
+        "translation": "动作的对象"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "母に話す。",
+        "reading": "ははにはなす。",
+        "translation": "告诉妈妈。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "友達に手紙を書きます。",
+        "reading": "ともだちにてがみをかきます。",
+        "translation": "给朋友写信。",
+        "highlight": ""
+      }
+    ],
+    "connection": "人＋に＋传递或交流动词",
+    "explanation": "标出接收者或面对的对象。",
+    "note": "传递的物品一般用を。",
+    "related": "と常表示双方共同参与。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-020",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "交通工具",
+        "translation": "乘坐"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "バスに乗る。",
+        "reading": "バスにのる。",
+        "translation": "坐公交。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "駅で電車に乗ります。",
+        "reading": "えきででんしゃにのります。",
+        "translation": "在车站上电车。",
+        "highlight": ""
+      }
+    ],
+    "connection": "交通工具＋に＋乗る",
+    "explanation": "表示登上某种交通工具。",
+    "note": "上车地点用で。",
+    "related": "下车用を降りる。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-021",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "时间段",
+        "translation": "频率"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一日に二回。",
+        "reading": "いちにちににかい。",
+        "translation": "一天两次。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "週に一回泳ぎます。",
+        "reading": "しゅうにいっかいおよぎます。",
+        "translation": "每周游一次泳。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间段＋に＋次数",
+    "explanation": "用时间段作计算频率的单位。",
+    "note": "一日在这里读いちにち。",
+    "related": "毎日强调每天都做。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-022",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "活动名词",
+        "translation": "移动目的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "買い物に行く。",
+        "reading": "かいものにいく。",
+        "translation": "去购物。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "弟は旅行に行きます。",
+        "reading": "おとうとはりょこうにいきます。",
+        "translation": "弟弟去旅行。",
+        "highlight": ""
+      }
+    ],
+    "connection": "活动名词＋に＋行く／来る",
+    "explanation": "表明出行的目的。",
+    "note": "可接買い物、旅行等活动名词。",
+    "related": "动词表示目的时先去ます再接に。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-023",
+    "word": "～へ",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "朝……去"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本へ行く。",
+        "reading": "にほんへいく。",
+        "translation": "去日本。",
+        "highlight": "へ"
+      },
+      {
+        "phrase": "こちらへどうぞ。",
+        "reading": "こちらへどうぞ。",
+        "translation": "请往这边走。",
+        "highlight": ""
+      }
+    ],
+    "connection": "方向或目的地＋へ",
+    "explanation": "表示移动的方向。",
+    "note": "作助词时读え。",
+    "related": "に也能表示目的地。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-024",
+    "word": "～で",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "动作场所"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家で読む。",
+        "reading": "いえでよむ。",
+        "translation": "在家读。",
+        "highlight": "で"
+      },
+      {
+        "phrase": "図書館で勉強します。",
+        "reading": "としょかんでべんきょうします。",
+        "translation": "在图书馆学习。",
+        "highlight": ""
+      }
+    ],
+    "connection": "地点＋で＋动作动词",
+    "explanation": "说明活动在哪里进行。",
+    "note": "举办活动的地点也用で。",
+    "related": "单纯存在用に。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-025",
+    "word": "～で",
+    "translations": [
+      {
+        "type": "工具",
+        "translation": "手段、方式"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "箸で食べる。",
+        "reading": "はしでたべる。",
+        "translation": "用筷子吃。",
+        "highlight": "で"
+      },
+      {
+        "phrase": "バスで学校へ行きます。",
+        "reading": "バスでがっこうへいきます。",
+        "translation": "坐公交去学校。",
+        "highlight": ""
+      }
+    ],
+    "connection": "工具、语言或交通工具＋で",
+    "explanation": "表示借助什么完成动作。",
+    "note": "说日语可以说日本語で話す。",
+    "related": "に乗る强调乘上。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-026",
+    "word": "～で",
+    "translations": [
+      {
+        "type": "人数",
+        "translation": "一起、独自"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "一人で行く。",
+        "reading": "ひとりでいく。",
+        "translation": "独自去。",
+        "highlight": "で"
+      },
+      {
+        "phrase": "家族みんなで食べます。",
+        "reading": "かぞくみんなでたべます。",
+        "translation": "全家一起吃。",
+        "highlight": ""
+      }
+    ],
+    "connection": "人数或群体＋で",
+    "explanation": "说明参与者的规模。",
+    "note": "一人、二人读ひとり、ふたり。",
+    "related": "と指出具体同行者。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-027",
+    "word": "～と",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "并列列举"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "パンと卵。",
+        "reading": "パンとたまご。",
+        "translation": "面包和蛋。",
+        "highlight": "と"
+      },
+      {
+        "phrase": "犬と猫がいます。",
+        "reading": "いぬとねこがいます。",
+        "translation": "有狗和猫。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋と＋名词",
+    "explanation": "把所列项目作为一组。",
+    "note": "最后一个名词后通常省略と。",
+    "related": "や表示举例。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-028",
+    "word": "～と",
+    "translations": [
+      {
+        "type": "人",
+        "translation": "和……一起"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "友達と遊ぶ。",
+        "reading": "ともだちとあそぶ。",
+        "translation": "和朋友玩。",
+        "highlight": "と"
+      },
+      {
+        "phrase": "妹と買い物に行きます。",
+        "reading": "いもうととかいものにいきます。",
+        "translation": "和妹妹去购物。",
+        "highlight": ""
+      }
+    ],
+    "connection": "人＋と＋动作动词",
+    "explanation": "表明共同参与的人。",
+    "note": "可以加一緒に加强一起的意思。",
+    "related": "に可标出单向动作的对象。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-029",
+    "word": "～や",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "举例列举"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本や雑誌。",
+        "reading": "ほんやざっし。",
+        "translation": "书和杂志等。",
+        "highlight": "や"
+      },
+      {
+        "phrase": "机に紙や鉛筆があります。",
+        "reading": "つくえにかみやえんぴつがあります。",
+        "translation": "桌上有纸、铅笔等。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋や＋名词（＋など）",
+    "explanation": "从同类事物中举几个例子。",
+    "note": "暗示还有其他项目。",
+    "related": "と常用于完整列举。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-030",
+    "word": "～など",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "……等等"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "果物などを買う。",
+        "reading": "くだものなどをかう。",
+        "translation": "买水果等。",
+        "highlight": "など"
+      },
+      {
+        "phrase": "本や雑誌などを読みます。",
+        "reading": "ほんやざっしなどをよみます。",
+        "translation": "读书和杂志等。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词（＋や＋名词）＋など",
+    "explanation": "收束举例，保留其他可能。",
+    "note": "后面可再接を、が等。",
+    "related": "や把例子连在一起。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-031",
+    "word": "～も",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "也、同样"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私も行く。",
+        "reading": "わたしもいく。",
+        "translation": "我也去。",
+        "highlight": "も"
+      },
+      {
+        "phrase": "妹も学生です。",
+        "reading": "いもうともがくせいです。",
+        "translation": "妹妹也是学生。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋も",
+    "explanation": "把前面成立的情况扩展到另一对象。",
+    "note": "通常替代は、が、を。",
+    "related": "は可用于对比。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-032",
+    "word": "～も～も",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "两者都"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "犬も猫も好き。",
+        "reading": "いぬもねこもすき。",
+        "translation": "猫狗都喜欢。",
+        "highlight": "も",
+        "alsoHighlight": [
+          "も"
+        ]
+      },
+      {
+        "phrase": "父も母も元気です。",
+        "reading": "ちちもははもげんきです。",
+        "translation": "父母都很健康。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋も＋名词＋も",
+    "explanation": "列出的各项都符合后面的判断。",
+    "note": "配否定表示都不。",
+    "related": "か表示选择其一。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-033",
+    "word": "～の",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "所属关系"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "私の本。",
+        "reading": "わたしのほん。",
+        "translation": "我的书。",
+        "highlight": "の"
+      },
+      {
+        "phrase": "これは姉のかばんです。",
+        "reading": "これはあねのかばんです。",
+        "translation": "这是姐姐的包。",
+        "highlight": ""
+      }
+    ],
+    "connection": "所有者＋の＋名词",
+    "explanation": "把拥有者放在物品前。",
+    "note": "中文的“的”有时可省，日语需保留の。",
+    "related": "后面的物品已知时可省略。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-034",
+    "word": "～の",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "类别、属性"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語の本。",
+        "reading": "にほんごのほん。",
+        "translation": "日语书。",
+        "highlight": "の"
+      },
+      {
+        "phrase": "木の机を買いました。",
+        "reading": "きのつくえをかいました。",
+        "translation": "买了木桌。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋の＋名词",
+    "explanation": "前项说明后项的内容、材质或类别。",
+    "note": "注意修饰语在前。",
+    "related": "な形修饰名词通常用な。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-035",
+    "word": "～の",
+    "translations": [
+      {
+        "type": "修饰语",
+        "translation": "代替名词"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "赤いのがいい。",
+        "reading": "あかいのがいい。",
+        "translation": "要红的。",
+        "highlight": "の"
+      },
+      {
+        "phrase": "これは私のです。",
+        "reading": "これはわたしのです。",
+        "translation": "这是我的。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形＋の；な形词干＋なの；名词＋の",
+    "explanation": "用の代替双方都知道的物品。",
+    "note": "不能随意代替人的称谓。",
+    "related": "もの也可以指物品。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-036",
+    "word": "～から",
+    "translations": [
+      {
+        "type": "时间・地点",
+        "translation": "从……开始"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "九時からです。",
+        "reading": "くじからです。",
+        "translation": "九点开始。",
+        "highlight": "から"
+      },
+      {
+        "phrase": "駅から歩きます。",
+        "reading": "えきからあるきます。",
+        "translation": "从车站步行。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间或地点＋から",
+    "explanation": "标明起点。",
+    "note": "可以单独使用。",
+    "related": "まで表示终点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-037",
+    "word": "～まで",
+    "translations": [
+      {
+        "type": "时间・地点",
+        "translation": "一直到……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "五時まで働く。",
+        "reading": "ごじまではたらく。",
+        "translation": "工作到五点。",
+        "highlight": "まで"
+      },
+      {
+        "phrase": "駅まで歩きます。",
+        "reading": "えきまであるきます。",
+        "translation": "走到车站。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间或地点＋まで",
+    "explanation": "标明动作持续或移动的终点。",
+    "note": "常与から搭配。",
+    "related": "までに强调截止期限。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-038",
+    "word": "～か",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "二选一"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お茶か水。",
+        "reading": "おちゃかみず。",
+        "translation": "茶或水。",
+        "highlight": "か"
+      },
+      {
+        "phrase": "土曜日か日曜日に行く。",
+        "reading": "どようびかにちようびにいく。",
+        "translation": "周六或周日去。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋か＋名词",
+    "explanation": "从备选项中选择一个。",
+    "note": "后面可以接共同的助词。",
+    "related": "句末か表示疑问。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-039",
+    "word": "～だけ",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "只有、仅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水だけ飲む。",
+        "reading": "みずだけのむ。",
+        "translation": "只喝水。",
+        "highlight": "だけ"
+      },
+      {
+        "phrase": "一つだけください。",
+        "reading": "ひとつだけください。",
+        "translation": "只要一个。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或数量＋だけ",
+    "explanation": "限定范围或数量。",
+    "note": "后面可以接肯定句。",
+    "related": "しか后面必须有否定。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-040",
+    "word": "～しか～ない",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "只有、仅"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水しかない。",
+        "reading": "みずしかない。",
+        "translation": "只有水。",
+        "highlight": "しか",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "百円しかありません。",
+        "reading": "ひゃくえんしかありません。",
+        "translation": "只有一百日元。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或数量＋しか＋否定",
+    "explanation": "强调除此之外再没有别的，常带嫌少的语气。",
+    "note": "中文通常译成肯定。",
+    "related": "だけ语气较中性。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-041",
+    "word": "～ごろ",
+    "translations": [
+      {
+        "type": "时间",
+        "translation": "……点左右"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "六時ごろ帰る。",
+        "reading": "ろくじごろかえる。",
+        "translation": "六点左右回。",
+        "highlight": "ごろ"
+      },
+      {
+        "phrase": "昼ごろ電話します。",
+        "reading": "ひるごろでんわします。",
+        "translation": "中午左右打电话。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间点＋ごろ",
+    "explanation": "表示大概的时刻。",
+    "note": "后面可以接に。",
+    "related": "くらい常估计时长。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-042",
+    "word": "～くらい",
+    "translations": [
+      {
+        "type": "数量",
+        "translation": "大约"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "十分くらい待つ。",
+        "reading": "じゅっぷんくらいまつ。",
+        "translation": "等约十分钟。",
+        "highlight": "くらい"
+      },
+      {
+        "phrase": "りんごを三つくらい買った。",
+        "reading": "りんごをみっつくらいかった。",
+        "translation": "买了约三个苹果。",
+        "highlight": ""
+      }
+    ],
+    "connection": "数量或时长＋くらい／ぐらい",
+    "explanation": "估计数量或持续时间。",
+    "note": "两种读法都常用。",
+    "related": "ごろ常接时刻。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-043",
+    "word": "～ます",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "礼貌地叙述"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝走ります。",
+        "reading": "まいあさはしります。",
+        "translation": "每早跑步。",
+        "highlight": "ます"
+      },
+      {
+        "phrase": "明日、学校に行きます。",
+        "reading": "あした、がっこうにいきます。",
+        "translation": "明天去学校。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词连用形＋ます",
+    "explanation": "礼貌地表达习惯或将来的动作。",
+    "note": "具体时间靠语境判断。",
+    "related": "普通体一般用辞书形。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-044",
+    "word": "～ません",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "不做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "今日は行きません。",
+        "reading": "きょうはいきません。",
+        "translation": "今天不去。",
+        "highlight": "ません"
+      },
+      {
+        "phrase": "お酒は飲みません。",
+        "reading": "おさけはのみません。",
+        "translation": "不喝酒。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ません",
+    "explanation": "表示现在或将来的否定。",
+    "note": "用于礼貌对话。",
+    "related": "普通体用ない形。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-045",
+    "word": "～ました",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "做了……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本を読みました。",
+        "reading": "ほんをよみました。",
+        "translation": "读了书。",
+        "highlight": "ました"
+      },
+      {
+        "phrase": "昨日、友達に会いました。",
+        "reading": "きのう、ともだちにあいました。",
+        "translation": "昨天见了朋友。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ました",
+    "explanation": "表示动作已经发生。",
+    "note": "可以只说结果不说时间。",
+    "related": "普通体用た形。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-046",
+    "word": "～ませんでした",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "没做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寝ませんでした。",
+        "reading": "ねませんでした。",
+        "translation": "没睡。",
+        "highlight": "ませんでした"
+      },
+      {
+        "phrase": "昨日は出かけませんでした。",
+        "reading": "きのうはでかけませんでした。",
+        "translation": "昨天没出门。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ませんでした",
+    "explanation": "礼貌地否定过去的动作。",
+    "note": "过去标记放在最后。",
+    "related": "普通体用なかった。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-047",
+    "word": "～ない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "不做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "肉を食べない。",
+        "reading": "にくをたべない。",
+        "translation": "不吃肉。",
+        "highlight": "ない"
+      },
+      {
+        "phrase": "明日は学校に行かない。",
+        "reading": "あしたはがっこうにいかない。",
+        "translation": "明天不去学校。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词ない形作谓语",
+    "explanation": "表示普通体的非过去否定。",
+    "note": "ある的否定是ない。",
+    "related": "ません更礼貌。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-048",
+    "word": "～た",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "做了……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ご飯を食べた。",
+        "reading": "ごはんをたべた。",
+        "translation": "吃了饭。",
+        "highlight": "た"
+      },
+      {
+        "phrase": "昨日、海で泳いだ。",
+        "reading": "きのう、うみでおよいだ。",
+        "translation": "昨天在海里游泳了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词た形作谓语",
+    "explanation": "说明动作发生在过去或已经完成。",
+    "note": "部分动词以だ结尾。",
+    "related": "礼貌体用ました。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-049",
+    "word": "～なかった",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "没有做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨は降らなかった。",
+        "reading": "あめはふらなかった。",
+        "translation": "没下雨。",
+        "highlight": "なかった"
+      },
+      {
+        "phrase": "朝ご飯を食べなかった。",
+        "reading": "あさごはんをたべなかった。",
+        "translation": "没吃早饭。",
+        "highlight": ""
+      }
+    ],
+    "connection": "ない形的ない换成なかった",
+    "explanation": "表示普通体的过去否定。",
+    "note": "ない按い形变化。",
+    "related": "礼貌体用ませんでした。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-050",
+    "word": "～ましょう",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "一起……吧"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "帰りましょう。",
+        "reading": "かえりましょう。",
+        "translation": "回去吧。",
+        "highlight": "ましょう"
+      },
+      {
+        "phrase": "一緒に昼ご飯を食べましょう。",
+        "reading": "いっしょにひるごはんをたべましょう。",
+        "translation": "一起吃午饭吧。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ましょう",
+    "explanation": "提议共同做某事。",
+    "note": "对方已表示同意时也可用。",
+    "related": "ませんか给对方更多选择。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-051",
+    "word": "～ませんか",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "要不要……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お茶を飲みませんか。",
+        "reading": "おちゃをのみませんか。",
+        "translation": "喝茶吗？",
+        "highlight": "ませんか"
+      },
+      {
+        "phrase": "一緒に映画を見ませんか。",
+        "reading": "いっしょにえいがをみませんか。",
+        "translation": "一起看电影吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ませんか",
+    "explanation": "用否定疑问形式礼貌邀请。",
+    "note": "接受时可答いいですね。",
+    "related": "ましょう更直接。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-052",
+    "word": "～ましょうか",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "要我……吗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "持ちましょうか。",
+        "reading": "もちましょうか。",
+        "translation": "我来拿吗？",
+        "highlight": "ましょうか"
+      },
+      {
+        "phrase": "窓を開けましょうか。",
+        "reading": "まどをあけましょうか。",
+        "translation": "我来开窗吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成ましょうか",
+    "explanation": "主动提出为对方做事。",
+    "note": "结合语境判断是帮忙还是商量。",
+    "related": "てください是请对方做。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-053",
+    "word": "～ましょうか",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "商量安排"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "何を食べましょうか。",
+        "reading": "なにをたべましょうか。",
+        "translation": "吃什么呢？",
+        "highlight": "ましょうか"
+      },
+      {
+        "phrase": "どこで会いましょうか。",
+        "reading": "どこであいましょうか。",
+        "translation": "我们在哪儿见呢？",
+        "highlight": ""
+      }
+    ],
+    "connection": "疑问词＋动词去ます＋ましょうか",
+    "explanation": "邀请对方一起决定行动。",
+    "note": "常用于商量时间或地点。",
+    "related": "ましょう可直接提出建议。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-054",
+    "word": "～たい",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "想做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寿司を食べたい。",
+        "reading": "すしをたべたい。",
+        "translation": "想吃寿司。",
+        "highlight": "たい"
+      },
+      {
+        "phrase": "日本へ行きたいです。",
+        "reading": "にほんへいきたいです。",
+        "translation": "想去日本。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成たい",
+    "explanation": "表达说话人的愿望，也可询问对方。",
+    "note": "例如，買います变为買いたい。たい像い形一样变化。",
+    "related": "欲しい表示想要某物。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-055",
+    "word": "～たくない",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "不想做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まだ寝たくない。",
+        "reading": "まだねたくない。",
+        "translation": "还不想睡。",
+        "highlight": "たくない"
+      },
+      {
+        "phrase": "今日は何もしたくない。",
+        "reading": "きょうはなにもしたくない。",
+        "translation": "今天什么都不想做。",
+        "highlight": ""
+      }
+    ],
+    "connection": "把ます换成たくない",
+    "explanation": "表明没有做某事的意愿。",
+    "note": "礼貌表达可加です。",
+    "related": "ない只是一般否定。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-056",
+    "word": "～が欲しい",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "想要……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水が欲しい。",
+        "reading": "みずがほしい。",
+        "translation": "想要水。",
+        "highlight": "が欲しい"
+      },
+      {
+        "phrase": "新しい靴が欲しいです。",
+        "reading": "あたらしいくつがほしいです。",
+        "translation": "想要新鞋。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋が＋欲しい",
+    "explanation": "表示希望拥有某物。",
+    "note": "描述他人愿望要结合语境。",
+    "related": "想做动作时用たい。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-057",
+    "word": "～て",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "依次做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "起きて顔を洗う。",
+        "reading": "おきてかおをあらう。",
+        "translation": "起床洗脸。",
+        "highlight": "て"
+      },
+      {
+        "phrase": "駅に行って電車に乗る。",
+        "reading": "えきにいってでんしゃにのる。",
+        "translation": "去车站坐电车。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋后续动作",
+    "explanation": "连接先后发生的动作。",
+    "note": "时态由最后一个谓语决定。",
+    "related": "てから更强调先后。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-058",
+    "word": "～て",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "方式、状态"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "歩いて行く。",
+        "reading": "あるいていく。",
+        "translation": "走着去。",
+        "highlight": "て"
+      },
+      {
+        "phrase": "傘を持って出かける。",
+        "reading": "かさをもってでかける。",
+        "translation": "带着伞出门。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋主要动作",
+    "explanation": "前项说明做后项时的方式或伴随状态。",
+    "note": "不一定能译为“然后”。",
+    "related": "で也可以标明工具。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-059",
+    "word": "～てから",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "……之后"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べてから寝る。",
+        "reading": "たべてからねる。",
+        "translation": "吃完再睡。",
+        "highlight": "てから"
+      },
+      {
+        "phrase": "手を洗ってから食べます。",
+        "reading": "てをあらってからたべます。",
+        "translation": "洗完手再吃。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋から＋后项",
+    "explanation": "明确做完前项才做后项。",
+    "note": "て形已包含て或で。",
+    "related": "た後で也表示先后。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-060",
+    "word": "～ている",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "正在……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本を読んでいる。",
+        "reading": "ほんをよんでいる。",
+        "translation": "正在读书。",
+        "highlight": "でいる"
+      },
+      {
+        "phrase": "今、雨が降っています。",
+        "reading": "いま、あめがふっています。",
+        "translation": "现在正在下雨。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋いる",
+    "explanation": "表示动作正在进行。",
+    "note": "浊音结尾保留で。",
+    "related": "ます本身不专门表示进行。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-061",
+    "word": "～ている",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "结果持续"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "窓が開いている。",
+        "reading": "まどがあいている。",
+        "translation": "窗开着。",
+        "highlight": "ている"
+      },
+      {
+        "phrase": "田中さんは結婚しています。",
+        "reading": "たなかさんはけっこんしています。",
+        "translation": "田中已经结婚了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "表示变化的动词て形＋いる",
+    "explanation": "表示变化完成后的状态仍然存在。",
+    "note": "開いている在这里读あいている。",
+    "related": "開いた侧重打开这一变化。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-062",
+    "word": "～ている",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "长期习惯"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "毎朝走っている。",
+        "reading": "まいあさはしっている。",
+        "translation": "每早跑步。",
+        "highlight": "ている"
+      },
+      {
+        "phrase": "毎日、日本語を勉強しています。",
+        "reading": "まいにち、にほんごをべんきょうしています。",
+        "translation": "每天都学日语。",
+        "highlight": ""
+      }
+    ],
+    "connection": "频率词＋动词て形＋いる",
+    "explanation": "表示一段时期内反复做某事。",
+    "note": "常与毎日等频率词搭配。",
+    "related": "今加动作动词常表示正在做。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-063",
+    "word": "～てください",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "请……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見てください。",
+        "reading": "みてください。",
+        "translation": "请看。",
+        "highlight": "てください"
+      },
+      {
+        "phrase": "ここに名前を書いてください。",
+        "reading": "ここになまえをかいてください。",
+        "translation": "请在这里写名字。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋ください",
+    "explanation": "礼貌地请求对方做某事。",
+    "note": "对上级提出请求时可更委婉。",
+    "related": "ないでください表示请勿。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-064",
+    "word": "～ないでください",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "请不要……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "走らないでください。",
+        "reading": "はしらないでください。",
+        "translation": "请别跑。",
+        "highlight": "ないでください"
+      },
+      {
+        "phrase": "ここで写真を撮らないでください。",
+        "reading": "ここでしゃしんをとらないでください。",
+        "translation": "请勿在这里拍照。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词ない形＋でください",
+    "explanation": "请求对方避免某个动作。",
+    "note": "不要重复添加ない。",
+    "related": "てはいけない更像规定。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-065",
+    "word": "～てもいい",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "可以……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "座ってもいい。",
+        "reading": "すわってもいい。",
+        "translation": "可以坐。",
+        "highlight": "てもいい"
+      },
+      {
+        "phrase": "ここで写真を撮ってもいいです。",
+        "reading": "ここでしゃしんをとってもいいです。",
+        "translation": "可以在这里拍照。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋もいい；い形去い＋くてもいい；な形词干或名词＋でもいい",
+    "explanation": "表示许可或某种情况也可以接受。",
+    "note": "口语中有时省略も。",
+    "related": "てもいいですか用于征求许可。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-066",
+    "word": "～てもいいですか",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "可以……吗"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "見てもいいですか。",
+        "reading": "みてもいいですか。",
+        "translation": "能看吗？",
+        "highlight": "てもいいですか"
+      },
+      {
+        "phrase": "この本を借りてもいいですか。",
+        "reading": "このほんをかりてもいいですか。",
+        "translation": "可以借这本书吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋もいいですか",
+    "explanation": "询问对方是否允许自己做某事。",
+    "note": "可以回答はい、どうぞ。",
+    "related": "ませんか常用于邀请。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-067",
+    "word": "～てはいけない",
+    "translations": [
+      {
+        "type": "て形",
+        "translation": "禁止……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "入ってはいけない。",
+        "reading": "はいってはいけない。",
+        "translation": "禁止入内。",
+        "highlight": "てはいけない"
+      },
+      {
+        "phrase": "ここで泳いではいけません。",
+        "reading": "ここでおよいではいけません。",
+        "translation": "这里禁止游泳。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词て形＋はいけない",
+    "explanation": "表示规则或明确禁止。",
+    "note": "口语中ては可缩为ちゃ。",
+    "related": "ないでください偏向请求。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-068",
+    "word": "～なくてもいい",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "不必……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "来なくてもいい。",
+        "reading": "こなくてもいい。",
+        "translation": "不必来。",
+        "highlight": "なくてもいい"
+      },
+      {
+        "phrase": "明日は早く起きなくてもいい。",
+        "reading": "あしたははやくおきなくてもいい。",
+        "translation": "明天不必早起。",
+        "highlight": ""
+      }
+    ],
+    "connection": "ない形的ない换成なくてもいい",
+    "explanation": "解除义务，做不做均可。",
+    "note": "留意否定落在动作上。",
+    "related": "てはいけない表示不允许做。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-069",
+    "word": "～なければならない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "必须……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行かなければならない。",
+        "reading": "いかなければならない。",
+        "translation": "得去。",
+        "highlight": "なければならない"
+      },
+      {
+        "phrase": "薬を飲まなければなりません。",
+        "reading": "くすりをのまなければなりません。",
+        "translation": "必须吃药。",
+        "highlight": ""
+      }
+    ],
+    "connection": "ない形的ない换成なければならない",
+    "explanation": "表示按规则或情况必须做。",
+    "note": "双重否定表达义务。",
+    "related": "なくてはいけない含义相近。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-070",
+    "word": "～なくてはいけない",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "必须……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寝なくてはいけない。",
+        "reading": "ねなくてはいけない。",
+        "translation": "得睡了。",
+        "highlight": "なくてはいけない"
+      },
+      {
+        "phrase": "もう帰らなくてはいけません。",
+        "reading": "もうかえらなくてはいけません。",
+        "translation": "现在得回去了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "ない形的ない换成なくてはいけない",
+    "explanation": "表明有必要采取某个行动。",
+    "note": "口语中なくては常缩为なくちゃ。",
+    "related": "なくてもいい表示没必要。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-071",
+    "word": "～ないで",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "不……就……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べないで寝た。",
+        "reading": "たべないでねた。",
+        "translation": "没吃就睡了。",
+        "highlight": "ないで"
+      },
+      {
+        "phrase": "傘を持たないで出かけた。",
+        "reading": "かさをもたないででかけた。",
+        "translation": "没带伞就出门了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词ない形＋で＋后项",
+    "explanation": "在没有做前项的情况下做后项。",
+    "note": "前后通常是同一个动作主体。",
+    "related": "なくて常说明原因。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-072",
+    "word": "～たことがある",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "曾经……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "海に行ったことがある。",
+        "reading": "うみにいったことがある。",
+        "translation": "去过海边。",
+        "highlight": "たことがある"
+      },
+      {
+        "phrase": "この本を読んだことがあります。",
+        "reading": "このほんをよんだことがあります。",
+        "translation": "读过这本书。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词た形＋ことがある",
+    "explanation": "表示过去有过某种经历。",
+    "note": "具体某天的单次事件通常用た。",
+    "related": "辞书形＋ことがある表示有时会做。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-073",
+    "word": "～たり～たりする",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "列举动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読んだり書いたりする。",
+        "reading": "よんだりかいたりする。",
+        "translation": "读读写写。",
+        "highlight": "だり",
+        "alsoHighlight": [
+          "たりする"
+        ]
+      },
+      {
+        "phrase": "日曜は寝たりテレビを見たりします。",
+        "reading": "にちようはねたりテレビをみたりします。",
+        "translation": "周日睡觉、看电视等。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词た形＋り、动词た形＋り＋する",
+    "explanation": "列举代表性活动，不要求有先后顺序。",
+    "note": "时态落在最后的する上。",
+    "related": "て形可以按顺序叙述。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-074",
+    "word": "～たほうがいい",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "最好……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "早く寝たほうがいい。",
+        "reading": "はやくねたほうがいい。",
+        "translation": "最好早睡。",
+        "highlight": "たほうがいい"
+      },
+      {
+        "phrase": "病院へ行ったほうがいいですよ。",
+        "reading": "びょういんへいったほうがいいですよ。",
+        "translation": "最好去医院看看。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词た形＋ほうがいい",
+    "explanation": "根据情况向对方提出建议。",
+    "note": "这里的た不指过去。",
+    "related": "ないほうがいい表示劝阻。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-075",
+    "word": "～ないほうがいい",
+    "translations": [
+      {
+        "type": "ない形",
+        "translation": "最好别……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行かないほうがいい。",
+        "reading": "いかないほうがいい。",
+        "translation": "最好别去。",
+        "highlight": "ないほうがいい"
+      },
+      {
+        "phrase": "夜はコーヒーを飲まないほうがいい。",
+        "reading": "よるはコーヒーをのまないほうがいい。",
+        "translation": "晚上最好别喝咖啡。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词ない形＋ほうがいい",
+    "explanation": "建议对方避免某个动作。",
+    "note": "比明确禁止更柔和。",
+    "related": "てはいけない表示禁止。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-076",
+    "word": "～ことができる",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "能够……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泳ぐことができる。",
+        "reading": "およぐことができる。",
+        "translation": "会游泳。",
+        "highlight": "ことができる"
+      },
+      {
+        "phrase": "ここで切符を買うことができます。",
+        "reading": "ここできっぷをかうことができます。",
+        "translation": "这里能买票。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词辞书形＋ことができる",
+    "explanation": "表示能力或客观条件允许。",
+    "note": "前面不能直接接ます形。",
+    "related": "泳げる是对应的可能形。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-077",
+    "word": "～こと",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "动作名词化"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "歌うことが趣味だ。",
+        "reading": "うたうことがしゅみだ。",
+        "translation": "爱好是唱歌。",
+        "highlight": "こと"
+      },
+      {
+        "phrase": "日本語を話すことは楽しい。",
+        "reading": "にほんごをはなすことはたのしい。",
+        "translation": "说日语很有趣。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词辞书形＋こと",
+    "explanation": "把一项动作当作抽象的事情来谈。",
+    "note": "常用于介绍爱好。",
+    "related": "の也能把动作名词化。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-078",
+    "word": "～のが好き",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "喜欢做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "歌うのが好き。",
+        "reading": "うたうのがすき。",
+        "translation": "喜欢唱歌。",
+        "highlight": "のが好き"
+      },
+      {
+        "phrase": "私は本を読むのが好きです。",
+        "reading": "わたしはほんをよむのがすきです。",
+        "translation": "我喜欢看书。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词辞书形＋のが好き",
+    "explanation": "用の把动作变为喜好的对象。",
+    "note": "礼貌说法加です。",
+    "related": "名词可直接接が好き。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-079",
+    "word": "～前に",
+    "translations": [
+      {
+        "type": "辞书形",
+        "translation": "在……前"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寝る前に読む。",
+        "reading": "ねるまえによむ。",
+        "translation": "睡前读书。",
+        "highlight": "前に"
+      },
+      {
+        "phrase": "食事の前に手を洗います。",
+        "reading": "しょくじのまえにてをあらいます。",
+        "translation": "吃饭前洗手。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词辞书形＋前に；名词＋の前に",
+    "explanation": "前项尚未发生时先做后项。",
+    "note": "即使后项是过去，前面仍用辞书形。",
+    "related": "後で表示之后。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-080",
+    "word": "～後で",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "在……后"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べた後で歩く。",
+        "reading": "たべたあとであるく。",
+        "translation": "饭后散步。",
+        "highlight": "後で"
+      },
+      {
+        "phrase": "授業の後で会いましょう。",
+        "reading": "じゅぎょうのあとであいましょう。",
+        "translation": "下课后见吧。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词た形＋後で；名词＋の後で",
+    "explanation": "前项完成后再发生后项。",
+    "note": "後で读あとで。",
+    "related": "てから更强调先完成第一步。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-081",
+    "word": "～とき",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "……的时候"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暇なときに読む。",
+        "reading": "ひまなときによむ。",
+        "translation": "有空时读。",
+        "highlight": "とき"
+      },
+      {
+        "phrase": "子供のとき、よく泳ぎました。",
+        "reading": "こどものとき、よくおよぎました。",
+        "translation": "小时候常游泳。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词普通形／い形＋とき；な形＋な／名词＋の＋とき",
+    "explanation": "说明后项发生的时间或情境。",
+    "note": "动词辞书形和た形可区分先后。",
+    "related": "前に明确指在此之前。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-082",
+    "word": "～ながら",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "一边……一边"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "歩きながら話す。",
+        "reading": "あるきながらはなす。",
+        "translation": "边走边聊。",
+        "highlight": "ながら"
+      },
+      {
+        "phrase": "音楽を聞きながら勉強する。",
+        "reading": "おんがくをききながらべんきょうする。",
+        "translation": "边听音乐边学习。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词去ます＋ながら＋主要动作",
+    "explanation": "同一个人同时做两个动作。",
+    "note": "后项是主要动作。",
+    "related": "てから强调先后。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-083",
+    "word": "～ください",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "请给我……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水をください。",
+        "reading": "みずをください。",
+        "translation": "请给我水。",
+        "highlight": "ください"
+      },
+      {
+        "phrase": "これを二つください。",
+        "reading": "これをふたつください。",
+        "translation": "这个请给我两个。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋を（＋数量）＋ください",
+    "explanation": "向对方索取物品或点餐。",
+    "note": "数量放在ください前。",
+    "related": "てください请求对方做事。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-084",
+    "word": "～がある",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "有（物品）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本がある。",
+        "reading": "ほんがある。",
+        "translation": "有书。",
+        "highlight": "がある"
+      },
+      {
+        "phrase": "机の上に時計があります。",
+        "reading": "つくえのうえにとけいがあります。",
+        "translation": "桌上有钟。",
+        "highlight": ""
+      }
+    ],
+    "connection": "地点＋に＋事物＋がある",
+    "explanation": "表示无生命物体或植物存在。",
+    "note": "否定是ない。",
+    "related": "人和动物用いる。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-085",
+    "word": "～がいる",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "有（人或动物）"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫がいる。",
+        "reading": "ねこがいる。",
+        "translation": "有猫。",
+        "highlight": "がいる"
+      },
+      {
+        "phrase": "公園に子供がいます。",
+        "reading": "こうえんにこどもがいます。",
+        "translation": "公园里有孩子。",
+        "highlight": ""
+      }
+    ],
+    "connection": "地点＋に＋人或动物＋がいる",
+    "explanation": "表示人或动物存在。",
+    "note": "否定是いない。",
+    "related": "物品和植物用ある。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-086",
+    "word": "～がある",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "安排、活动"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日は試験がある。",
+        "reading": "あしたはしけんがある。",
+        "translation": "明天考试。",
+        "highlight": "がある"
+      },
+      {
+        "phrase": "学校で会議があります。",
+        "reading": "がっこうでかいぎがあります。",
+        "translation": "学校有会议。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间或地点＋活动名词＋がある",
+    "explanation": "说明活动举办或已有安排。",
+    "note": "活动场所通常用で。",
+    "related": "物品存在的地点用に。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-087",
+    "word": "～にある",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "位于……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅は北にある。",
+        "reading": "えきはきたにある。",
+        "translation": "车站在北边。",
+        "highlight": "にある"
+      },
+      {
+        "phrase": "鍵は机の上にあります。",
+        "reading": "かぎはつくえのうえにあります。",
+        "translation": "钥匙在桌上。",
+        "highlight": ""
+      }
+    ],
+    "connection": "物品＋は＋地点＋にある",
+    "explanation": "回答某物在哪里。",
+    "note": "主题是已知的物品。",
+    "related": "地点に物がある回答那里有什么。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-088",
+    "word": "～にいる",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "在……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "家にいる。",
+        "reading": "いえにいる。",
+        "translation": "在家。",
+        "highlight": "にいる"
+      },
+      {
+        "phrase": "先生は教室にいます。",
+        "reading": "せんせいはきょうしつにいます。",
+        "translation": "老师在教室。",
+        "highlight": ""
+      }
+    ],
+    "connection": "人或动物＋は＋地点＋にいる",
+    "explanation": "说明某人或动物所在的位置。",
+    "note": "否定用いない。",
+    "related": "动作发生地用で。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-089",
+    "word": "～になる",
+    "translations": [
+      {
+        "type": "名词・な形",
+        "translation": "变成……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "医者になる。",
+        "reading": "いしゃになる。",
+        "translation": "成为医生。",
+        "highlight": "になる"
+      },
+      {
+        "phrase": "町が静かになった。",
+        "reading": "まちがしずかになった。",
+        "translation": "城里变安静了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋になる",
+    "explanation": "表示身份或状态发生变化。",
+    "note": "变成某种职业也用此句型。",
+    "related": "にする强调人为选择或改变。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-090",
+    "word": "～くなる",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "变得……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寒くなる。",
+        "reading": "さむくなる。",
+        "translation": "变冷。",
+        "highlight": "くなる"
+      },
+      {
+        "phrase": "空が暗くなりました。",
+        "reading": "そらがくらくなりました。",
+        "translation": "天变暗了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋くなる",
+    "explanation": "表示性质发生变化。",
+    "note": "いい变成よくなる。",
+    "related": "な形词干接になる。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-091",
+    "word": "～にする",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "选定……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "お茶にする。",
+        "reading": "おちゃにする。",
+        "translation": "我要茶。",
+        "highlight": "にする"
+      },
+      {
+        "phrase": "昼ご飯はそばにします。",
+        "reading": "ひるごはんはそばにします。",
+        "translation": "午饭就吃荞麦面。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋にする",
+    "explanation": "从可选项里作出决定。",
+    "note": "点餐时很常用。",
+    "related": "になる侧重结果。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-092",
+    "word": "～くする",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "使……变得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "音を小さくする。",
+        "reading": "おとをちいさくする。",
+        "translation": "调低音量。",
+        "highlight": "くする"
+      },
+      {
+        "phrase": "部屋を明るくしてください。",
+        "reading": "へやをあかるくしてください。",
+        "translation": "请把房间弄亮些。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋くする",
+    "explanation": "人为改变某种性质。",
+    "note": "改变的对象用を。",
+    "related": "くなる强调自然变化。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-093",
+    "word": "～にする",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "使……变得"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "部屋をきれいにする。",
+        "reading": "へやをきれいにする。",
+        "translation": "打扫房间。",
+        "highlight": "にする"
+      },
+      {
+        "phrase": "教室を静かにしてください。",
+        "reading": "きょうしつをしずかにしてください。",
+        "translation": "请让教室安静下来。",
+        "highlight": ""
+      }
+    ],
+    "connection": "对象＋を＋な形词干＋にする",
+    "explanation": "主动让对象达到某种状态。",
+    "note": "きれい属于な形。",
+    "related": "になる描述变化的结果。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-094",
+    "word": "～より",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "比……更"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "猫より犬が好き。",
+        "reading": "ねこよりいぬがすき。",
+        "translation": "更喜欢狗。",
+        "highlight": "より"
+      },
+      {
+        "phrase": "今日は昨日より暑い。",
+        "reading": "きょうはきのうよりあつい。",
+        "translation": "今天比昨天热。",
+        "highlight": ""
+      }
+    ],
+    "connection": "比较基准＋より＋评价",
+    "explanation": "标出比较的基准。",
+    "note": "より前面是被比较的一方。",
+    "related": "ほうが指出更突出的那一方。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-095",
+    "word": "～のほうが",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "……更好"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水のほうがいい。",
+        "reading": "みずのほうがいい。",
+        "translation": "水更好。",
+        "highlight": "のほうが"
+      },
+      {
+        "phrase": "バスより電車のほうが速い。",
+        "reading": "バスよりでんしゃのほうがはやい。",
+        "translation": "电车比公交快。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋のほうが＋评价",
+    "explanation": "突出两项中更符合评价的一项。",
+    "note": "已知比较对象可以省略。",
+    "related": "三项以上比较常用一番。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-096",
+    "word": "～ほど～ない",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "不如……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄ほど速くない。",
+        "reading": "あにほどはやくない。",
+        "translation": "没哥哥快。",
+        "highlight": "ほど",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "今日は昨日ほど寒くない。",
+        "reading": "きょうはきのうほどさむくない。",
+        "translation": "今天没昨天冷。",
+        "highlight": ""
+      }
+    ],
+    "connection": "比较对象＋ほど＋否定",
+    "explanation": "表示程度未达到对方的水平。",
+    "note": "留意句尾否定。",
+    "related": "より常配肯定表达比较。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-097",
+    "word": "一番",
+    "translations": [
+      {
+        "type": "范围",
+        "translation": "最……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "夏が一番好き。",
+        "reading": "なつがいちばんすき。",
+        "translation": "最喜欢夏天。",
+        "highlight": "一番"
+      },
+      {
+        "phrase": "家族で父が一番背が高い。",
+        "reading": "かぞくでちちがいちばんせがたかい。",
+        "translation": "家里爸爸最高。",
+        "highlight": ""
+      }
+    ],
+    "connection": "范围＋で＋对象＋が一番＋评价",
+    "explanation": "指出某范围内程度最高的一项。",
+    "note": "一番读いちばん。",
+    "related": "两者比较常用ほうが。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-098",
+    "word": "～の中で",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "在……之中"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この中でどれが好き？",
+        "reading": "このなかでどれがすき？",
+        "translation": "喜欢哪个？",
+        "highlight": "の中で"
+      },
+      {
+        "phrase": "一年の中で春が一番好きだ。",
+        "reading": "いちねんのなかではるがいちばんすきだ。",
+        "translation": "一年中最喜欢春天。",
+        "highlight": ""
+      }
+    ],
+    "connection": "集合名词＋の中で",
+    "explanation": "限定选择或比较的范围。",
+    "note": "通常后接具体项目。",
+    "related": "地点范围也能直接用で。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-099",
+    "word": "どちらが",
+    "translations": [
+      {
+        "type": "两项",
+        "translation": "哪个更……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どちらが好き？",
+        "reading": "どちらがすき？",
+        "translation": "喜欢哪个？",
+        "highlight": "どちらが"
+      },
+      {
+        "phrase": "犬と猫と、どちらが好きですか。",
+        "reading": "いぬとねこと、どちらがすきですか。",
+        "translation": "狗和猫更喜欢哪个？",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词と名词と、どちらが＋评价",
+    "explanation": "在两项中询问选择。",
+    "note": "口语常用どっち。",
+    "related": "多个选项用どれ。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-100",
+    "word": "～くない",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高くない。",
+        "reading": "たかくない。",
+        "translation": "不贵。",
+        "highlight": "くない"
+      },
+      {
+        "phrase": "この水は冷たくないです。",
+        "reading": "このみずはつめたくないです。",
+        "translation": "这水不凉。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋くない",
+    "explanation": "否定现在的性质。",
+    "note": "いい变为よくない。",
+    "related": "な形用じゃない。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-101",
+    "word": "～かった",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "过去……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昨日は寒かった。",
+        "reading": "きのうはさむかった。",
+        "translation": "昨天冷。",
+        "highlight": "かった"
+      },
+      {
+        "phrase": "映画は面白かったです。",
+        "reading": "えいがはおもしろかったです。",
+        "translation": "电影很有趣。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋かった",
+    "explanation": "回顾当时的感受或性质。",
+    "note": "いい变为よかった。",
+    "related": "な形过去用だった。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-102",
+    "word": "～くなかった",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "过去不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暑くなかった。",
+        "reading": "あつくなかった。",
+        "translation": "当时不热。",
+        "highlight": "くなかった"
+      },
+      {
+        "phrase": "試験は難しくなかったです。",
+        "reading": "しけんはむずかしくなかったです。",
+        "translation": "考试不难。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋くなかった",
+    "explanation": "否定过去的性质。",
+    "note": "いい变为よくなかった。",
+    "related": "くない是非过去否定。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-103",
+    "word": "～くて",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "又……又……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "安くておいしい。",
+        "reading": "やすくておいしい。",
+        "translation": "便宜又好吃。",
+        "highlight": "くて"
+      },
+      {
+        "phrase": "この部屋は広くて明るい。",
+        "reading": "このへやはひろくてあかるい。",
+        "translation": "这房间宽敞明亮。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋くて＋后项",
+    "explanation": "连接同一对象的多项特点。",
+    "note": "いい变为よくて。",
+    "related": "な形连接用で。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-104",
+    "word": "～く",
+    "translations": [
+      {
+        "type": "い形",
+        "translation": "修饰动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "早く寝る。",
+        "reading": "はやくねる。",
+        "translation": "早睡。",
+        "highlight": "く"
+      },
+      {
+        "phrase": "字を大きく書いてください。",
+        "reading": "じをおおきくかいてください。",
+        "translation": "请把字写大一点。",
+        "highlight": ""
+      }
+    ],
+    "connection": "い形去い＋く＋动词",
+    "explanation": "说明动作的方式或程度。",
+    "note": "いい变为よく。",
+    "related": "な形修饰动词用に。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-105",
+    "word": "～な＋名词",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "修饰名词"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静かな町。",
+        "reading": "しずかなまち。",
+        "translation": "安静的小镇。",
+        "highlight": "な"
+      },
+      {
+        "phrase": "きれいな花が咲いた。",
+        "reading": "きれいなはながさいた。",
+        "translation": "漂亮的花开了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "な形词干＋な＋名词",
+    "explanation": "在名词前连接な形。",
+    "note": "きれい、嫌い虽以い结尾也要加な。",
+    "related": "い形直接修饰名词。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-106",
+    "word": "～に",
+    "translations": [
+      {
+        "type": "な形",
+        "translation": "修饰动作"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静かに歩く。",
+        "reading": "しずかにあるく。",
+        "translation": "轻声走。",
+        "highlight": "に"
+      },
+      {
+        "phrase": "きれいに書いてください。",
+        "reading": "きれいにかいてください。",
+        "translation": "请写得工整些。",
+        "highlight": ""
+      }
+    ],
+    "connection": "な形词干＋に＋动词",
+    "explanation": "表示动作进行的状态或方式。",
+    "note": "修饰动词时不用な。",
+    "related": "い形用く。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-107",
+    "word": "～で",
+    "translations": [
+      {
+        "type": "名词・な形",
+        "translation": "并列陈述"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "静かで便利だ。",
+        "reading": "しずかでべんりだ。",
+        "translation": "安静又方便。",
+        "highlight": "で"
+      },
+      {
+        "phrase": "父は医者で、母は先生です。",
+        "reading": "ちちはいしゃで、はははせんせいです。",
+        "translation": "爸爸是医生，妈妈是老师。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋で＋后项",
+    "explanation": "把两个判断连接起来。",
+    "note": "时态通常由最后的谓语体现。",
+    "related": "い形用くて连接。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-108",
+    "word": "～じゃない",
+    "translations": [
+      {
+        "type": "名词・な形",
+        "translation": "不是、不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "暇じゃない。",
+        "reading": "ひまじゃない。",
+        "translation": "没空。",
+        "highlight": "じゃない"
+      },
+      {
+        "phrase": "これは私の傘じゃない。",
+        "reading": "これはわたしのかさじゃない。",
+        "translation": "这不是我的伞。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋じゃない",
+    "explanation": "普通体的否定判断。",
+    "note": "ではない较正式。",
+    "related": "い形用くない。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-109",
+    "word": "～だった",
+    "translations": [
+      {
+        "type": "名词・な形",
+        "translation": "过去是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "町は静かだった。",
+        "reading": "まちはしずかだった。",
+        "translation": "小镇曾很安静。",
+        "highlight": "だった"
+      },
+      {
+        "phrase": "去年は学生だった。",
+        "reading": "きょねんはがくせいだった。",
+        "translation": "去年还是学生。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋だった",
+    "explanation": "表示过去的状态或身份。",
+    "note": "不接な。",
+    "related": "礼貌体用でした。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-110",
+    "word": "动词修饰名词",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "……的……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "昨日買った本。",
+        "reading": "きのうかったほん。",
+        "translation": "昨天买的书。",
+        "highlight": "買った"
+      },
+      {
+        "phrase": "あそこにいる人は兄です。",
+        "reading": "あそこにいるひとはあにです。",
+        "translation": "在那边的人是我哥哥。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词普通形＋名词",
+    "explanation": "把动作或小句直接放在所修饰的名词前。",
+    "note": "中间不加の，修饰句的主语常用が。",
+    "related": "名词修饰名词常用の。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-111",
+    "word": "～から",
+    "translations": [
+      {
+        "type": "分句",
+        "translation": "因为……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "寒いから帰る。",
+        "reading": "さむいからかえる。",
+        "translation": "冷，所以回去。",
+        "highlight": "から"
+      },
+      {
+        "phrase": "明日は休みだから、出かけます。",
+        "reading": "あしたはやすみだから、でかけます。",
+        "translation": "明天休息，所以出门。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通体或敬体句＋から＋结果",
+    "explanation": "前面说明理由，后面说明决定或后果。",
+    "note": "名词和な形普通肯定接だから。",
+    "related": "ので语气往往较柔和。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-112",
+    "word": "～ので",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "由于……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "雨なので休む。",
+        "reading": "あめなのでやすむ。",
+        "translation": "因雨休息。",
+        "highlight": "ので"
+      },
+      {
+        "phrase": "暑いので、窓を開けます。",
+        "reading": "あついので、まどをあけます。",
+        "translation": "因为热，我要开窗。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通形＋ので；名词和な形的だ换成な",
+    "explanation": "较柔和地陈述原因。",
+    "note": "可用于说明客观情况。",
+    "related": "から更直接地表明理由。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-113",
+    "word": "～が",
+    "translations": [
+      {
+        "type": "分句",
+        "translation": "虽然……但是"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "高いがおいしい。",
+        "reading": "たかいがおいしい。",
+        "translation": "贵但好吃。",
+        "highlight": "が"
+      },
+      {
+        "phrase": "雨ですが、出かけます。",
+        "reading": "あめですが、でかけます。",
+        "translation": "虽然下雨，还是要出门。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通体或敬体句＋が＋后项",
+    "explanation": "引出与前面预期不同的情况。",
+    "note": "也可用来铺垫请求。",
+    "related": "けど常见于会话。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-114",
+    "word": "～けど",
+    "translations": [
+      {
+        "type": "分句",
+        "translation": "不过……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "行きたいけど忙しい。",
+        "reading": "いきたいけどいそがしい。",
+        "translation": "想去但忙。",
+        "highlight": "けど"
+      },
+      {
+        "phrase": "この店は小さいけど、人気がある。",
+        "reading": "このみせはちいさいけど、にんきがある。",
+        "translation": "这家店虽小却很有人气。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通体或敬体句＋けど",
+    "explanation": "表示转折或委婉地引入话题。",
+    "note": "名词普通肯定接だけど。",
+    "related": "けれども较正式。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-115",
+    "word": "でも",
+    "translations": [
+      {
+        "type": "句首",
+        "translation": "但是……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "でも、行きたい。",
+        "reading": "でも、いきたい。",
+        "translation": "可我想去。",
+        "highlight": "でも"
+      },
+      {
+        "phrase": "雨です。でも、出かけます。",
+        "reading": "あめです。でも、でかけます。",
+        "translation": "下雨了。不过我要出门。",
+        "highlight": ""
+      }
+    ],
+    "connection": "前句。＋でも、后句",
+    "explanation": "在新句子开头转换方向。",
+    "note": "与表示举例的名词＋でも区分。",
+    "related": "が通常连接两个分句。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-116",
+    "word": "そして",
+    "translations": [
+      {
+        "type": "句首",
+        "translation": "然后、而且"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "そして、寝た。",
+        "reading": "そして、ねた。",
+        "translation": "然后睡了。",
+        "highlight": "そして"
+      },
+      {
+        "phrase": "この店は安い。そして、おいしい。",
+        "reading": "このみせはやすい。そして、おいしい。",
+        "translation": "这家店便宜，而且好吃。",
+        "highlight": ""
+      }
+    ],
+    "connection": "前句。＋そして、后句",
+    "explanation": "追加相关信息或顺着时间叙述。",
+    "note": "不一定有因果关系。",
+    "related": "だから表示因果。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-117",
+    "word": "だから",
+    "translations": [
+      {
+        "type": "句首",
+        "translation": "所以……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "だから帰った。",
+        "reading": "だからかえった。",
+        "translation": "所以回去了。",
+        "highlight": "だから"
+      },
+      {
+        "phrase": "明日は試験だ。だから、勉強する。",
+        "reading": "あしたはしけんだ。だから、べんきょうする。",
+        "translation": "明天考试，所以要学习。",
+        "highlight": ""
+      }
+    ],
+    "connection": "原因句。＋だから、结果句",
+    "explanation": "承接前面的理由给出结果。",
+    "note": "礼貌表达可用ですから。",
+    "related": "でも引出转折。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-118",
+    "word": "それから",
+    "translations": [
+      {
+        "type": "句首",
+        "translation": "接着……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "それから出かけた。",
+        "reading": "それからでかけた。",
+        "translation": "接着出门了。",
+        "highlight": "それから"
+      },
+      {
+        "phrase": "買い物をした。それから家に帰った。",
+        "reading": "かいものをした。それからいえにかえった。",
+        "translation": "买了东西，然后回家了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "前句。＋それから、后句",
+    "explanation": "顺着前一个动作讲下一步。",
+    "note": "也可用于补充列举。",
+    "related": "てから直接连接两个动作。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-119",
+    "word": "もう",
+    "translations": [
+      {
+        "type": "た形",
+        "translation": "已经……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もう食べた。",
+        "reading": "もうたべた。",
+        "translation": "已经吃了。",
+        "highlight": "もう"
+      },
+      {
+        "phrase": "もう宿題は終わりましたか。",
+        "reading": "もうしゅくだいはおわりましたか。",
+        "translation": "作业已经做完了吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "もう＋过去肯定",
+    "explanation": "表明动作已经完成。",
+    "note": "否定回答常说まだです。",
+    "related": "まだ表示尚未完成。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-120",
+    "word": "まだ～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "还没……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まだ食べていない。",
+        "reading": "まだたべていない。",
+        "translation": "还没吃。",
+        "highlight": "まだ",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "バスはまだ来ません。",
+        "reading": "バスはまだきません。",
+        "translation": "公交车还没来。",
+        "highlight": ""
+      }
+    ],
+    "connection": "まだ＋否定，常用ていない",
+    "explanation": "说明预期中的事尚未发生。",
+    "note": "单独回答可用まだです。",
+    "related": "もう＋过去表示已经完成。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-121",
+    "word": "まだ",
+    "translations": [
+      {
+        "type": "肯定",
+        "translation": "仍然……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "まだ雨だ。",
+        "reading": "まだあめだ。",
+        "translation": "还在下雨。",
+        "highlight": "まだ"
+      },
+      {
+        "phrase": "子供はまだ寝ています。",
+        "reading": "こどもはまだねています。",
+        "translation": "孩子还睡着。",
+        "highlight": ""
+      }
+    ],
+    "connection": "まだ＋肯定",
+    "explanation": "表示状态仍在持续。",
+    "note": "注意后面的肯定或否定。",
+    "related": "もう＋否定表示不再。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-122",
+    "word": "もう～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "不再……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もう行かない。",
+        "reading": "もういかない。",
+        "translation": "不再去了。",
+        "highlight": "もう",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "水はもうありません。",
+        "reading": "みずはもうありません。",
+        "translation": "已经没有水了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "もう＋否定",
+    "explanation": "表示今后不做或现已没有。",
+    "note": "也可以表达下定决心。",
+    "related": "まだ＋否定表示尚未。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-123",
+    "word": "あまり～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "不太……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "あまり高くない。",
+        "reading": "あまりたかくない。",
+        "translation": "不太贵。",
+        "highlight": "あまり",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "テレビはあまり見ません。",
+        "reading": "テレビはあまりみません。",
+        "translation": "不常看电视。",
+        "highlight": ""
+      }
+    ],
+    "connection": "あまり＋否定",
+    "explanation": "限制程度或频率。",
+    "note": "会话里也常说あんまり。",
+    "related": "全然＋否定语气更强。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-124",
+    "word": "全然～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "完全不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "全然分からない。",
+        "reading": "ぜんぜんわからない。",
+        "translation": "完全不懂。",
+        "highlight": "全然",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "この本は全然難しくない。",
+        "reading": "このほんはぜんぜんむずかしくない。",
+        "translation": "这本书一点也不难。",
+        "highlight": ""
+      }
+    ],
+    "connection": "全然＋否定",
+    "explanation": "强调完全不符合某种情况。",
+    "note": "初学先掌握与否定搭配的用法。",
+    "related": "あまり是程度较低。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-125",
+    "word": "何か",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "某物、什么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "何か食べたい。",
+        "reading": "なにかたべたい。",
+        "translation": "想吃点什么。",
+        "highlight": "何か"
+      },
+      {
+        "phrase": "何か質問がありますか。",
+        "reading": "なにかしつもんがありますか。",
+        "translation": "有什么问题吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "何＋か",
+    "explanation": "指没有明确指定的东西。",
+    "note": "此处读なにか。",
+    "related": "何も＋否定表示什么都不。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-126",
+    "word": "何も～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "什么都不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "何もない。",
+        "reading": "なにもない。",
+        "translation": "什么都没有。",
+        "highlight": "何も",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "朝は何も食べませんでした。",
+        "reading": "あさはなにもたべませんでした。",
+        "translation": "早上什么都没吃。",
+        "highlight": ""
+      }
+    ],
+    "connection": "何も＋否定",
+    "explanation": "全面否定事物或动作对象。",
+    "note": "读なにも。",
+    "related": "何か表示某样东西。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-127",
+    "word": "誰か",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "某个人"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誰かいる？",
+        "reading": "だれかいる？",
+        "translation": "有人吗？",
+        "highlight": "誰か"
+      },
+      {
+        "phrase": "誰かが窓を開けました。",
+        "reading": "だれかがまどをあけました。",
+        "translation": "有人打开了窗。",
+        "highlight": ""
+      }
+    ],
+    "connection": "誰＋か",
+    "explanation": "指身份不明确的人。",
+    "note": "后面可以接が。",
+    "related": "誰も＋否定表示没有人。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-128",
+    "word": "誰も～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "谁都不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "誰もいない。",
+        "reading": "だれもいない。",
+        "translation": "谁也不在。",
+        "highlight": "誰も",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "教室には誰もいません。",
+        "reading": "きょうしつにはだれもいません。",
+        "translation": "教室里一个人也没有。",
+        "highlight": ""
+      }
+    ],
+    "connection": "誰も＋否定",
+    "explanation": "全面否定人物。",
+    "note": "誰も读だれも。",
+    "related": "誰か表示某个人。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-129",
+    "word": "どこか",
+    "translations": [
+      {
+        "type": "疑问词",
+        "translation": "某个地方"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どこかへ行こう。",
+        "reading": "どこかへいこう。",
+        "translation": "出去走走吧。",
+        "highlight": "どこか"
+      },
+      {
+        "phrase": "どこかで会いましたね。",
+        "reading": "どこかであいましたね。",
+        "translation": "我们在哪儿见过吧。",
+        "highlight": ""
+      }
+    ],
+    "connection": "どこ＋か＋地点助词",
+    "explanation": "不具体指明地点。",
+    "note": "可接へ、に、で。",
+    "related": "どこにも＋否定表示哪儿都不。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-130",
+    "word": "どこにも～ない",
+    "translations": [
+      {
+        "type": "否定",
+        "translation": "哪里都不……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どこにも行かない。",
+        "reading": "どこにもいかない。",
+        "translation": "哪儿也不去。",
+        "highlight": "どこにも",
+        "alsoHighlight": [
+          "ない"
+        ]
+      },
+      {
+        "phrase": "鍵がどこにもありません。",
+        "reading": "かぎがどこにもありません。",
+        "translation": "哪儿都找不到钥匙。",
+        "highlight": ""
+      }
+    ],
+    "connection": "どこ＋に＋も＋否定",
+    "explanation": "否定所有可能的去处或位置。",
+    "note": "に位于も前面。",
+    "related": "どこか表示某处。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-131",
+    "word": "どう",
+    "translations": [
+      {
+        "type": "询问",
+        "translation": "怎么样"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どうですか。",
+        "reading": "どうですか。",
+        "translation": "怎么样？",
+        "highlight": "どう"
+      },
+      {
+        "phrase": "日本の生活はどうですか。",
+        "reading": "にほんのせいかつはどうですか。",
+        "translation": "日本的生活怎么样？",
+        "highlight": ""
+      }
+    ],
+    "connection": "话题＋は＋どうですか",
+    "explanation": "询问感受、看法或状况。",
+    "note": "也可以用于提议。",
+    "related": "どんな后面要有名词。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-132",
+    "word": "どんな",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "什么样的"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どんな本が好き？",
+        "reading": "どんなほんがすき？",
+        "translation": "喜欢哪类书？",
+        "highlight": "どんな"
+      },
+      {
+        "phrase": "どんな音楽を聞きますか。",
+        "reading": "どんなおんがくをききますか。",
+        "translation": "你听什么样的音乐？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どんな＋名词",
+    "explanation": "询问类别、性质或特征。",
+    "note": "后面直接接名词。",
+    "related": "どの询问具体哪一个。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-133",
+    "word": "どうやって",
+    "translations": [
+      {
+        "type": "动词",
+        "translation": "怎么做"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どうやって行く？",
+        "reading": "どうやっていく？",
+        "translation": "怎么去？",
+        "highlight": "どうやって"
+      },
+      {
+        "phrase": "これはどうやって使いますか。",
+        "reading": "これはどうやってつかいますか。",
+        "translation": "这个怎么用？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どうやって＋动词",
+    "explanation": "询问方法或途径。",
+    "note": "回答交通方式常用で。",
+    "related": "どうして多询问原因。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-134",
+    "word": "どうして",
+    "translations": [
+      {
+        "type": "疑问句",
+        "translation": "为什么"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どうして泣くの？",
+        "reading": "どうしてなくの？",
+        "translation": "为什么哭？",
+        "highlight": "どうして"
+      },
+      {
+        "phrase": "どうして学校を休みましたか。",
+        "reading": "どうしてがっこうをやすみましたか。",
+        "translation": "为什么没去学校？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どうして＋疑问句",
+    "explanation": "询问事情的原因。",
+    "note": "可用から说明理由。",
+    "related": "どうやって问方法。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-135",
+    "word": "これ・それ・あれ",
+    "translations": [
+      {
+        "type": "指示词",
+        "translation": "这个、那个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これは何ですか。",
+        "reading": "これはなんですか。",
+        "translation": "这是什么？",
+        "highlight": "これ"
+      },
+      {
+        "phrase": "それは私の本です。",
+        "reading": "それはわたしのほんです。",
+        "translation": "那是我的书。",
+        "highlight": ""
+      }
+    ],
+    "connection": "これ／それ／あれ＋助词",
+    "explanation": "单独指代物品。",
+    "note": "こ近说话人，そ近听话人，あ离双方远。",
+    "related": "この后面必须接名词。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-136",
+    "word": "この・その・あの",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "这、那……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "この本が好き。",
+        "reading": "このほんがすき。",
+        "translation": "喜欢这本书。",
+        "highlight": "この"
+      },
+      {
+        "phrase": "あの人は誰ですか。",
+        "reading": "あのひとはだれですか。",
+        "translation": "那个人是谁？",
+        "highlight": ""
+      }
+    ],
+    "connection": "この／その／あの＋名词",
+    "explanation": "指定具体的人或物。",
+    "note": "不可单独代替名词。",
+    "related": "これ可独立使用。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-137",
+    "word": "ここ・そこ・あそこ",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "这里、那里"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "ここで待つ。",
+        "reading": "ここでまつ。",
+        "translation": "在这儿等。",
+        "highlight": "ここ"
+      },
+      {
+        "phrase": "駅はあそこです。",
+        "reading": "えきはあそこです。",
+        "translation": "车站在那边。",
+        "highlight": ""
+      }
+    ],
+    "connection": "ここ／そこ／あそこ＋助词或です",
+    "explanation": "根据位置指示地点。",
+    "note": "对应的疑问词是どこ。",
+    "related": "こちら也可礼貌地指方向。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-138",
+    "word": "どの",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "哪一个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どの本ですか。",
+        "reading": "どのほんですか。",
+        "translation": "哪本书？",
+        "highlight": "どの"
+      },
+      {
+        "phrase": "どの色が好きですか。",
+        "reading": "どのいろがすきですか。",
+        "translation": "你喜欢哪种颜色？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どの＋名词",
+    "explanation": "从已知范围内指定一项。",
+    "note": "通常用が标出疑问主语。",
+    "related": "どれ可单独使用。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-139",
+    "word": "どれ",
+    "translations": [
+      {
+        "type": "指示词",
+        "translation": "哪个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どれがいい？",
+        "reading": "どれがいい？",
+        "translation": "要哪个？",
+        "highlight": "どれ"
+      },
+      {
+        "phrase": "あなたの傘はどれですか。",
+        "reading": "あなたのかさはどれですか。",
+        "translation": "哪把是你的伞？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どれ＋助词或です",
+    "explanation": "从多个对象中选择。",
+    "note": "后面不直接跟名词。",
+    "related": "どちら常用于二选一。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-140",
+    "word": "いくら",
+    "translations": [
+      {
+        "type": "价格",
+        "translation": "多少钱"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いくらですか。",
+        "reading": "いくらですか。",
+        "translation": "多少钱？",
+        "highlight": "いくら"
+      },
+      {
+        "phrase": "この靴はいくらですか。",
+        "reading": "このくつはいくらですか。",
+        "translation": "这双鞋多少钱？",
+        "highlight": ""
+      }
+    ],
+    "connection": "商品＋は＋いくらですか",
+    "explanation": "询问价格。",
+    "note": "回答可用金额＋円です。",
+    "related": "いくつ询问个数或年龄。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-141",
+    "word": "いくつ",
+    "translations": [
+      {
+        "type": "数量",
+        "translation": "几个"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いくつ要る？",
+        "reading": "いくついる？",
+        "translation": "要几个？",
+        "highlight": "いくつ"
+      },
+      {
+        "phrase": "りんごはいくつありますか。",
+        "reading": "りんごはいくつありますか。",
+        "translation": "有几个苹果？",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋は＋いくつ＋谓语",
+    "explanation": "询问物品的数量。",
+    "note": "おいくつですか也可礼貌询问年龄。",
+    "related": "いくら询问价钱。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-142",
+    "word": "どのくらい",
+    "translations": [
+      {
+        "type": "数量",
+        "translation": "多久、多少"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "どのくらいかかる？",
+        "reading": "どのくらいかかる？",
+        "translation": "要多久？",
+        "highlight": "どのくらい"
+      },
+      {
+        "phrase": "毎日どのくらい歩きますか。",
+        "reading": "まいにちどのくらいあるきますか。",
+        "translation": "每天走多久？",
+        "highlight": ""
+      }
+    ],
+    "connection": "どのくらい／どれくらい＋谓语",
+    "explanation": "询问长度、时间或程度。",
+    "note": "具体单位结合上下文判断。",
+    "related": "いつ询问时间点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-143",
+    "word": "いつ",
+    "translations": [
+      {
+        "type": "时间",
+        "translation": "什么时候"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "いつ帰る？",
+        "reading": "いつかえる？",
+        "translation": "何时回去？",
+        "highlight": "いつ"
+      },
+      {
+        "phrase": "誕生日はいつですか。",
+        "reading": "たんじょうびはいつですか。",
+        "translation": "生日是什么时候？",
+        "highlight": ""
+      }
+    ],
+    "connection": "いつ＋动词；名词＋はいつですか",
+    "explanation": "询问动作的时间或日期。",
+    "note": "单独作时间状语时通常不用に。",
+    "related": "何時询问几点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-144",
+    "word": "～あげる",
+    "translations": [
+      {
+        "type": "人に",
+        "translation": "给别人"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "花をあげる。",
+        "reading": "はなをあげる。",
+        "translation": "送花。",
+        "highlight": "あげる"
+      },
+      {
+        "phrase": "私は妹に本をあげました。",
+        "reading": "わたしはいもうとにほんをあげました。",
+        "translation": "我送了妹妹一本书。",
+        "highlight": ""
+      }
+    ],
+    "connection": "给予者＋は＋接受者＋に＋物＋をあげる",
+    "explanation": "从给予者的角度讲送东西。",
+    "note": "对长辈使用时注意礼貌。",
+    "related": "くれる表示给我方。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-145",
+    "word": "～くれる",
+    "translations": [
+      {
+        "type": "人が",
+        "translation": "给我方"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "兄が本をくれた。",
+        "reading": "あにがほんをくれた。",
+        "translation": "哥哥给了我书。",
+        "highlight": "くれた"
+      },
+      {
+        "phrase": "友達が私に花をくれました。",
+        "reading": "ともだちがわたしにはなをくれました。",
+        "translation": "朋友送了我花。",
+        "highlight": ""
+      }
+    ],
+    "connection": "给予者＋が＋我方＋に＋物＋をくれる",
+    "explanation": "别人把东西给我或我这一方的人。",
+    "note": "接受者是自己时常省略。",
+    "related": "もらう把接受者作主语。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-146",
+    "word": "～もらう",
+    "translations": [
+      {
+        "type": "人に",
+        "translation": "收到"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "本をもらった。",
+        "reading": "ほんをもらった。",
+        "translation": "收到了书。",
+        "highlight": "もらった"
+      },
+      {
+        "phrase": "友達から手紙をもらった。",
+        "reading": "ともだちからてがみをもらった。",
+        "translation": "收到了朋友的信。",
+        "highlight": ""
+      }
+    ],
+    "connection": "接受者＋は＋给予者＋に／から＋物＋をもらう",
+    "explanation": "从接受者的角度叙述获得物品。",
+    "note": "来源是组织时常用から。",
+    "related": "くれる的主语是给予者。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-147",
+    "word": "～でしょう",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "大概……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "明日は雨でしょう。",
+        "reading": "あしたはあめでしょう。",
+        "translation": "明天大概下雨。",
+        "highlight": "でしょう"
+      },
+      {
+        "phrase": "午後は晴れるでしょう。",
+        "reading": "ごごははれるでしょう。",
+        "translation": "下午大概会放晴。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通形＋でしょう，名词和な形去だ",
+    "explanation": "表示说话人的推测。",
+    "note": "天气预报中常见。",
+    "related": "だろう是较随意的说法。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-148",
+    "word": "～んです",
+    "translations": [
+      {
+        "type": "普通形",
+        "translation": "解释情况"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "眠いんです。",
+        "reading": "ねむいんです。",
+        "translation": "我是困了。",
+        "highlight": "んです"
+      },
+      {
+        "phrase": "明日は休みなんです。",
+        "reading": "あしたはやすみなんです。",
+        "translation": "明天放假呀。",
+        "highlight": ""
+      }
+    ],
+    "connection": "普通形＋んです；名词和な形的だ换成な",
+    "explanation": "带有解释背景或补充原因的语气。",
+    "note": "疑问形式也可询问缘由。",
+    "related": "のです较正式。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-149",
+    "word": "～ができる",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "会、擅长"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "日本語ができる。",
+        "reading": "にほんごができる。",
+        "translation": "会日语。",
+        "highlight": "ができる"
+      },
+      {
+        "phrase": "妹はテニスができます。",
+        "reading": "いもうとはテニスができます。",
+        "translation": "妹妹会打网球。",
+        "highlight": ""
+      }
+    ],
+    "connection": "技能名词＋ができる",
+    "explanation": "表示具备某种能力。",
+    "note": "常接语言或运动项目。",
+    "related": "动词则用辞书形＋ことができる。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-150",
+    "word": "～に行く",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "去做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "泳ぎに行く。",
+        "reading": "およぎにいく。",
+        "translation": "去游泳。",
+        "highlight": "に行く"
+      },
+      {
+        "phrase": "駅まで迎えに行きます。",
+        "reading": "えきまでむかえにいきます。",
+        "translation": "去车站接人。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词去ます或活动名词＋に行く",
+    "explanation": "说明去某地的目的。",
+    "note": "買い物本身是名词，可直接接に。",
+    "related": "に来る表示为了某个目的而来。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-151",
+    "word": "～に来る",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "来做……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "遊びに来る。",
+        "reading": "あそびにくる。",
+        "translation": "来玩。",
+        "highlight": "に来る"
+      },
+      {
+        "phrase": "母が私に会いに来ました。",
+        "reading": "ははがわたしにあいにきました。",
+        "translation": "妈妈来看我了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词去ます或活动名词＋に来る",
+    "explanation": "从说话人所在位置看对方来做某事。",
+    "note": "来る读くる，来ました读きました。",
+    "related": "に行く表示去做某事。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-152",
+    "word": "～から～まで",
+    "translations": [
+      {
+        "type": "时间・地点",
+        "translation": "从……到……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "九時から五時まで。",
+        "reading": "くじからごじまで。",
+        "translation": "九点到五点。",
+        "highlight": "から",
+        "alsoHighlight": [
+          "まで"
+        ]
+      },
+      {
+        "phrase": "家から駅まで歩きます。",
+        "reading": "いえからえきまであるきます。",
+        "translation": "从家走到车站。",
+        "highlight": ""
+      }
+    ],
+    "connection": "起点＋から＋终点＋まで",
+    "explanation": "合起来标出一段范围。",
+    "note": "顺序是先起点后终点。",
+    "related": "までに只说明截止点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-153",
+    "word": "～までに",
+    "translations": [
+      {
+        "type": "时间",
+        "translation": "最迟在……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "六時までに帰る。",
+        "reading": "ろくじまでにかえる。",
+        "translation": "六点前回。",
+        "highlight": "までに"
+      },
+      {
+        "phrase": "金曜までに宿題を出してください。",
+        "reading": "きんようまでにしゅくだいをだしてください。",
+        "translation": "请最迟周五交作业。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时间点＋までに＋一次性动作",
+    "explanation": "表示必须在期限内完成。",
+    "note": "适合交作业、回家等有完成点的动作。",
+    "related": "まで表示持续到某时。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-154",
+    "word": "～の前に",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "在……前面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "駅の前にいる。",
+        "reading": "えきのまえにいる。",
+        "translation": "在站前。",
+        "highlight": "の前に"
+      },
+      {
+        "phrase": "家の前に車があります。",
+        "reading": "いえのまえにくるまがあります。",
+        "translation": "家门前有辆车。",
+        "highlight": ""
+      }
+    ],
+    "connection": "地点名词＋の前に＋いる／ある",
+    "explanation": "表示空间上位于前方。",
+    "note": "前读まえ。",
+    "related": "动作辞书形＋前に表示时间。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-155",
+    "word": "～の上に",
+    "translations": [
+      {
+        "type": "地点",
+        "translation": "在……上面"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "机の上にある。",
+        "reading": "つくえのうえにある。",
+        "translation": "在桌上。",
+        "highlight": "の上に"
+      },
+      {
+        "phrase": "棚の上に箱があります。",
+        "reading": "たなのうえにはこがあります。",
+        "translation": "架子上有箱子。",
+        "highlight": ""
+      }
+    ],
+    "connection": "参照物＋の＋方位词＋に",
+    "explanation": "标明相对位置。",
+    "note": "上也可换成下、中、隣等。",
+    "related": "方位词后接で可表示动作地点。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-156",
+    "word": "～もいい",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "也不错"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "これもいい。",
+        "reading": "これもいい。",
+        "translation": "这个也不错。",
+        "highlight": "もいい"
+      },
+      {
+        "phrase": "あの青い靴もいいですね。",
+        "reading": "あのあおいくつもいいですね。",
+        "translation": "那双蓝鞋也不错啊。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或指示代词＋も＋いい",
+    "explanation": "评价另一个选择也不错。",
+    "note": "いい是形容词。",
+    "related": "でもいい常表示某个选择也可以接受。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-157",
+    "word": "～でもいい",
+    "translations": [
+      {
+        "type": "名词",
+        "translation": "……也行"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水でもいい。",
+        "reading": "みずでもいい。",
+        "translation": "水也行。",
+        "highlight": "でもいい"
+      },
+      {
+        "phrase": "明日でもいいですか。",
+        "reading": "あしたでもいいですか。",
+        "translation": "明天也行吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词或な形词干＋でもいい",
+    "explanation": "表示某个备选条件也可以接受。",
+    "note": "也可能带勉强接受的意味。",
+    "related": "がいい更直接地表示偏好。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-158",
+    "word": "～方（かた）",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "……的方法"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "読み方を教えて。",
+        "reading": "よみかたをおしえて。",
+        "translation": "教我读法。",
+        "highlight": "方"
+      },
+      {
+        "phrase": "この漢字の書き方を知っていますか。",
+        "reading": "このかんじのかきかたをしっていますか。",
+        "translation": "你知道这个汉字的写法吗？",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词去ます＋方",
+    "explanation": "构成表示方法的名词。",
+    "note": "此时方读かた。",
+    "related": "比较用的方读ほう。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-159",
+    "word": "～すぎる",
+    "translations": [
+      {
+        "type": "ます形",
+        "translation": "过于……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "食べすぎた。",
+        "reading": "たべすぎた。",
+        "translation": "吃多了。",
+        "highlight": "すぎた"
+      },
+      {
+        "phrase": "この靴は大きすぎます。",
+        "reading": "このくつはおおきすぎます。",
+        "translation": "这鞋太大了。",
+        "highlight": ""
+      }
+    ],
+    "connection": "动词去ます／い形去い／な形词干＋すぎる",
+    "explanation": "超过合适的数量或程度。",
+    "note": "すぎる按二类动词变化。",
+    "related": "とても只强调程度高。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-160",
+    "word": "とても",
+    "translations": [
+      {
+        "type": "形容词",
+        "translation": "非常……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "とても暑い。",
+        "reading": "とてもあつい。",
+        "translation": "非常热。",
+        "highlight": "とても"
+      },
+      {
+        "phrase": "この町はとても静かです。",
+        "reading": "このまちはとてもしずかです。",
+        "translation": "这座城很安静。",
+        "highlight": ""
+      }
+    ],
+    "connection": "とても＋い形或な形",
+    "explanation": "加强对程度的描述。",
+    "note": "な形作谓语不加な。",
+    "related": "すぎる含有超过合适程度之意。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-161",
+    "word": "少し",
+    "translations": [
+      {
+        "type": "程度",
+        "translation": "一点儿"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "少し寒い。",
+        "reading": "すこしさむい。",
+        "translation": "有点冷。",
+        "highlight": "少し"
+      },
+      {
+        "phrase": "日本語が少し分かります。",
+        "reading": "にほんごがすこしわかります。",
+        "translation": "懂一点日语。",
+        "highlight": ""
+      }
+    ],
+    "connection": "少し＋形容词或动词",
+    "explanation": "说明数量或程度不高。",
+    "note": "会话里也常用ちょっと。",
+    "related": "あまり后多接否定。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-162",
+    "word": "よく",
+    "translations": [
+      {
+        "type": "频率",
+        "translation": "经常"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "よく映画を見る。",
+        "reading": "よくえいがをみる。",
+        "translation": "常看电影。",
+        "highlight": "よく"
+      },
+      {
+        "phrase": "日曜日はよく公園に行く。",
+        "reading": "にちようびはよくこうえんにいく。",
+        "translation": "周日常去公园。",
+        "highlight": ""
+      }
+    ],
+    "connection": "よく＋动作动词",
+    "explanation": "表示动作发生的频率较高。",
+    "note": "不表示每次都发生。",
+    "related": "いつも强调一贯如此。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-163",
+    "word": "よく",
+    "translations": [
+      {
+        "type": "程度",
+        "translation": "充分、仔细"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "よく見て。",
+        "reading": "よくみて。",
+        "translation": "仔细看。",
+        "highlight": "よく"
+      },
+      {
+        "phrase": "説明をよく聞いてください。",
+        "reading": "せつめいをよくきいてください。",
+        "translation": "请仔细听说明。",
+        "highlight": ""
+      }
+    ],
+    "connection": "よく＋見る／聞く／分かる等",
+    "explanation": "表示动作认真充分或理解程度很高。",
+    "note": "根据上下文区分频率与程度。",
+    "related": "よく行く常表示经常去。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-164",
+    "word": "数量词",
+    "translations": [
+      {
+        "type": "名词后",
+        "translation": "说明数量"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "水を二本買う。",
+        "reading": "みずをにほんかう。",
+        "translation": "买两瓶水。",
+        "highlight": "二本"
+      },
+      {
+        "phrase": "猫が三匹います。",
+        "reading": "ねこがさんびきいます。",
+        "translation": "有三只猫。",
+        "highlight": ""
+      }
+    ],
+    "connection": "名词＋助词＋数量词＋动词",
+    "explanation": "数量词可以直接放在谓语前。",
+    "note": "细长物用本，小动物用匹。",
+    "related": "修饰名词时可用数量词＋の＋名词。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-165",
+    "word": "～時間",
+    "translations": [
+      {
+        "type": "时长",
+        "translation": "持续多久"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "二時間待った。",
+        "reading": "にじかんまった。",
+        "translation": "等了两小时。",
+        "highlight": "二時間"
+      },
+      {
+        "phrase": "毎日一時間歩きます。",
+        "reading": "まいにちいちじかんあるきます。",
+        "translation": "每天走一小时。",
+        "highlight": ""
+      }
+    ],
+    "connection": "时长＋动词",
+    "explanation": "表示动作持续的长度。",
+    "note": "作为时长一般不加に。",
+    "related": "二時指两点，二時間指两小时。"
+  },
+  {
+    "kind": "grammar",
+    "id": "n5-166",
+    "word": "もう＋数量",
+    "translations": [
+      {
+        "type": "数量",
+        "translation": "再……"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "もう一つください。",
+        "reading": "もうひとつください。",
+        "translation": "再来一个。",
+        "highlight": "もう"
+      },
+      {
+        "phrase": "もう一度言ってください。",
+        "reading": "もういちどいってください。",
+        "translation": "请再说一次。",
+        "highlight": ""
+      }
+    ],
+    "connection": "もう＋数量词",
+    "explanation": "请求增加一份或再做一次。",
+    "note": "一度读いちど。",
+    "related": "もう＋过去式表示已经。"
+  }
+]

@@ -103,6 +103,8 @@ public partial class SettingsWindow : Window
 
         TintSlider.Value = _config.GlassTintPercent;
         TintLabel.Text = $"{_config.GlassTintPercent}%";
+        NearReflectionCheck.IsChecked = _config.NearReflection;
+        NearReflectionCheck.IsEnabled = _config.Style == OverlayVisualStyle.CrystalGlass;
         SnowCheck.IsChecked = _config.SnowEnabled;
         WhiteTextCheck.IsChecked = _config.WhiteTextInGlass;
         ClickThroughCheck.IsChecked = _config.ClickThrough;
@@ -141,10 +143,11 @@ public partial class SettingsWindow : Window
 
     private void UpdateNowPlayingLabel()
     {
+        NowPlayingLabel.ToolTip = string.Join(" + ", _config.SelectedBooks);
         if (!string.IsNullOrWhiteSpace(_config.ReviewTarget))
             NowPlayingLabel.Text = $"正在复习  {_config.ReviewTarget}";
         else if (_config.SelectedBooks.Count > 1)
-            NowPlayingLabel.Text = $"正在混合播放  {string.Join(" + ", _config.SelectedBooks)}";
+            NowPlayingLabel.Text = $"正在混合播放  {_config.SelectedBooks.Count} 个词库";
         else
             NowPlayingLabel.Text = $"正在播放  {_config.SelectedBook}";
     }
@@ -177,16 +180,25 @@ public partial class SettingsWindow : Window
             targetBooks = _vocab.Books.Where(b => b.Name == selected);
         }
 
-        var hits = SearchService.Search(targetBooks, query, SearchPhrasesCheck.IsChecked == true, maxResults: 5000);
+        var kind = scopeTag == "all" ? "mixed" : targetBooks.FirstOrDefault()?.Words.FirstOrDefault()?.Kind;
+        bool lesson = kind is "grammar" or "conjugation";
+        HeadColumn.Header = kind switch { "grammar" => "语法", "conjugation" => "变形", "mixed" => "词条", _ => "单词" };
+        HeadColumn.Width = lesson ? 210 : 160;
+        ReadingColumn.Visibility = lesson ? Visibility.Collapsed : Visibility.Visible;
+        TypeColumn.Header = kind switch { "grammar" => "接续", "conjugation" => "词尾 / 规则", "mixed" => "词性 / 接续", _ => "词性" };
+        TypeColumn.Width = lesson ? 150 : 105;
+        DetailPanel.Header = lesson ? $"{HeadColumn.Header}详情" : "词条详情";
+        DetailText.Text = "选择上方任意词条查看详情";
+        var hits = SearchService.Search(targetBooks, query, SearchPhrasesCheck.IsChecked == true, maxResults: int.MaxValue);
         foreach (var h in hits)
         {
-            bool starred = _config.IsStarred(h.Entry.Word);
-            bool learned = _config.LearnedWords.Contains(h.Entry.Word);
+            bool starred = _config.IsStarred(h.Entry.StudyKey);
+            bool learned = _config.LearnedWords.Contains(h.Entry.StudyKey);
             if (statusTag == "unlearned" && learned) continue;
             if (statusTag == "learned" && !learned) continue;
             if (statusTag == "starred" && !starred) continue;
 
-            var (head, reading) = SplitWordAndReading(h.Entry.Word);
+            var (head, reading) = h.Entry.IsLesson ? (h.Entry.Word, "") : SplitWordAndReading(h.Entry.Word);
             var firstTr = h.Entry.Translations.FirstOrDefault();
             var transText = string.Join("；", h.Entry.Translations.Select(t => t.Translation));
             _rows.Add(new VocabRowItem
@@ -201,7 +213,7 @@ public partial class SettingsWindow : Window
                 Entry = h.Entry
             });
         }
-        WordCountText.Text = $"{_rows.Count} 词";
+        WordCountText.Text = $"{_rows.Count} 条";
     }
 
     private void PopulateMarkedWords()
@@ -212,7 +224,7 @@ public partial class SettingsWindow : Window
         if (string.IsNullOrEmpty(folder)) return;
 
         var allWords = _vocab.Books.SelectMany(b => b.Words)
-            .GroupBy(w => w.Word)
+            .GroupBy(w => w.StudyKey)
             .ToDictionary(g => g.Key, g => g.First());
 
         IEnumerable<string> keys = folder switch
@@ -269,7 +281,7 @@ public partial class SettingsWindow : Window
         {
             var cb = new System.Windows.Controls.CheckBox
             {
-                Content = $"{b.Name}（{b.Words.Count} 词）",
+                Content = $"{b.Name}（{b.Words.Count} 条）",
                 IsChecked = currentSet.Contains(b.Name),
                 Margin = new Thickness(0, 0, 0, 6)
             };
@@ -337,7 +349,21 @@ public partial class SettingsWindow : Window
         var lines = new List<string> { $"{entry.Word}  ·  {row.Source}" };
         foreach (var tr in entry.Translations)
             lines.Add(string.IsNullOrWhiteSpace(tr.Type) ? tr.Translation : $"{tr.Type}  {tr.Translation}");
-        foreach (var ph in entry.Phrases.Take(2))
+        DetailScroll.ScrollToTop();
+        if (entry.IsLesson)
+        {
+            lines.Add((entry.Kind == "grammar" ? "接续　" : "规则　") + entry.Connection);
+            lines.Add("说明　" + entry.Explanation);
+            int n = 0;
+            foreach (var ph in entry.Phrases)
+            {
+                lines.Add($"\n{++n}.  {ph.Phrase}　{ph.Translation}");
+                if (!string.IsNullOrWhiteSpace(ph.Reading)) lines.Add("　 " + ph.Reading);
+            }
+            if (entry.Note.Length > 0) lines.Add("\n注意　" + entry.Note);
+            if (entry.Related.Length > 0) lines.Add("辨析　" + entry.Related);
+        }
+        else foreach (var ph in entry.Phrases.Take(2))
             lines.Add(string.IsNullOrWhiteSpace(ph.Translation) ? ph.Phrase : $"{ph.Phrase}    {ph.Translation}");
         DetailText.Text = string.Join("\n", lines);
     }
@@ -350,7 +376,7 @@ public partial class SettingsWindow : Window
     private void RowStar_Click(object sender, RoutedEventArgs e)
     {
         if ((sender as Button)?.DataContext is not VocabRowItem row) return;
-        _config.ToggleFolder(row.Entry.Word, "默认收藏");
+        _config.ToggleFolder(row.Entry.StudyKey, "默认收藏");
         _onAppearanceChanged();
         PopulateVocabGrid();
         PopulateMarkedWords();
@@ -359,8 +385,8 @@ public partial class SettingsWindow : Window
     private void RowLearned_Click(object sender, RoutedEventArgs e)
     {
         if ((sender as System.Windows.Controls.CheckBox)?.DataContext is not VocabRowItem row) return;
-        if (_config.LearnedWords.Contains(row.Entry.Word)) _config.LearnedWords.Remove(row.Entry.Word);
-        else _config.LearnedWords.Add(row.Entry.Word);
+        if (_config.LearnedWords.Contains(row.Entry.StudyKey)) _config.LearnedWords.Remove(row.Entry.StudyKey);
+        else _config.LearnedWords.Add(row.Entry.StudyKey);
         _onAppearanceChanged();
         PopulateVocabGrid();
         PopulateMarkedWords();
@@ -376,7 +402,7 @@ public partial class SettingsWindow : Window
     private void BatchStarBtn_Click(object sender, RoutedEventArgs e)
     {
         foreach (var r in GetTargetRows())
-            if (!_config.IsInFolder(r.Entry.Word, "默认收藏")) _config.ToggleFolder(r.Entry.Word, "默认收藏");
+            if (!_config.IsInFolder(r.Entry.StudyKey, "默认收藏")) _config.ToggleFolder(r.Entry.StudyKey, "默认收藏");
         _onAppearanceChanged();
         PopulateVocabGrid();
         PopulateMarkedWords();
@@ -384,7 +410,7 @@ public partial class SettingsWindow : Window
 
     private void BatchLearnedBtn_Click(object sender, RoutedEventArgs e)
     {
-        foreach (var r in GetTargetRows()) _config.LearnedWords.Add(r.Entry.Word);
+        foreach (var r in GetTargetRows()) _config.LearnedWords.Add(r.Entry.StudyKey);
         _onAppearanceChanged();
         PopulateVocabGrid();
         PopulateMarkedWords();
@@ -392,7 +418,7 @@ public partial class SettingsWindow : Window
 
     private void BatchUnlearnBtn_Click(object sender, RoutedEventArgs e)
     {
-        foreach (var r in GetTargetRows()) _config.LearnedWords.Remove(r.Entry.Word);
+        foreach (var r in GetTargetRows()) _config.LearnedWords.Remove(r.Entry.StudyKey);
         _onAppearanceChanged();
         PopulateVocabGrid();
         PopulateMarkedWords();
@@ -405,6 +431,7 @@ public partial class SettingsWindow : Window
             Enum.TryParse<OverlayVisualStyle>(item.Tag?.ToString(), out var st))
         {
             _config.Style = st;
+            NearReflectionCheck.IsEnabled = st == OverlayVisualStyle.CrystalGlass;
             _onAppearanceChanged();
         }
     }
@@ -431,6 +458,7 @@ public partial class SettingsWindow : Window
     private void Option_Changed(object sender, RoutedEventArgs e)
     {
         if (_initializing) return;
+        _config.NearReflection = NearReflectionCheck.IsChecked == true;
         _config.SnowEnabled = SnowCheck.IsChecked == true;
         _config.WhiteTextInGlass = WhiteTextCheck.IsChecked == true;
         _config.ClickThrough = ClickThroughCheck.IsChecked == true;
@@ -545,7 +573,7 @@ public partial class SettingsWindow : Window
         int idx = MarkedWordsList.SelectedIndex;
         var folder = FolderList.SelectedItem?.ToString();
         if (idx < 0 || idx >= _currentMarked.Count || string.IsNullOrEmpty(folder)) return;
-        var word = _currentMarked[idx].Word;
+        var word = _currentMarked[idx].StudyKey;
         if (folder == LearnedFolder) _config.LearnedWords.Remove(word);
         else if (folder == AllStarsFolder)
         {
