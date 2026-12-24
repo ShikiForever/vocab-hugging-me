@@ -59,6 +59,14 @@ dotnet publish -c Release -r win-x64 --self-contained true -o ../../outputs/Voca
 
 ---
 
+## Q&A
+
+**Q：悬浮窗（背景、边框或右侧按钮）有时清晰、有时发灰或模糊怎么办？**
+
+A：请打开 **Windows 设置 → 系统 → 屏幕 → HDR**，将 **HDR** 关闭即可恢复稳定清晰的显示效果。
+
+---
+
 ## 分支说明与致谢
 
 - `wpf`：**默认分支** — .NET 8 / WPF + WPF-UI 原生桌面版

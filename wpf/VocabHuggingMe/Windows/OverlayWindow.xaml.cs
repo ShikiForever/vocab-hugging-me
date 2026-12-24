@@ -72,7 +72,7 @@ public partial class OverlayWindow : Window
     public double TopInset =>
         _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled
             ? SnowBandHeight
-            : 0.0;
+            : 8.0;
 
     public void ApplyStyle()
     {
