@@ -15,8 +15,15 @@ using SolidColorBrush = System.Windows.Media.SolidColorBrush;
 
 namespace VocabHuggingMe.Windows;
 
-public sealed class VocabRowItem
+public sealed class VocabRowItem : System.ComponentModel.INotifyPropertyChanged
 {
+    private long _plays;
+    public long Plays
+    {
+        get => _plays;
+        set { if (_plays != value) { _plays = value; PropertyChanged?.Invoke(this, new(nameof(Plays))); } }
+    }
+    public event System.ComponentModel.PropertyChangedEventHandler? PropertyChanged;
     public bool IsChecked { get; set; }
     public string Source { get; init; } = string.Empty;
     public string Headword { get; init; } = string.Empty;
@@ -52,12 +59,14 @@ public partial class SettingsWindow : Window
     public SettingsWindow(
         AppConfig config,
         VocabService vocab,
+        WordScheduler scheduler,
         Action onAppearanceChanged,
         Action onPlaylistChanged,
         Action<WordEntry> onPreviewWord,
         Action onNextWord,
         Action onExit)
     {
+        _scheduler = scheduler;
         _config = config;
         _vocab = vocab;
         _onAppearanceChanged = onAppearanceChanged;
@@ -67,9 +76,16 @@ public partial class SettingsWindow : Window
         _onExit = onExit;
 
         InitializeComponent();
+        HeadColumn.FontFamily = ReadingColumn.FontFamily = VocabularyFont.Family;
+        DetailText.FontFamily = MarkedWordsList.FontFamily = VocabularyFont.Family;
         VocabGrid.ItemsSource = _rows;
         LoadValues();
         _initializing = false;
+        MainTabs.SelectionChanged += (_, e) => { if (e.Source == MainTabs) { RefreshRecords(); RefreshCounts(); } };
+        IsVisibleChanged += (_, _) => { if (IsVisible) { RefreshRecords(); RefreshCounts(); } };
+        var midnight = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(5) };
+        midnight.Tick += (_, _) => { if (IsVisible && RecordsTab.IsSelected && _day != DateTime.Today) RefreshRecords(); };
+        midnight.Start();
 
         Closing += (_, e) =>
         {
@@ -89,6 +105,7 @@ public partial class SettingsWindow : Window
         else FolderList.SelectedIndex = 0;
         PopulateMarkedWords();
         PopulateVocabGrid();
+        RefreshRecords();
     }
 
     private void LoadValues()
@@ -110,7 +127,15 @@ public partial class SettingsWindow : Window
         ClickThroughCheck.IsChecked = _config.ClickThrough;
         PauseHoverCheck.IsChecked = _config.PauseOnHover;
         ToolbarCheck.IsChecked = _config.ShowToolbarOnHover;
-        PhrasesCheck.IsChecked = _config.ShowPhrases;
+        LockCheck.IsChecked = _config.AutoPause;
+        LoopCheck.IsChecked = _config.Loop;
+        CountsCheck.IsChecked = _config.ShowCounts;
+        ContentLevel.SelectedIndex = _config.HeadOnly ? 0 : _config.ShowPhrases ? 2 : 1;
+        MixWeight.SelectedIndex = _config.EqualMix ? 1 : 0;
+        MaskChoice.SelectedIndex = _config.MaskMode;
+        RevealSlider.Value = _config.Reveal;
+        ClozeCheck.IsChecked = _config.Cloze;
+        UpdatePractice();
         SkipLearnedCheck.IsChecked = _config.SkipLearned;
         IncludeLearnedReviewCheck.IsChecked = _config.IncludeLearnedInReview;
         _config.StartWithWindows = StartupService.IsEnabled();
@@ -157,6 +182,11 @@ public partial class SettingsWindow : Window
         var m = ReadingRx.Match(raw.Trim());
         if (!m.Success) return (raw.Trim(), string.Empty);
         var head = m.Groups[1].Value.Trim();
+        if (Regex.IsMatch(head, @"^[ァ-ヿーˇ]+$") && !Regex.IsMatch(m.Groups[2].Value, @"^[ぁ-ゖァ-ヿーˇ]+$"))
+        {
+            // A loanword's parenthesis holds its source spelling, not its kana.
+            return ($"{head.Replace("ˇ", "")}（{m.Groups[2].Value}）", head + m.Groups[3].Value.Trim());
+        }
         var reading = (m.Groups[2].Value + m.Groups[3].Value).Trim();
         return (head, reading);
     }
@@ -198,11 +228,17 @@ public partial class SettingsWindow : Window
             if (statusTag == "learned" && !learned) continue;
             if (statusTag == "starred" && !starred) continue;
 
+            var ledger = _scheduler.Stats(h.SourceBook);
+            bool seen = ledger.Seen(h.Entry.Key, _config.Order);
+            long count = ledger.Plays(h.Entry.Key);
+            if (statusTag == "pending" && (seen || learned) || statusTag == "seen" && !seen ||
+               statusTag == "unseen" && seen || statusTag == "never" && count > 0) continue;
             var (head, reading) = h.Entry.IsLesson ? (h.Entry.Word, "") : SplitWordAndReading(h.Entry.Word);
             var firstTr = h.Entry.Translations.FirstOrDefault();
             var transText = string.Join("；", h.Entry.Translations.Select(t => t.Translation));
             _rows.Add(new VocabRowItem
             {
+                Plays = count,
                 Source = h.SourceBook,
                 Headword = head,
                 Reading = reading,
@@ -312,12 +348,15 @@ public partial class SettingsWindow : Window
         if (dlg.ShowDialog() != true) return;
         try
         {
-            var targetDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "VocabHuggingMeWpf", "vocabulary");
-            Directory.CreateDirectory(targetDir);
-            File.Copy(dlg.FileName, Path.Combine(targetDir, Path.GetFileName(dlg.FileName)), overwrite: true);
-            _vocab.LoadAll();
-            RebuildBookCombo();
-            PopulateVocabGrid();
+            var data = Library.Read(dlg.FileName);
+            var name = Path.GetFileNameWithoutExtension(dlg.FileName);
+            if (_vocab.Books.Any(b => b.Name.Equals(name, StringComparison.OrdinalIgnoreCase)))
+            {
+                name = AskName("导入为独立词库", name + " 副本");
+                if (name == "") return;
+            }
+            _vocab.Personal!.Save(name, data.Category, data.Words);
+            ReloadLibrary(name);
         }
         catch (Exception ex)
         {
@@ -327,9 +366,7 @@ public partial class SettingsWindow : Window
 
     private void ReloadBooksBtn_Click(object sender, RoutedEventArgs e)
     {
-        _vocab.LoadAll();
-        RebuildBookCombo();
-        PopulateVocabGrid();
+        ReloadLibrary(BookCombo.Text);
     }
 
     private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
@@ -346,7 +383,7 @@ public partial class SettingsWindow : Window
     {
         if (VocabGrid.SelectedItem is not VocabRowItem row) return;
         var entry = row.Entry;
-        var lines = new List<string> { $"{entry.Word}  ·  {row.Source}" };
+        var lines = new List<string> { $"{entry.Word}  ·  {row.Source}  ·  播放 {_scheduler.Stats(row.Source).Plays(entry.Key)} 次{(_vocab.Personal!.Edited(entry) ? "  ·  个人修订" : "")}" };
         foreach (var tr in entry.Translations)
             lines.Add(string.IsNullOrWhiteSpace(tr.Type) ? tr.Translation : $"{tr.Type}  {tr.Translation}");
         DetailScroll.ScrollToTop();
@@ -364,7 +401,7 @@ public partial class SettingsWindow : Window
             if (entry.Related.Length > 0) lines.Add("辨析　" + entry.Related);
         }
         else foreach (var ph in entry.Phrases.Take(2))
-            lines.Add(string.IsNullOrWhiteSpace(ph.Translation) ? ph.Phrase : $"{ph.Phrase}    {ph.Translation}");
+                lines.Add(string.IsNullOrWhiteSpace(ph.Translation) ? ph.Phrase : $"{ph.Phrase}    {ph.Translation}");
         DetailText.Text = string.Join("\n", lines);
     }
 
@@ -444,6 +481,7 @@ public partial class SettingsWindow : Window
         {
             _config.Order = ord;
             _onPlaylistChanged();
+            PopulateVocabGrid();
         }
     }
 
@@ -464,7 +502,7 @@ public partial class SettingsWindow : Window
         _config.ClickThrough = ClickThroughCheck.IsChecked == true;
         _config.PauseOnHover = PauseHoverCheck.IsChecked == true;
         _config.ShowToolbarOnHover = ToolbarCheck.IsChecked == true;
-        _config.ShowPhrases = PhrasesCheck.IsChecked == true;
+
         _config.SkipLearned = SkipLearnedCheck.IsChecked == true;
         _config.IncludeLearnedInReview = IncludeLearnedReviewCheck.IsChecked == true;
         _onAppearanceChanged();
@@ -506,6 +544,7 @@ public partial class SettingsWindow : Window
         {
             _config.IntervalSeconds = Math.Clamp(val, 2, 120);
             IntervalBox.Text = _config.IntervalSeconds.ToString();
+            UpdatePractice();
             _onAppearanceChanged();
         }
     }

@@ -91,8 +91,9 @@ public partial class HandlesWindow : Window
         DoneBtn.Foreground = new SolidColorBrush(learned ? Color.FromRgb(74, 222, 128) : Colors.White);
     }
 
-    public void ShowToast(string message, Action undoAction)
+    public void ShowToast(string message, Action undoAction,string actionText="撤销")
     {
+        UndoBtn.Content=actionText;
         _undoAction = undoAction;
         ToastText.Text = message;
         ToastPill.Visibility = Visibility.Visible;

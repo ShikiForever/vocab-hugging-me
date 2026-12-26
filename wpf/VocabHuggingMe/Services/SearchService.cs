@@ -59,7 +59,7 @@ public static class SearchService
     {
         if (string.IsNullOrWhiteSpace(input)) return string.Empty;
         var chars = input.Trim().ToLowerInvariant()
-            .Where(c => !char.IsWhiteSpace(c) && c != '～' && c != '~' && c != '・' && c != '·' && c != '①' && c != '②' && c != '③' && c != '④' && c != '⑤' && c != '⑥' && c != '⓪');
+            .Where(c => !char.IsWhiteSpace(c) && c is not ('～' or '〜' or '~' or '・' or '·' or 'ˇ' or '⓪' or >= '①' and <= '⑳'));
         return new string(chars.ToArray());
     }
 

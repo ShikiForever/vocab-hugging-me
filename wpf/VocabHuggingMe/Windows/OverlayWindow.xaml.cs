@@ -218,6 +218,8 @@ public partial class OverlayWindow : Window
             maxW,
             useOutline ? 3.2 : 0.0));
 
+        if (_config.HeadOnly) return;
+
         // Line 2: type + translations
         if (entry.Translations.Count > 0)
         {
@@ -293,7 +295,7 @@ public partial class OverlayWindow : Window
                 TextWrapping = TextWrapping.Wrap,
                 MaxWidth = maxWidth,
                 Margin = new Thickness(0, topMargin, 0, 0),
-                FontFamily = new FontFamily("Microsoft YaHei UI"),
+                FontFamily = VocabularyFont.Family,
                 LineStackingStrategy = LineStackingStrategy.MaxHeight
             };
             foreach (var (text, size, weight, brush) in segments)
@@ -322,7 +324,7 @@ public partial class OverlayWindow : Window
         double pad = Math.Ceiling(visibleRim) + 3.0;
         double availW = Math.Max(40, maxWidth - pad * 2);
         var typeface = new Typeface(
-            new FontFamily("Microsoft YaHei UI"),
+            VocabularyFont.Family,
             FontStyles.Normal,
             segments[0].weight,
             FontStretches.Normal);

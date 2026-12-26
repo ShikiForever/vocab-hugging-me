@@ -13,6 +13,8 @@ public sealed class VocabService
 
     public List<VocabBook> Books { get; } = [];
 
+    public Library? Personal { get; set; }
+
     public void LoadAll()
     {
         Books.Clear();
@@ -67,6 +69,7 @@ public sealed class VocabService
                 ]
             });
         }
+        Personal?.Attach(Books);
     }
 
     private static VocabBook? TryLoadBook(string name, string path)

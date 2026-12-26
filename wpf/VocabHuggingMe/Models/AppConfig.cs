@@ -26,6 +26,14 @@ public sealed class AppConfig
     public bool ShowToolbarOnHover { get; set; } = true;
     public bool ClickThrough { get; set; } = true;
     public bool WhiteTextInGlass { get; set; } = true;
+    public bool Loop { get; set; } = true;
+    public bool AutoPause { get; set; } = true;
+    public bool EqualMix { get; set; }
+    public bool HeadOnly { get; set; }
+    public bool ShowCounts { get; set; }
+    public bool Cloze { get; set; }
+    public int MaskMode { get; set; }
+    public int Reveal { get; set; } = 60;
     public bool ShowPhrases { get; set; } = true;
     public bool SkipLearned { get; set; } = true;
     public bool IncludeLearnedInReview { get; set; } = true;

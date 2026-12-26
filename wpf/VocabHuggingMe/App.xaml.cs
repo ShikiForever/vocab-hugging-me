@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+using System.Drawing;
+using System.Threading;
 using System.Windows;
 using System.Windows.Forms;
 using System.Windows.Media;
@@ -17,6 +18,8 @@ public partial class App : System.Windows.Application
     private HandlesWindow _handles = null!;
     private SettingsWindow? _settingsWindow;
     private NotifyIcon? _tray;
+    private Mutex? _instanceMutex;
+    private bool _ownsMutex;
 
     private DispatcherTimer _playTimer = null!;
     private DispatcherTimer _hoverTimer = null!;
@@ -28,6 +31,16 @@ public partial class App : System.Windows.Application
 
     protected override void OnStartup(StartupEventArgs e)
     {
+        _instanceMutex = new Mutex(initiallyOwned: true, @"Local\VocabHuggingMe_SingleInstance", out bool createdNew);
+        if (!createdNew)
+        {
+            _instanceMutex.Dispose();
+            _instanceMutex = null;
+            Shutdown();
+            return;
+        }
+        _ownsMutex = true;
+
         base.OnStartup(e);
 
         _settings = new SettingsService();
@@ -39,9 +52,12 @@ public partial class App : System.Windows.Application
         {
             StartupService.SyncExecutablePathIfEnabled();
         }
-        _vocab = new VocabService();
+        _db = new LocalStore(_settings.DataDirectory);
+        _vocab = new VocabService { Personal = new Library(_db, _settings.Config) };
         _vocab.LoadAll();
-        _scheduler = new WordScheduler();
+        _scheduler = new WordScheduler(_db, _settings.Config);
+        _knownLearned = new(_settings.Config.LearnedWords);
+        _skip = _settings.Config.SkipLearned; _loop = _settings.Config.Loop;
 
         var cfg = _settings.Config;
         if (string.IsNullOrWhiteSpace(cfg.SelectedBook) || _vocab.Books.All(b => b.Name != cfg.SelectedBook))
@@ -55,6 +71,7 @@ public partial class App : System.Windows.Application
         _overlay.Height = Math.Clamp(cfg.OverlayHeight, 120, wa.Height);
         _overlay.Left = double.IsNaN(cfg.OverlayX) ? (wa.Right - _overlay.Width - 36) : cfg.OverlayX;
         _overlay.Top = double.IsNaN(cfg.OverlayY) ? (wa.Top + 60) : cfg.OverlayY;
+        cfg.OverlayX = _overlay.Left; cfg.OverlayY = _overlay.Top;
         _overlay.Show();
 
         _handles = new HandlesWindow(_overlay, cfg, () => _settings.Save())
@@ -73,11 +90,10 @@ public partial class App : System.Windows.Application
         _handles.Show();
         _handles.SyncBounds();
 
-        _playTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(Math.Max(2, cfg.IntervalSeconds)) };
-        _playTimer.Tick += (_, _) =>
-        {
-            if (!_hovered || !cfg.PauseOnHover) StepNext();
-        };
+        _playTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(120) };
+        _playTimer.Tick += (_, _) => TickPlayback();
+        Microsoft.Win32.SystemEvents.SessionSwitch += SessionChanged;
+        Microsoft.Win32.SystemEvents.PowerModeChanged += PowerChanged;
 
         _hoverTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(70) };
         _hoverTimer.Tick += (_, _) => PollHover();
@@ -86,12 +102,37 @@ public partial class App : System.Windows.Application
         SetupTray();
         ReloadCurrentBook();
         _playTimer.Start();
+        if (e.Args.Contains("--records"))
+        {
+            ShowSettings();
+            _settingsWindow!.OpenRecords();
+        }
     }
 
     private void SetupTray()
     {
         var menu = new ContextMenuStrip();
         menu.Items.Add("打开设置", null, (_, _) => ShowSettings());
+        var pause = menu.Items.Add("暂停播放");
+        var hide = menu.Items.Add("隐藏悬浮窗");
+        menu.Opening += (_, _) =>
+        {
+            pause.Text = _manual || _scheduler.Finished ? "继续播放" : "暂停播放";
+            hide.Text = _hidden ? "显示悬浮窗" : "隐藏悬浮窗";
+        };
+        pause.Click += (_, _) =>
+        {
+            if (_scheduler.Finished) { _manual = false; StepNext(); }
+            else { _manual = !_manual; UpdateClock(); }
+        };
+        hide.Click += (_, _) =>
+        {
+            _hidden = !_hidden;
+            if (_hidden) { _handles.Hide(); _overlay.Hide(); _hovered = false; _handles.SetToolbarVisible(false); }
+            else { _overlay.Show(); _handles.Show(); _handles.SyncBounds(); }
+            UpdateClock();
+            if (!_hidden && _scheduler.Current == null && !_scheduler.Finished) Advance(false);
+        };
         menu.Items.Add("下一个单词", null, (_, _) => StepNext());
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add("退出程序", null, (_, _) => ShutdownCleanly());
@@ -118,8 +159,9 @@ public partial class App : System.Windows.Application
             _settingsWindow = new SettingsWindow(
                 _settings.Config,
                 _vocab,
+                _scheduler,
                 OnAppearanceChanged,
-                ReloadCurrentBook,
+                SelectPlaylist,
                 PreviewWord,
                 StepNext,
                 ShutdownCleanly);
@@ -131,84 +173,135 @@ public partial class App : System.Windows.Application
     private void OnAppearanceChanged()
     {
         var cfg = _settings.Config;
-        _playTimer.Interval = TimeSpan.FromSeconds(Math.Max(2, cfg.IntervalSeconds));
+        bool learnedChanged = !_knownLearned.SetEquals(cfg.LearnedWords);
+        SyncLearning();
+        if (cfg.ReviewTarget.Length > 0 || _scheduler.Sources.Any(b => b.Name.StartsWith(WordScheduler.Review))) RefreshReview();
+        else if (learnedChanged || _skip != cfg.SkipLearned || _loop != cfg.Loop) _scheduler.Refresh();
+        _skip = cfg.SkipLearned; _loop = cfg.Loop;
+        if (cfg.MaskMode != 2) _maskMode = cfg.MaskMode;
+        if (cfg.Cloze && _hovered) _revealed = true;
         _overlay.ApplyClickThrough(cfg.ClickThrough);
         _overlay.ApplyStyle();
         _handles.SyncBounds();
-        if (Displayed is not null)
-        {
-            _overlay.RenderWord(Displayed);
-        }
+        Draw();
+        UpdateClock();
         _settings.Save();
     }
 
     private void PreviewWord(Models.WordEntry entry)
     {
         _preview = entry;
-        _overlay.RenderWord(entry);
-        SyncButtonStates();
-    }
-
-    private void ReloadCurrentBook()
-    {
-        var cfg = _settings.Config;
-        List<Models.WordEntry> pool;
-
-        if (!string.IsNullOrWhiteSpace(cfg.ReviewTarget))
-        {
-            var allByWord = _vocab.Books.SelectMany(b => b.Words)
-                .GroupBy(w => w.StudyKey)
-                .ToDictionary(g => g.Key, g => g.First());
-            IEnumerable<string> keys = cfg.ReviewTarget switch
-            {
-                SettingsWindow.LearnedFolder => cfg.LearnedWords,
-                SettingsWindow.AllStarsFolder => cfg.StarredWords.Union(cfg.FolderMarks.Keys),
-                _ => cfg.FolderMarks.Where(kv => kv.Value.Contains(cfg.ReviewTarget)).Select(kv => kv.Key)
-            };
-            pool = keys.Where(k => allByWord.ContainsKey(k))
-                .Where(k => cfg.ReviewTarget == SettingsWindow.LearnedFolder || cfg.IncludeLearnedInReview || !cfg.LearnedWords.Contains(k))
-                .Select(k => allByWord[k])
-                .ToList();
-        }
-        else if (cfg.SelectedBooks.Count > 1)
-        {
-            pool = _vocab.Books.Where(b => cfg.SelectedBooks.Contains(b.Name))
-                .SelectMany(b => b.Words)
-                .GroupBy(w => w.StudyKey)
-                .Select(g => g.First())
-                .ToList();
-        }
-        else
-        {
-            var target = cfg.SelectedBooks.FirstOrDefault() ?? cfg.SelectedBook;
-            var book = _vocab.Books.FirstOrDefault(b => b.Name == target) ?? _vocab.Books[0];
-            pool = book.Words;
-        }
-
-        _scheduler.SetPool(pool, cfg.Order, string.IsNullOrWhiteSpace(cfg.ReviewTarget) && cfg.SkipLearned, cfg.LearnedWords);
-        StepNext();
-        _settings.Save();
-    }
-
-    private void StepNext()
-    {
-        _advanceOnLeave = false;
-        var next = _scheduler.Next(_settings.Config.Order);
-        if (next is null) return;
-        _preview = null;
-        _overlay.RenderWord(next);
-        SyncButtonStates();
         RestartPlayTimer();
     }
 
+    private LocalStore _db = null!;
+    private HashSet<string> _knownLearned = [];
+    private bool _skip, _loop;
+    private void RefreshReview()
+    {
+        var cfg = _settings.Config;
+        if (cfg.ReviewTarget.Length == 0)
+        {
+            if (_scheduler.Sources.Any(b => b.Name.StartsWith(WordScheduler.Review))) ReloadCurrentBook();
+            else _scheduler.Refresh();
+            return;
+        }
+        var review = WordScheduler.ReviewBook(cfg.ReviewTarget, _vocab, cfg);
+        if (_scheduler.Sources.Count == 1 && _scheduler.Sources[0].Name == review.Name)
+        {
+            _scheduler.Sources[0] = review;
+            _scheduler.Refresh();
+        }
+        else ReloadCurrentBook();
+    }
+    private bool _manual, _hidden, _locked, _asleep, _revealed;
+    private readonly System.Diagnostics.Stopwatch _elapsed = new();
+    private int _maskMode;
+    private bool Suspended => _hidden || (_settings.Config.AutoPause && (_locked || _asleep));
+    private bool Paused => Suspended || _manual || (_hovered && (_settings.Config.PauseOnHover || _settings.Config.Cloze));
+    private void SessionChanged(object? sender, Microsoft.Win32.SessionSwitchEventArgs e)
+    {
+        Dispatcher.InvokeAsync(() =>
+        {
+            if (e.Reason == Microsoft.Win32.SessionSwitchReason.SessionLock) _locked = true;
+            if (e.Reason == Microsoft.Win32.SessionSwitchReason.SessionUnlock) _locked = false;
+            UpdateClock();
+        });
+    }
+    private void PowerChanged(object sender, Microsoft.Win32.PowerModeChangedEventArgs e)
+    {
+        Dispatcher.InvokeAsync(() =>
+        {
+            if (e.Mode == Microsoft.Win32.PowerModes.Suspend) _asleep = true;
+            if (e.Mode == Microsoft.Win32.PowerModes.Resume) _asleep = false;
+            UpdateClock();
+        });
+    }
+    private void SyncLearning()
+    {
+        var learned = _settings.Config.LearnedWords;
+        _scheduler.Unlearn(_vocab.Books, _knownLearned.Except(learned).ToHashSet());
+        _knownLearned = new(learned);
+        SyncButtonStates();
+    }
+    private void SelectPlaylist()
+    {
+        _manual = false;
+        ReloadCurrentBook();
+    }
+    private void ReloadCurrentBook()
+    {
+        var cfg = _settings.Config;
+        List<Models.VocabBook> books;
+        if (cfg.ReviewTarget.Length > 0) books = [WordScheduler.ReviewBook(cfg.ReviewTarget, _vocab, cfg)];
+        else
+        {
+            books = _vocab.Books.Where(b => cfg.SelectedBooks.Contains(b.Name)).ToList();
+            if (books.Count == 0) books = [_vocab.Books.FirstOrDefault(b => b.Name == cfg.SelectedBook) ?? _vocab.Books[0]];
+        }
+        _preview = null;
+        _scheduler.SetBooks(books);
+        if (_scheduler.Current != null) RestartPlayTimer();
+        else if (!Suspended && !_manual) Advance(false);
+        else _overlay.RenderWord(new() { Word = "暂停播放" });
+        _settings.Save();
+    }
+    private void TickPlayback()
+    {
+        if (Paused || _scheduler.Finished) return;
+        var cfg = _settings.Config;
+        double portion = _elapsed.Elapsed.TotalSeconds / Math.Max(2, cfg.IntervalSeconds);
+        if (_scheduler.Current == null || portion >= 1) Advance(false);
+        else if (cfg.Cloze && !_revealed && portion >= cfg.Reveal / 100d) { _revealed = true; Draw(); }
+    }
+    private void Draw()
+    {
+        if (Displayed is not { } word) return;
+        var cfg = _settings.Config;
+        _overlay.RenderWord(_preview == null && cfg.Cloze && !_revealed ? Practice.Mask(word, _maskMode) : word);
+    }
+    private void StepNext() => Advance(true);
+    private void Advance(bool manual)
+    {
+        if (Suspended) return;
+        _advanceOnLeave = false;
+        var next = _scheduler.Next(manual);
+        _preview = null;
+        if (next == null)
+        {
+            _revealed = true;
+            if (_scheduler.Current != null) _handles.ShowToast("本轮完成", () => StepNext(), "继续");
+            if (_scheduler.Current == null) _overlay.RenderWord(new() { Word = "暂无可播放词条" });
+            else Draw();
+            UpdateClock(); SyncButtonStates(); return;
+        }
+        RestartPlayTimer();
+        _settingsWindow?.PlaybackUpdated(next);
+    }
     private void StepBack()
     {
-        _advanceOnLeave = false;
-        var prev = _scheduler.Previous();
-        if (prev is null) return;
-        _preview = null;
-        _overlay.RenderWord(prev);
-        SyncButtonStates();
+        if (_scheduler.Previous() == null) return;
+        _advanceOnLeave = false; _preview = null;
         RestartPlayTimer();
     }
 
@@ -218,12 +311,14 @@ public partial class App : System.Windows.Application
         if (cur is null) return;
         bool had = _settings.Config.IsInFolder(cur.StudyKey, folder);
         _settings.Config.ToggleFolder(cur.StudyKey, folder);
+        if (_settings.Config.ReviewTarget.Length > 0) RefreshReview();
         _settings.Save();
         SyncButtonStates();
         _settingsWindow?.RefreshMarksView();
         _handles.ShowToast(had ? "已移出" : $"已收藏({folder})", () =>
         {
             _settings.Config.ToggleFolder(cur.StudyKey, folder);
+            if (_settings.Config.ReviewTarget.Length > 0) RefreshReview();
             _settings.Save();
             SyncButtonStates();
             _settingsWindow?.RefreshMarksView();
@@ -249,16 +344,19 @@ public partial class App : System.Windows.Application
         SyncButtonStates();
         _settingsWindow?.RefreshMarksView();
         _advanceOnLeave = !was;
+        SyncLearning();
+        RefreshReview();
         _handles.ShowToast(was ? "已恢复" : "已学", () =>
         {
             _advanceOnLeave = false;
             if (was) learned.Add(cur.StudyKey);
             else learned.Remove(cur.StudyKey);
+            SyncLearning(); RefreshReview();
             _settingsWindow?.RefreshMarksView();
             _settings.Save();
             SyncButtonStates();
         });
-        if (!_settings.Config.PauseOnHover && _advanceOnLeave) StepNext();
+        if (!Paused && _advanceOnLeave) Advance(false);
     }
 
     private void SyncButtonStates()
@@ -269,10 +367,17 @@ public partial class App : System.Windows.Application
         _handles.UpdateButtonStates(_scheduler.CanGoBack, starred, learned);
     }
 
+    private void UpdateClock()
+    {
+        if (Paused || _scheduler.Finished) _elapsed.Stop();
+        else _elapsed.Start();
+    }
     private void RestartPlayTimer()
     {
-        _playTimer.Stop();
-        if (!_hovered || !_settings.Config.PauseOnHover) _playTimer.Start();
+        _elapsed.Reset();
+        _revealed = _hovered;
+        _maskMode = _settings.Config.MaskMode == 2 ? Random.Shared.Next(2) : _settings.Config.MaskMode;
+        UpdateClock(); Draw(); SyncButtonStates();
     }
 
     private void PollHover()
@@ -303,15 +408,9 @@ public partial class App : System.Windows.Application
         {
             _hovered = hit;
             _handles.SetToolbarVisible(hit);
-            if (hit && _settings.Config.PauseOnHover)
-            {
-                _playTimer.Stop();
-            }
-            else if (!hit)
-            {
-                if (_advanceOnLeave) StepNext();
-                else RestartPlayTimer();
-            }
+            if (hit && _settings.Config.Cloze) { _revealed = true; Draw(); }
+            if (!hit && _advanceOnLeave && !Paused) Advance(false);
+            UpdateClock();
         }
     }
 
@@ -325,6 +424,34 @@ public partial class App : System.Windows.Application
             _tray.Dispose();
         }
         _settings.Save();
+        ReleaseMutex();
         Shutdown();
+    }
+
+    protected override void OnExit(ExitEventArgs e)
+    {
+        ReleaseMutex();
+        Microsoft.Win32.SystemEvents.SessionSwitch -= SessionChanged;
+        Microsoft.Win32.SystemEvents.PowerModeChanged -= PowerChanged;
+        _db?.Dispose();
+        base.OnExit(e);
+    }
+
+    private void ReleaseMutex()
+    {
+        if (_instanceMutex is null) return;
+        try
+        {
+            if (_ownsMutex)
+            {
+                _instanceMutex.ReleaseMutex();
+                _ownsMutex = false;
+            }
+        }
+        catch (ApplicationException)
+        {
+        }
+        _instanceMutex.Dispose();
+        _instanceMutex = null;
     }
 }

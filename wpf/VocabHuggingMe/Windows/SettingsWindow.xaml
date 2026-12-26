@@ -124,11 +124,11 @@
         </Style>
     </Window.Resources>
 
-    <DockPanel>
+    <DockPanel Background="#F8FAFC">
         <!-- Bottom footer with red Exit button -->
         <Border DockPanel.Dock="Bottom" Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="0,1,0,0" Padding="16,10">
             <DockPanel>
-                <TextBlock x:Name="FooterStatusText" Text="Vocab Hugging Me · WPF" VerticalAlignment="Center" Foreground="#64748B" FontSize="12" />
+                <TextBlock x:Name="FooterStatusText" Text="Vocab Hugging Me · v1.3.0" VerticalAlignment="Center" Foreground="#64748B" FontSize="12" />
                 <Button Content="退出程序" DockPanel.Dock="Right" HorizontalAlignment="Right" Style="{StaticResource DangerBtn}" Click="ExitBtn_Click" />
             </DockPanel>
         </Border>
@@ -156,12 +156,44 @@
                                 <CheckBox x:Name="ClickThroughCheck" Content="鼠标穿透文字区（推荐开启）" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
                                 <CheckBox x:Name="PauseHoverCheck" Content="鼠标移入悬浮窗时暂停切词" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
                                 <CheckBox x:Name="ToolbarCheck" Content="悬停时在右侧显示竖排快捷工具栏" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
-                                <CheckBox x:Name="PhrasesCheck" Content="显示例句与常用短语" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
+                                <CheckBox x:Name="LockCheck" Content="锁屏或休眠时暂停，恢复后继续" Click="PracticeChanged" Margin="0,0,0,8"/>
+                                <CheckBox x:Name="LoopCheck" Content="本轮结束后循环播放" Click="PracticeChanged" Margin="0,0,0,8"/>
                                 <CheckBox x:Name="SkipLearnedCheck" Content="普通播放时跳过已学单词（全部学完自动全量复习）" Margin="0,0,0,8" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
                                 <CheckBox x:Name="IncludeLearnedReviewCheck" Content="复习指定收藏夹时包含已学词" FontSize="13" Checked="Option_Changed" Unchecked="Option_Changed" />
                             </StackPanel>
                         </Border>
 
+                        <Border Background="White" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
+                            <StackPanel>
+                                <TextBlock Text="内容与复习" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                                <WrapPanel>
+                                    <TextBlock Text="显示内容" VerticalAlignment="Center"/>
+                                    <ComboBox x:Name="ContentLevel" Margin="10,0,18,0" Width="190" Padding="6" SelectionChanged="PracticeChanged">
+                                        <ComboBoxItem Content="仅词条"/><ComboBoxItem Content="词条和释义"/><ComboBoxItem Content="词条、释义和例句"/>
+                                    </ComboBox>
+                                    <TextBlock Text="混播频率" VerticalAlignment="Center"/>
+                                    <ComboBox x:Name="MixWeight" Margin="10,0,0,0" Width="150" Padding="6" SelectionChanged="PracticeChanged">
+                                        <ComboBoxItem Content="按词条数分配"/><ComboBoxItem Content="词库平均分配"/>
+                                    </ComboBox>
+                                </WrapPanel>
+                                <CheckBox x:Name="ClozeCheck" Content="启用挖空复习" Margin="0,14,0,0" Click="PracticeChanged"/>
+                                <StackPanel x:Name="PracticeOptions" Margin="0,12,0,0">
+                                    <WrapPanel>
+                                        <TextBlock Text="日语单词" VerticalAlignment="Center"/>
+                                        <ComboBox x:Name="MaskChoice" Width="170" Padding="6" Margin="12,0,16,0" SelectionChanged="PracticeChanged">
+                                            <ComboBoxItem Content="隐藏对应假名"/><ComboBoxItem Content="隐藏汉字"/><ComboBoxItem Content="随机二选一"/>
+                                        </ComboBox>
+                                        <TextBlock Text="英语保留首尾字母，随机挖空中间部分" VerticalAlignment="Center" Foreground="#475569"/>
+                                    </WrapPanel>
+                                    <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                                        <TextBlock Text="揭晓时间" VerticalAlignment="Center"/>
+                                        <Slider x:Name="RevealSlider" Width="200" Minimum="10" Maximum="90" TickFrequency="5" IsSnapToTickEnabled="True" Margin="12,0" ValueChanged="PracticeChanged"/>
+                                        <TextBlock x:Name="RevealLabel" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                    <TextBlock Text="悬停即可揭晓并暂停。日语保留音调，语法和变形照常显示。" Margin="0,10,0,0" Foreground="#64748B"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
                         <Border Background="#FFFFFF" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,14">
                             <StackPanel>
                                 <TextBlock Text="系统" FontSize="15" FontWeight="SemiBold" Foreground="#0F172A" Margin="0,0,0,12" />
@@ -194,7 +226,7 @@
             </TabItem>
 
             <!-- Tab 2: 词库 (Matches reference screenshot layout 1:1!) -->
-            <TabItem Header="词库">
+            <TabItem Header="词库" x:Name="BooksTab">
                 <Grid Margin="18,14,18,12">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
@@ -205,8 +237,8 @@
                     </Grid.RowDefinitions>
 
                     <!-- Row 0: 浏览 + 词库下拉 + 开始播放 / 混合播放 / 导入 / 重新加载 + 正在播放 -->
-                    <DockPanel Grid.Row="0" Margin="0,0,0,12">
-                        <TextBlock Text="正在播放" DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="#1976D2" FontSize="13" Margin="0,0,6,0" x:Name="NowPlayingLabel" />
+                    <StackPanel Grid.Row="0"><DockPanel Margin="0,0,0,9">
+                        <TextBlock Text="正在播放" DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="#1976D2" FontSize="13" Margin="0,0,6,0" x:Name="NowPlayingLabel" MaxWidth="175" TextTrimming="CharacterEllipsis" />
                         <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                             <TextBlock Text="浏览" FontSize="14" FontWeight="SemiBold" Foreground="#0F172A" VerticalAlignment="Center" Margin="0,0,10,0" />
                             <ComboBox x:Name="BookCombo" Width="168" Padding="8,6" FontSize="13" Margin="0,0,10,0" SelectionChanged="BookCombo_Changed" />
@@ -217,6 +249,16 @@
                         </StackPanel>
                     </DockPanel>
 
+                    <WrapPanel Margin="0,0,0,10">
+                        <Button Content="新建词库" Tag="new" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="添加词条" Tag="add" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="编辑 / 修订" Tag="edit" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="恢复原文" Tag="restore" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="删除词条" Tag="delete" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="复制到…" Tag="copy" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <Button Content="导出" Tag="export" Click="BookAction" Style="{StaticResource FlatBtn}" Padding="10,4" Margin="0,0,6,0"/>
+                        <CheckBox x:Name="CountsCheck" Content="播放次数" VerticalAlignment="Center" Margin="8,0" Click="PracticeChanged"/>
+                    </WrapPanel></StackPanel>
                     <!-- Row 1: 搜索框 + 范围 + 状态 + 包含例句 -->
                     <Grid Grid.Row="1" Margin="0,0,0,10">
                         <Grid.ColumnDefinitions>
@@ -238,6 +280,10 @@
                             <ComboBoxItem Content="未学" Tag="unlearned" />
                             <ComboBoxItem Content="已学" Tag="learned" />
                             <ComboBoxItem Content="已收藏" Tag="starred" />
+                            <ComboBoxItem Content="本轮待播放" Tag="pending"/>
+                            <ComboBoxItem Content="本轮已播放" Tag="seen"/>
+                            <ComboBoxItem Content="本轮未播放" Tag="unseen"/>
+                            <ComboBoxItem Content="从未播放" Tag="never"/>
                         </ComboBox>
                         <CheckBox x:Name="SearchPhrasesCheck" Grid.Column="3" Content="包含例句" Margin="12,0,0,0" VerticalAlignment="Center" FontSize="13" Checked="Filter_Changed" Unchecked="Filter_Changed" />
                     </Grid>
@@ -268,7 +314,8 @@
                             <DataGridTextColumn x:Name="HeadColumn" Header="单词" Binding="{Binding Headword}" IsReadOnly="True" Width="160" />
                             <DataGridTextColumn x:Name="ReadingColumn" Header="读音" Binding="{Binding Reading}" IsReadOnly="True" Width="160" />
                             <DataGridTextColumn x:Name="TypeColumn" Header="词性" Binding="{Binding Type}" IsReadOnly="True" Width="105" />
-                            <DataGridTextColumn Header="释义" Binding="{Binding Translation}" IsReadOnly="True" Width="*" />
+                            <DataGridTextColumn Header="释义" Binding="{Binding Translation}" IsReadOnly="True" Width="*" MinWidth="150" />
+                            <DataGridTextColumn x:Name="PlaysColumn" Header="播放次数" Binding="{Binding Plays}" IsReadOnly="True" Width="76"/>
                             <DataGridTextColumn Header="来源" Binding="{Binding Source}" IsReadOnly="True" Width="105" />
                             <DataGridTemplateColumn Header="收藏" Width="62">
                                 <DataGridTemplateColumn.CellTemplate>
@@ -349,6 +396,30 @@
                 </Grid>
             </TabItem>
 
+            <TabItem x:Name="RecordsTab" Header="播放记录">
+                <DockPanel Margin="20,16">
+                    <UniformGrid DockPanel.Dock="Top" Columns="3" Margin="0,0,0,16">
+                        <Border Background="#E0F2FE" Padding="16,12" CornerRadius="9" Margin="0,0,8,0">
+                            <StackPanel><TextBlock Foreground="#475569" Text="今日播放"/><TextBlock x:Name="TodayValue" FontWeight="SemiBold" FontSize="26" Foreground="#0369A1"/></StackPanel>
+                        </Border>
+                        <Border Background="#EDE9FE" Padding="16,12" CornerRadius="9" Margin="0,0,8,0">
+                            <StackPanel><TextBlock Foreground="#475569" Text="累计播放"/><TextBlock x:Name="TotalValue" FontWeight="SemiBold" FontSize="26" Foreground="#6D28D9"/></StackPanel>
+                        </Border>
+                        <Border Background="#DCFCE7" Padding="16,12" CornerRadius="9" Margin="0,0,8,0">
+                            <StackPanel><TextBlock Foreground="#475569" Text="已学词条"/><TextBlock x:Name="KnownValue" FontWeight="SemiBold" FontSize="26" Foreground="#047857"/></StackPanel>
+                        </Border>
+                    </UniformGrid>
+                    <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+                        <Button DockPanel.Dock="Right" Content="清空所有记录" Click="ClearRecords" Style="{StaticResource DangerBtn}"/>
+                        <TextBlock Text="搜索" VerticalAlignment="Center"/>
+                        <TextBox x:Name="RecordSearch" Width="165" Margin="8,0,14,0" Padding="7" TextChanged="RecordsChanged"/>
+                        <CheckBox x:Name="AllRecords" Content="显示全部" VerticalAlignment="Center" Click="RecordsChanged"/>
+                        <CheckBox x:Name="RecentFirst" Content="最近播放优先" IsChecked="True" VerticalAlignment="Center" Margin="16,0,0,0" Click="RecordsChanged"/>
+                    </DockPanel>
+                    <TextBlock DockPanel.Dock="Top" x:Name="ModeCaption" Foreground="#64748B" Margin="0,0,0,10"/>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel x:Name="RecordList"/></ScrollViewer>
+                </DockPanel>
+            </TabItem>
             <!-- Tab 4: 外观 -->
             <TabItem Header="外观">
                 <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="20">

@@ -35,7 +35,12 @@ public sealed class WordEntry
 
     [JsonIgnore] public bool IsLesson => Kind is "grammar" or "conjugation";
     // Existing books keep their original keys. Lesson IDs are stable across edits.
-    [JsonIgnore] public string StudyKey => IsLesson && !string.IsNullOrWhiteSpace(Id)
+    [JsonIgnore] public string Book { get; set; } = "";
+    [JsonIgnore] public string Key { get; set; } = "";
+    [JsonIgnore] public string? OriginalKey { get; set; }
+    [JsonIgnore] public string StudyKey => OriginalKey ?? NativeKey;
+    [JsonIgnore]
+    public string NativeKey => Id?.StartsWith("user-") == true ? "@user/" + Id : IsLesson && !string.IsNullOrWhiteSpace(Id)
         ? $"@{Kind}/{Id}" : Word;
 
     [JsonPropertyName("word")]
@@ -50,6 +55,8 @@ public sealed class WordEntry
 
 public sealed class VocabBook
 {
+    public string Category { get; set; } = "";
+    public bool Custom => Category.Length > 0;
     public string Name { get; set; } = string.Empty;
     public string Path { get; set; } = string.Empty;
     public List<WordEntry> Words { get; set; } = [];
