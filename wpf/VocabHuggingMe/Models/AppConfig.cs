@@ -21,6 +21,11 @@ public sealed class AppConfig
 {
     public OverlayVisualStyle Style { get; set; } = OverlayVisualStyle.CrystalGlass;
     public bool NearReflection { get; set; } = true;
+    public int RifeFactor { get; set; } = 4;
+    public bool NecoEnabled { get; set; }
+    // Preserve legacy settings on save without loading custom files.
+    public bool CompanionEnabled { get; set; }
+    public Dictionary<int, string> CompanionFiles { get; set; } = [];
     public bool SnowEnabled { get; set; } = true;
     public bool PauseOnHover { get; set; } = true;
     public bool ShowToolbarOnHover { get; set; } = true;
@@ -28,6 +33,12 @@ public sealed class AppConfig
     public bool WhiteTextInGlass { get; set; } = true;
     public bool Loop { get; set; } = true;
     public bool AutoPause { get; set; } = true;
+    public int ThemeChoice { get; set; }
+    public int LastTab { get; set; }
+    public string DisplayName { get; set; } = "";
+    public int[] WindowPixels { get; set; } = [];
+    public List<SourceChoice> RecentSources { get; set; } = [];
+    public Dictionary<string,MixProfile> MixMemory { get; set; } = [];
     public bool EqualMix { get; set; }
     public bool HeadOnly { get; set; }
     public bool ShowCounts { get; set; }

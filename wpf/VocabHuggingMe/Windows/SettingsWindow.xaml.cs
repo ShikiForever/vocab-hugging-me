@@ -80,8 +80,9 @@ public partial class SettingsWindow : Window
         DetailText.FontFamily = MarkedWordsList.FontFamily = VocabularyFont.Family;
         VocabGrid.ItemsSource = _rows;
         LoadValues();
+        SetupLayout();
         _initializing = false;
-        MainTabs.SelectionChanged += (_, e) => { if (e.Source == MainTabs) { RefreshRecords(); RefreshCounts(); } };
+        MainTabs.SelectionChanged += (_, e) => { if (e.Source == MainTabs) { _config.LastTab = MainTabs.SelectedIndex; SaveLayout?.Invoke(); RefreshRecords(); RefreshCounts(); } };
         IsVisibleChanged += (_, _) => { if (IsVisible) { RefreshRecords(); RefreshCounts(); } };
         var midnight = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(5) };
         midnight.Tick += (_, _) => { if (IsVisible && RecordsTab.IsSelected && _day != DateTime.Today) RefreshRecords(); };
@@ -122,7 +123,9 @@ public partial class SettingsWindow : Window
         TintLabel.Text = $"{_config.GlassTintPercent}%";
         NearReflectionCheck.IsChecked = _config.NearReflection;
         NearReflectionCheck.IsEnabled = _config.Style == OverlayVisualStyle.CrystalGlass;
-        SnowCheck.IsChecked = _config.SnowEnabled;
+        RifeMode.SelectedIndex = _config.RifeFactor switch {1=>0,2=>1,_=>2};
+        Decoration.SelectedIndex = _config.NecoEnabled ? 2 : _config.SnowEnabled ? 1 : 0;
+        UpdateNecoHint();
         WhiteTextCheck.IsChecked = _config.WhiteTextInGlass;
         ClickThroughCheck.IsChecked = _config.ClickThrough;
         PauseHoverCheck.IsChecked = _config.PauseOnHover;
@@ -131,7 +134,7 @@ public partial class SettingsWindow : Window
         LoopCheck.IsChecked = _config.Loop;
         CountsCheck.IsChecked = _config.ShowCounts;
         ContentLevel.SelectedIndex = _config.HeadOnly ? 0 : _config.ShowPhrases ? 2 : 1;
-        MixWeight.SelectedIndex = _config.EqualMix ? 1 : 0;
+
         MaskChoice.SelectedIndex = _config.MaskMode;
         RevealSlider.Value = _config.Reveal;
         ClozeCheck.IsChecked = _config.Cloze;
@@ -168,7 +171,9 @@ public partial class SettingsWindow : Window
 
     private void UpdateNowPlayingLabel()
     {
-        NowPlayingLabel.ToolTip = string.Join(" + ", _config.SelectedBooks);
+        var draft = new MixDraft(_config, _vocab.Books);
+        var split = draft.Percentages();
+        NowPlayingLabel.ToolTip = draft.Review != "" ? draft.Review : string.Join(" + ", draft.Names.Select(k => $"{k} {split[k] / 10d:0.#}%"));
         if (!string.IsNullOrWhiteSpace(_config.ReviewTarget))
             NowPlayingLabel.Text = $"正在复习  {_config.ReviewTarget}";
         else if (_config.SelectedBooks.Count > 1)
@@ -299,47 +304,16 @@ public partial class SettingsWindow : Window
 
     private void MixPlayBtn_Click(object sender, RoutedEventArgs e)
     {
-        var win = new Window
+        var panel = new QuickPanel(_config, _vocab, _scheduler, false) { Owner = this };
+        panel.Accept = () =>
         {
-            Title = "选择混合播放词库",
-            Width = 340,
-            Height = 360,
-            WindowStartupLocation = WindowStartupLocation.CenterOwner,
-            Owner = this,
-            ResizeMode = ResizeMode.NoResize
+            bool change = SourceChoice.Current(_config).Id != new SourceChoice(panel.Draft.Names, "").Id;
+            panel.Draft.Review = "";
+            panel.Draft.Commit();
+            SyncFromTray();
+            if (change) _onPlaylistChanged(); else _onAppearanceChanged();
         };
-        var sp = new StackPanel { Margin = new Thickness(16) };
-        sp.Children.Add(new TextBlock { Text = "勾选要混合播放的词库：", Margin = new Thickness(0, 0, 0, 10), FontWeight = FontWeights.SemiBold });
-        var checks = new Dictionary<string, System.Windows.Controls.CheckBox>();
-        var currentSet = _config.SelectedBooks.Count > 0 ? new HashSet<string>(_config.SelectedBooks) : new HashSet<string> { _config.SelectedBook };
-        var listPanel = new StackPanel();
-        foreach (var b in _vocab.Books)
-        {
-            var cb = new System.Windows.Controls.CheckBox
-            {
-                Content = $"{b.Name}（{b.Words.Count} 条）",
-                IsChecked = currentSet.Contains(b.Name),
-                Margin = new Thickness(0, 0, 0, 6)
-            };
-            checks[b.Name] = cb;
-            listPanel.Children.Add(cb);
-        }
-        sp.Children.Add(new ScrollViewer { Height = 210, Content = listPanel });
-        var ok = new Button { Content = "开始混合播放", Margin = new Thickness(0, 12, 0, 0), Padding = new Thickness(12, 6, 12, 6), HorizontalAlignment = System.Windows.HorizontalAlignment.Right };
-        ok.Click += (_, _) =>
-        {
-            var picked = checks.Where(kv => kv.Value.IsChecked == true).Select(kv => kv.Key).ToList();
-            if (picked.Count == 0 && _vocab.Books.Count > 0) picked.Add(_vocab.Books[0].Name);
-            _config.SelectedBooks = picked;
-            _config.SelectedBook = picked.FirstOrDefault() ?? string.Empty;
-            _config.ReviewTarget = string.Empty;
-            UpdateNowPlayingLabel();
-            _onPlaylistChanged();
-            win.Close();
-        };
-        sp.Children.Add(ok);
-        win.Content = sp;
-        win.ShowDialog();
+        panel.ShowDialog();
     }
 
     private void ImportBookBtn_Click(object sender, RoutedEventArgs e)
@@ -497,7 +471,7 @@ public partial class SettingsWindow : Window
     {
         if (_initializing) return;
         _config.NearReflection = NearReflectionCheck.IsChecked == true;
-        _config.SnowEnabled = SnowCheck.IsChecked == true;
+
         _config.WhiteTextInGlass = WhiteTextCheck.IsChecked == true;
         _config.ClickThrough = ClickThroughCheck.IsChecked == true;
         _config.PauseOnHover = PauseHoverCheck.IsChecked == true;

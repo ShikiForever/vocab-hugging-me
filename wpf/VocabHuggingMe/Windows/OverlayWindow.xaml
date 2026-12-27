@@ -84,6 +84,16 @@
             </Grid>
         </ScrollViewer>
 
+        <Canvas IsHitTestVisible="False" Panel.ZIndex="13">
+            <Image x:Name="PreviousPose" Visibility="Collapsed" Width="180" Height="140"
+                   Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+            <Path x:Name="Affection" Visibility="Collapsed" Fill="#FFFF7891" Stroke="White" StrokeThickness="1.4"
+                  Data="M 9,16 C 8,15 0,10 0,5 C 0,0 6,-2 9,3 C 12,-2 18,0 18,5 C 18,10 10,15 9,16 Z">
+                <Path.RenderTransform><TranslateTransform x:Name="HeartOffset"/></Path.RenderTransform>
+            </Path>
+            <Image x:Name="Companion" Visibility="Collapsed" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+        </Canvas>
+
         <!-- Snow follows the rounded shoulders. Scale the original 510-DIP profile horizontally only. -->
         <Canvas IsHitTestVisible="False" Panel.ZIndex="12">
             <Path x:Name="SnowDriftPath" StrokeThickness="0.55" Stroke="#35888888"

@@ -56,7 +56,8 @@ public partial class OverlayWindow : Window
             ApplyStyle();
             RefreshVisualGeometry();
         };
-        Closed += (_, _) => { StopSnowLoop(); StopReflection(); };
+        IsVisibleChanged += (_, _) => UpdateCompanionTimer();
+        Closed += (_, _) => { _motion.Stop(); SetRenderClock(false); StopSnowLoop(); StopReflection(); };
     }
 
     public void ApplyClickThrough(bool enabled)
@@ -68,7 +69,7 @@ public partial class OverlayWindow : Window
         }
     }
 
-    public double TopInset =>
+    public double TopInset => _config.NecoEnabled ? NecoHeight : 
         _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled
             ? SnowBandHeight
             : 8.0;
@@ -76,7 +77,9 @@ public partial class OverlayWindow : Window
     public void ApplyStyle()
     {
         bool snow = _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled;
-        double topPad = snow ? SnowBandHeight : 8;
+        ConfigureCompanion();
+        snow &= !_config.NecoEnabled;
+        double topPad = TopInset;
         CardBorder.Margin = new Thickness(10, topPad, 10, 12);
         NearRim.Margin = CardBorder.Margin;
         if (!ReflectionEnabled) StopReflection();
@@ -401,7 +404,7 @@ public partial class OverlayWindow : Window
 
         bool snow = _config.Style != OverlayVisualStyle.ClassicBlack && _config.SnowEnabled;
         double cardW = Math.Max(20, w - 20);
-        if (snow)
+        if (snow && !_config.NecoEnabled)
         {
             double scale = (cardW - 24) / 486;
             SnowDriftPath.RenderTransform = new MatrixTransform(scale, 0, 0, 1,

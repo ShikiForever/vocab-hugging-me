@@ -177,7 +177,7 @@ public partial class HandlesWindow : Window
         _overlay.Left = nextLeft;
         _overlay.Top = nextTop;
         _config.OverlayX = nextLeft;
-        _config.OverlayY = nextTop;
+        _config.OverlayY = nextTop + _overlay.NecoLift;
         SyncBounds();
     }
 
@@ -195,7 +195,7 @@ public partial class HandlesWindow : Window
         _draggingResize = true;
         _resizeStartScreen = PointToScreen(e.GetPosition(this));
         _resizeStartW = _overlay.Width;
-        _resizeStartH = _overlay.Height;
+        _resizeStartH = _overlay.Height - _overlay.CompanionExtra;
         ResizeHandle.CaptureMouse();
         e.Handled = true;
     }
@@ -210,7 +210,7 @@ public partial class HandlesWindow : Window
         double nw = Math.Max(280, _resizeStartW + (cur.X - _resizeStartScreen.X) / dpiX);
         double nh = Math.Max(120, _resizeStartH + (cur.Y - _resizeStartScreen.Y) / dpiY);
         _overlay.Width = nw;
-        _overlay.Height = nh;
+        _overlay.Height = nh + _overlay.CompanionExtra;
         _config.OverlayWidth = nw;
         _config.OverlayHeight = nh;
         SyncBounds();

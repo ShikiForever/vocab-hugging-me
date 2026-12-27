@@ -65,6 +65,7 @@ public partial class App : System.Windows.Application
             cfg.SelectedBook = _vocab.Books[0].Name;
         }
 
+        if (e.Args.Contains("--neco")) { cfg.NecoEnabled = true; cfg.CompanionEnabled = false; }
         _overlay = new OverlayWindow(cfg);
         var wa = SystemParameters.WorkArea;
         _overlay.Width = Math.Clamp(cfg.OverlayWidth, 280, wa.Width);
@@ -72,6 +73,7 @@ public partial class App : System.Windows.Application
         _overlay.Left = double.IsNaN(cfg.OverlayX) ? (wa.Right - _overlay.Width - 36) : cfg.OverlayX;
         _overlay.Top = double.IsNaN(cfg.OverlayY) ? (wa.Top + 60) : cfg.OverlayY;
         cfg.OverlayX = _overlay.Left; cfg.OverlayY = _overlay.Top;
+        if (cfg.NecoEnabled) _overlay.ApplyStyle();
         _overlay.Show();
 
         _handles = new HandlesWindow(_overlay, cfg, () => _settings.Save())
@@ -101,55 +103,14 @@ public partial class App : System.Windows.Application
 
         SetupTray();
         ReloadCurrentBook();
+        UpdateTrayStatus();
         _playTimer.Start();
+        if (e.Args.Contains("--main")) ShowSettings();
         if (e.Args.Contains("--records"))
         {
             ShowSettings();
             _settingsWindow!.OpenRecords();
         }
-    }
-
-    private void SetupTray()
-    {
-        var menu = new ContextMenuStrip();
-        menu.Items.Add("打开设置", null, (_, _) => ShowSettings());
-        var pause = menu.Items.Add("暂停播放");
-        var hide = menu.Items.Add("隐藏悬浮窗");
-        menu.Opening += (_, _) =>
-        {
-            pause.Text = _manual || _scheduler.Finished ? "继续播放" : "暂停播放";
-            hide.Text = _hidden ? "显示悬浮窗" : "隐藏悬浮窗";
-        };
-        pause.Click += (_, _) =>
-        {
-            if (_scheduler.Finished) { _manual = false; StepNext(); }
-            else { _manual = !_manual; UpdateClock(); }
-        };
-        hide.Click += (_, _) =>
-        {
-            _hidden = !_hidden;
-            if (_hidden) { _handles.Hide(); _overlay.Hide(); _hovered = false; _handles.SetToolbarVisible(false); }
-            else { _overlay.Show(); _handles.Show(); _handles.SyncBounds(); }
-            UpdateClock();
-            if (!_hidden && _scheduler.Current == null && !_scheduler.Finished) Advance(false);
-        };
-        menu.Items.Add("下一个单词", null, (_, _) => StepNext());
-        menu.Items.Add(new ToolStripSeparator());
-        menu.Items.Add("退出程序", null, (_, _) => ShutdownCleanly());
-
-        var iconPath = System.IO.Path.Combine(AppContext.BaseDirectory, "Assets", "app.ico");
-        System.Drawing.Icon trayIcon = System.IO.File.Exists(iconPath)
-            ? new System.Drawing.Icon(iconPath)
-            : SystemIcons.Application;
-
-        _tray = new NotifyIcon
-        {
-            Text = "Vocab Hugging Me (WPF)",
-            Icon = trayIcon,
-            Visible = true,
-            ContextMenuStrip = menu
-        };
-        _tray.DoubleClick += (_, _) => ShowSettings();
     }
 
     private void ShowSettings()
@@ -165,7 +126,9 @@ public partial class App : System.Windows.Application
                 PreviewWord,
                 StepNext,
                 ShutdownCleanly);
+            _settingsWindow.SaveLayout = _settings.Save;
         }
+        if (_settingsWindow.WindowState == WindowState.Minimized) _settingsWindow.WindowState = WindowState.Normal;
         _settingsWindow.Show();
         _settingsWindow.Activate();
     }
@@ -173,6 +136,7 @@ public partial class App : System.Windows.Application
     private void OnAppearanceChanged()
     {
         var cfg = _settings.Config;
+        if (cfg.LearnedWords.Any(k=>!_knownLearned.Contains(k))) _overlay.MarkLearnedAnimation();
         bool learnedChanged = !_knownLearned.SetEquals(cfg.LearnedWords);
         SyncLearning();
         if (cfg.ReviewTarget.Length > 0 || _scheduler.Sources.Any(b => b.Name.StartsWith(WordScheduler.Review))) RefreshReview();
@@ -214,11 +178,11 @@ public partial class App : System.Windows.Application
         }
         else ReloadCurrentBook();
     }
-    private bool _manual, _hidden, _locked, _asleep, _revealed;
+    private bool _hidden, _locked, _asleep, _revealed;
     private readonly System.Diagnostics.Stopwatch _elapsed = new();
     private int _maskMode;
     private bool Suspended => _hidden || (_settings.Config.AutoPause && (_locked || _asleep));
-    private bool Paused => Suspended || _manual || (_hovered && (_settings.Config.PauseOnHover || _settings.Config.Cloze));
+    private bool Paused => Suspended || _quick != null || (_hovered && (_settings.Config.PauseOnHover || _settings.Config.Cloze));
     private void SessionChanged(object? sender, Microsoft.Win32.SessionSwitchEventArgs e)
     {
         Dispatcher.InvokeAsync(() =>
@@ -246,7 +210,6 @@ public partial class App : System.Windows.Application
     }
     private void SelectPlaylist()
     {
-        _manual = false;
         ReloadCurrentBook();
     }
     private void ReloadCurrentBook()
@@ -260,9 +223,11 @@ public partial class App : System.Windows.Application
             if (books.Count == 0) books = [_vocab.Books.FirstOrDefault(b => b.Name == cfg.SelectedBook) ?? _vocab.Books[0]];
         }
         _preview = null;
+        if (cfg.ReviewTarget == "") cfg.SelectedBooks = books.Select(b => b.Name).ToList();
+        Models.SourceChoice.Remember(cfg);
         _scheduler.SetBooks(books);
         if (_scheduler.Current != null) RestartPlayTimer();
-        else if (!Suspended && !_manual) Advance(false);
+        else if (!Suspended) Advance(false);
         else _overlay.RenderWord(new() { Word = "暂停播放" });
         _settings.Save();
     }
@@ -339,7 +304,7 @@ public partial class App : System.Windows.Application
         var learned = _settings.Config.LearnedWords;
         bool was = learned.Contains(cur.StudyKey);
         if (was) learned.Remove(cur.StudyKey);
-        else learned.Add(cur.StudyKey);
+        else { learned.Add(cur.StudyKey); _overlay.MarkLearnedAnimation(); }
         _settings.Save();
         SyncButtonStates();
         _settingsWindow?.RefreshMarksView();
@@ -385,6 +350,7 @@ public partial class App : System.Windows.Application
         if (++_topmostCounter >= 20)
         {
             _topmostCounter = 0;
+            UpdateTrayStatus();
             if (_overlay.IsVisible)
             {
                 Win32Native.EnsureTopmost(new System.Windows.Interop.WindowInteropHelper(_overlay).Handle);
@@ -402,7 +368,9 @@ public partial class App : System.Windows.Application
         bool hit = _handles.IsMenuOpen ||
                    (_overlay.IsVisible &&
                     lx >= _overlay.Left && lx <= _overlay.Left + _overlay.Width &&
-                    ly >= _overlay.Top && ly <= _overlay.Top + _overlay.Height);
+                    ly >= _overlay.Top && ly <= _overlay.Top + _overlay.Height &&
+                    _overlay.InHoverArea(lx - _overlay.Left, ly - _overlay.Top));
+        _overlay.SensePointer(new System.Windows.Point(pt.X,pt.Y),hit);
 
         if (hit != _hovered)
         {
@@ -416,12 +384,14 @@ public partial class App : System.Windows.Application
 
     private void ShutdownCleanly()
     {
+        _settingsWindow?.CaptureLayout();
         _hoverTimer.Stop();
         _playTimer.Stop();
         if (_tray is not null)
         {
             _tray.Visible = false;
             _tray.Dispose();
+            foreach (var icon in icons.Values) icon.Dispose();
         }
         _settings.Save();
         ReleaseMutex();

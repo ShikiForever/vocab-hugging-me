@@ -163,6 +163,23 @@ public sealed class WordScheduler(LocalStore store, AppConfig cfg)
         if (pos > 0) pos--;
         return Current;
     }
+    // Keep each book's own cursor. Only the choice of the next book is weighted.
+    readonly Dictionary<string, int> credit = [];
+    string lastWeights = "";
+    Pool Pick(List<Pool> active)
+    {
+        var names = Sources.Select(b => b.Name).ToList();
+        var profile = MixProfile.Get(cfg, names);
+        var sizes = Sources.ToDictionary(b => b.Name, b => b.Words.Count);
+        var weights = profile.Mode == 2 ? profile.Shares : MixProfile.Divide(names, 1000, k => profile.Mode == 1 ? 1 : sizes[k]);
+        int Weight(Pool p) => weights[p.Always ? p.Name[Full.Length..] : p.Name];
+        var signature = string.Join("\n", active.Select(p => $"{p.Name}:{Weight(p)}"));
+        if (signature != lastWeights) { credit.Clear(); lastWeights = signature; }
+        foreach (var p in active) credit[p.Name] = credit.GetValueOrDefault(p.Name) + Weight(p);
+        var chosen = active.MaxBy(p => credit[p.Name])!;
+        credit[chosen.Name] -= active.Sum(Weight);
+        return chosen;
+    }
     public WordEntry? Next(bool manual = false)
     {
         if (pos + 1 < history.Count) return history[++pos];
@@ -184,9 +201,7 @@ public sealed class WordScheduler(LocalStore store, AppConfig cfg)
         }
         if (active.Count == 0) { Finished = true; return null; }
         Finished = false;
-        int Weight(Pool p) => cfg.EqualMix ? 1 : p.Eligible.Count;
-        int roll = Random.Shared.Next(active.Sum(Weight));
-        var pool = active.First(p => (roll -= Weight(p)) < 0);
+        var pool = active.Count == 1 ? active[0] : Pick(active);
         var data = pool.Data;
         if (Done(pool))
         {

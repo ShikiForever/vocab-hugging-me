@@ -31,7 +31,7 @@ public partial class SettingsWindow
         _config.ShowCounts = CountsCheck.IsChecked == true;
         _config.HeadOnly = ContentLevel.SelectedIndex == 0;
         _config.ShowPhrases = ContentLevel.SelectedIndex == 2;
-        _config.EqualMix = MixWeight.SelectedIndex == 1;
+
         _config.Cloze = ClozeCheck.IsChecked == true;
         _config.MaskMode = MaskChoice.SelectedIndex;
         _config.Reveal = (int)RevealSlider.Value;
@@ -67,7 +67,7 @@ public partial class SettingsWindow
         _onPlaylistChanged(); RefreshRecords(); PopulateVocabGrid();
     }
     void RecordsChanged(object sender, RoutedEventArgs e) => RefreshRecords();
-    static SolidColorBrush Ink(string hex) => new((System.Windows.Media.Color)ColorConverter.ConvertFromString(hex));
+    static SolidColorBrush Ink(string hex) => Palette.Brush(hex);
     static TextBlock Label(string text, string color = "#334155", double size = 13) => new()
     { Text = text, Foreground = Ink(color), FontSize = size, VerticalAlignment = VerticalAlignment.Center };
     void RefreshRecords()
